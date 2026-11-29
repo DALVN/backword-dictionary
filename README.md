@@ -1,3 +1,3 @@
-# Word Reveal Dictionary
+Backword Dictionary
 
-Dictionary data for the Word Reveal game.
+Dictionary data for the Backword game.
