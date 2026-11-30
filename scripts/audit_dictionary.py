@@ -426,6 +426,74 @@ def find_circular_synonym_senses(manifest):
     return circular
 
 
+
+def find_morphological_echo_definitions(manifest):
+    """Find adverb glosses that merely restate their adjective base (e.g. 'in an X manner')."""
+    entries = {}
+    for group in manifest["difficulties"].values():
+        for item in group["files"]:
+            for entry in json.loads((ROOT / item["file"]).read_text(encoding="utf-8")):
+                key = norm(entry.get("word"))
+                if key:
+                    entries[key] = entry
+
+    echo_re = re.compile(
+        r"^in\s+(?:a|an)\s+([a-z][a-z-]*)\s+(?:manner|way|fashion|style)[.!]?$",
+        re.I
+    )
+    fixes = {}
+
+    def predicate_from_gloss(gloss):
+        value = str(gloss or "").strip().rstrip(".")
+        value = re.sub(r"^(?:of\s+or\s+)?relating\s+to\b", "related to", value, flags=re.I)
+        value = re.sub(r"^pertaining\s+to\b", "related to", value, flags=re.I)
+        value = re.sub(r"^having\s+to\s+do\s+with\b", "connected with", value, flags=re.I)
+        value = re.sub(r"^characteristic\s+of\b", "characteristic of", value, flags=re.I)
+        if not value or len(value) > 220:
+            return None
+        # Reject glosses that are themselves circular or dictionary cross-references.
+        if re.search(r"\b(?:see|same as|synonym of|defined as)\b", value, re.I):
+            return None
+        return value[0].lower() + value[1:]
+
+    for word, entry in entries.items():
+        if not word.endswith("ly"):
+            continue
+        for sense in entry.get("senses") or []:
+            if norm(sense.get("partOfSpeech")) not in {"adv", "adverb"}:
+                continue
+            definition = str(sense.get("definition") or "").strip()
+            match = echo_re.match(definition)
+            if not match:
+                continue
+            adjective = norm(match.group(1))
+            possible_bases = {word[:-2]}
+            if word.endswith("ally"):
+                possible_bases.add(word[:-4])
+            if adjective not in possible_bases:
+                continue
+            base_entry = entries.get(adjective)
+            base_glosses = []
+            if base_entry:
+                for base_sense in base_entry.get("senses") or []:
+                    if norm(base_sense.get("partOfSpeech")) in {"adj", "adjective"}:
+                        candidate = predicate_from_gloss(base_sense.get("definition"))
+                        if candidate:
+                            base_glosses.append(candidate)
+            replacement = None
+            if base_glosses:
+                # Prefer the shortest usable base gloss to avoid importing an overly
+                # specialized or multi-clause definition into the adverb sense.
+                predicate = min(base_glosses, key=len)
+                replacement = f"In a way that is {predicate}."
+            fixes[(word, str(sense.get("id") or ""))] = {
+                "replacement": replacement,
+                "base": adjective,
+                "original": definition,
+            }
+    return fixes
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--apply", action="store_true", help="apply only safe deterministic fixes")
@@ -435,7 +503,9 @@ def main():
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     word_family_removals = find_explicit_inflection_only_entries(manifest)
     circular_synonym_senses = find_circular_synonym_senses(manifest)
+    morphological_echo_fixes = find_morphological_echo_definitions(manifest)
     print(f"Explicit synonym-cycle senses: {len(circular_synonym_senses):,}")
+    print(f"Morphological echo definitions: {len(morphological_echo_fixes):,}")
     print(f"Explicit inflection and definition-backed derivation headwords: {len(word_family_removals):,}")
     report_rows = []
     duplicate_words = defaultdict(list)
@@ -486,6 +556,7 @@ def main():
                 kept_senses = []
                 for sense in senses:
                     definition = str(sense.get("definition") or "").strip()
+                    echo = morphological_echo_fixes.get((key, str(sense.get("id") or "")))
                     if args.apply:
                         rewritten, did_rewrite = rewrite_redundant_headword_prefix(word, definition)
                         if did_rewrite:
@@ -494,6 +565,14 @@ def main():
                             report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
                                 "sense_id": sense.get("id", ""), "part_of_speech": sense.get("partOfSpeech", ""),
                                 "flags": "rewrote_redundant_headword_prefix", "definition": rewritten})
+                            file_changed = True
+                        if echo and echo["replacement"]:
+                            sense["definition"] = echo["replacement"]
+                            definition = echo["replacement"]
+                            report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
+                                "sense_id": sense.get("id", ""), "part_of_speech": sense.get("partOfSpeech", ""),
+                                "flags": "rewrote_morphological_echo_from_" + echo["base"],
+                                "definition": echo["replacement"]})
                             file_changed = True
                     signature = (
                         norm(sense.get("partOfSpeech")), norm(definition),
@@ -515,9 +594,12 @@ def main():
                         norm(word) not in GENERAL_KNOWLEDGE_WHITELIST
                     )
                     is_circular_synonym = (key, str(sense.get("id") or "")) in circular_synonym_senses
+                    unresolved_morphological_echo = bool(echo and not echo["replacement"])
+                    if echo and not args.apply:
+                        flags.append("morphological_echo_needs_rewrite_or_removal")
                     safe_remove = (
                         (not definition) or ("direct_self_definition" in flags) or
-                        is_name_sense or is_specialist_sense or
+                        is_name_sense or is_specialist_sense or unresolved_morphological_echo or
                         (is_circular_synonym and len(senses) > 1)
                     )
                     if args.apply and safe_remove:
@@ -526,7 +608,8 @@ def main():
                             "direct_self_definition" if "direct_self_definition" in flags else
                             "proper_name_sense" if is_name_sense else
                             "specialist_domain_sense" if is_specialist_sense else
-                            "circular_synonym_cycle"
+                            "circular_synonym_cycle" if is_circular_synonym else
+                            "unresolved_morphological_echo"
                         )
                         removed_senses[reason] += 1
                         report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
@@ -613,6 +696,9 @@ def main():
         "headword_entries_removed": removed_words,
         "word_family_headwords_removed": len(word_family_removals) if args.apply else 0,
         "redundant_headword_prefixes_rewritten": sum(1 for row in report_rows if row.get("flags") == "rewrote_redundant_headword_prefix"),
+        "morphological_echoes_found": len(morphological_echo_fixes),
+        "morphological_echoes_rewritten": sum(1 for row in report_rows if str(row.get("flags", "")).startswith("rewrote_morphological_echo_from_")),
+        "morphological_echoes_removed": sum(1 for row in report_rows if row.get("flags") == "auto_removed_unresolved_morphological_echo"),
         "shards_changed": changed_files,
         "review_flags": len(report_rows),
         "report": str(report_path),
