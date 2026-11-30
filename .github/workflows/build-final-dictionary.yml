@@ -1,0 +1,73 @@
+name: Build final dictionary candidate
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: final-dictionary-build
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install offline audit dependency
+        run: |
+          python -m pip install --upgrade pip wordfreq
+      - name: Apply deterministic cleanup
+        run: python scripts/audit_dictionary.py --apply
+      - name: Validate all dictionary shards and manifest counts
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root = Path("public/dictionary")
+          manifest = json.loads((root / "dictionary.json").read_text(encoding="utf-8"))
+          total = 0
+          seen = set()
+          for difficulty, group in manifest["difficulties"].items():
+              group_total = 0
+              for shard in group["files"]:
+                  path = root / shard["file"]
+                  rows = json.loads(path.read_text(encoding="utf-8"))
+                  assert isinstance(rows, list), f"{path}: expected list"
+                  assert len(rows) == shard["count"], f"{path}: manifest count mismatch"
+                  for entry in rows:
+                      assert isinstance(entry.get("word"), str) and entry["word"].strip(), f"{path}: empty headword"
+                      assert isinstance(entry.get("normalizedAnswer"), str) and entry["normalizedAnswer"].strip(), f"{path}: empty normalizedAnswer"
+                      assert isinstance(entry.get("senses"), list) and entry["senses"], f"{path}: no remaining senses for {entry.get('word')}"
+                      for sense in entry["senses"]:
+                          assert str(sense.get("definition") or "").strip(), f"{path}: empty definition for {entry['word']}"
+                          assert isinstance(sense.get("acceptedAnswers"), list) and sense["acceptedAnswers"], f"{path}: no acceptedAnswers for {entry['word']}"
+                          assert sense.get("difficulty") == int(difficulty), f"{path}: difficulty mismatch for {entry['word']}"
+                  group_total += len(rows)
+              assert group_total == group["count"], f"difficulty {difficulty}: group count mismatch"
+              total += group_total
+          print(f"Validated {total:,} entries across all manifest shards.")
+          PY
+      - name: Upload final candidate and audit summary
+        uses: actions/upload-artifact@v4
+        with:
+          name: final-dictionary-candidate
+          path: |
+            public/dictionary/
+            dictionary-review-summary.json
+            dictionary-review-report.csv
+          retention-days: 90
+      - name: Commit cleaned dictionary to candidate branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+users.noreply.github.com"
+          git add public/dictionary
+          if ! git diff --cached --quiet; then
+            git commit -m "Build cleaned final dictionary candidate"
+            git push origin HEAD:final-dictionary-build
+          else
+            echo "No deterministic cleanup changes were needed."
+          fi
