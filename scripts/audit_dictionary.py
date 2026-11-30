@@ -26,7 +26,7 @@ VALID_POS = {
     "particle", "prefix", "suffix", "affix", "proper noun", "adj", "adv",
     "n", "v", "prep", "conj", "pron", "int", "det", "modal verb",
     "auxiliary verb", "phrasal verb", "abbreviation", "initialism",
-    "acronym", "symbol", "phrase"
+    "acronym", "symbol", "phrase", "name", "proper noun"
 }
 # Flag only explicit domain labels, not ordinary mentions of law, medicine,
 # chemistry, etc. in otherwise general-English definitions.
@@ -34,7 +34,7 @@ SPECIALIST_CUES = re.compile(
     r"(?:^|[;,.]\\s*)\\((?:medical|medicine|anatomy|pathology|clinical|surgical|"
     r"law|legal|chemistry|chemical|physics|mathematics|mathematical|engineering|"
     r"geology|botany|zoology|taxonomy|biochemistry|pharmacology|linguistics|"
-    r"computer science|electrical engineering)\\)\\s*",
+    r"computer science|electrical engineering|biology|astronomy|statistics|economics|meteorology|ecology|mechanics|architecture|grammar|music theory|electronics|computing|thermodynamics|optics|geography|microbiology|genetics|neuroscience|veterinary medicine|civil engineering|mechanical engineering)\\)\\s*",
     re.I
 )
 TOKEN_RE = re.compile(r"[\w'-]+", re.UNICODE)
@@ -52,6 +52,53 @@ def is_clear_self_definition(word, definition):
         return True
     # Obvious direct self-reference, not ordinary examples that happen to mention the word.
     return bool(re.match(rf"^{re.escape(w)}\s+(?:is|means|refers to|:)", d))
+
+
+GENERAL_KNOWLEDGE_WHITELIST = {
+    "photosynthesis", "gravity", "atom", "molecule", "energy", "electricity",
+    "evolution", "ecosystem", "climate", "planet", "galaxy", "oxygen", "carbon",
+    "dna", "cell", "force", "friction", "magnetism", "solar system", "moon", "star",
+    "bacteria", "bacterium", "virus", "gene", "species", "organism", "rna", "protein",
+    "heat", "light", "sound", "mass", "volume", "speed", "acceleration", "temperature",
+    "pressure", "matter", "water", "air", "earth", "sun"
+}
+GIVEN_NAME_CUE = re.compile(
+    r"^(?:a|an)\\s+(?:(?:male|female|masculine|feminine|British|Scottish|Irish|Dutch|Hebrew|"
+    r"Arabic|Persian|German|French|English|Old Norse)\\s+)*(?:given name|first name|forename|"
+    r"surname|family name|last name)\\b", re.I
+)
+PLACE_NAME_CUE = re.compile(
+    r"^(?:a|an|the)\\s+(?:(?:port|coastal|capital|unincorporated|census-designated|small|large|"
+    r"ancient|historic|northern|southern|eastern|western)\\s+)*(?:city|town|village|hamlet|river|"
+    r"lake|mountain|mountain range|island|peninsula|province|county|state|country|bay|sea|ocean|"
+    r"desert|strait|waterfall)\\s+(?:in|of|near|on|off|along|within)\\s+(?:the\\s+)?[A-Z]", re.I
+)
+CAPITAL_NAME_CUE = re.compile(r"^(?:the\\s+)?(?:(?:state|provincial|national|regional)\\s+)?capital\\s+of\\s+(?:the\\s+)?[A-Z]", re.I)
+FICTIONAL_ENTITY_CUE = re.compile(
+    r"^(?:a|an|the)\\s+fictional\\s+(?:character|person|figure|state|organization)\\b|"
+    r"^(?:a|an|the)\\s+character\\s+(?:in|from)\\s+(?:the\\s+)?[A-Z]", re.I
+)
+BRAND_NAME_CUE = re.compile(
+    r"^(?:a|an|the)\\s+(?:registered\\s+)?(?:trademark|trade name|brand name)\\s+(?:of|for)\\b|"
+    r"^(?:a|an|the)\\s+brand\\s+(?:of|for)\\s+[A-Z]|"
+    r"^(?:a|an|the)\\s+(?:company|organization|institution)\\s+(?:named|called)\\s+[A-Z]", re.I
+)
+LANGUAGE_NAME_CUE = re.compile(
+    r"^(?:a|an|the)\\s+(?:[A-Z][A-Za-z'-]+\\s+)?language\\s+(?:spoken|used|of)\\s+"
+    r"(?:(?:in|by)\\s+)?[A-Z]", re.I
+)
+
+
+def is_proper_name_sense(sense):
+    pos = norm(sense.get("partOfSpeech"))
+    if pos in {"name", "proper noun"}:
+        return True
+    definition = str(sense.get("definition") or "").strip()
+    return bool(
+        GIVEN_NAME_CUE.search(definition) or PLACE_NAME_CUE.search(definition) or
+        CAPITAL_NAME_CUE.search(definition) or FICTIONAL_ENTITY_CUE.search(definition) or
+        BRAND_NAME_CUE.search(definition) or LANGUAGE_NAME_CUE.search(definition)
+    )
 
 
 def audit_sense(word, sense, difficulty):
@@ -288,9 +335,22 @@ def main():
                         flags.append("normalized_answer_not_accepted")
                     if sense.get("difficulty") != difficulty:
                         flags.append("sense_difficulty_mismatches_shard")
-                    safe_remove = (not definition) or ("direct_self_definition" in flags)
+                    is_name_sense = is_proper_name_sense(sense)
+                    is_specialist_sense = (
+                        "specialist_domain_definition" in flags and
+                        norm(word) not in GENERAL_KNOWLEDGE_WHITELIST
+                    )
+                    safe_remove = (
+                        (not definition) or ("direct_self_definition" in flags) or
+                        is_name_sense or is_specialist_sense
+                    )
                     if args.apply and safe_remove:
-                        reason = "empty_definition" if not definition else "direct_self_definition"
+                        reason = (
+                            "empty_definition" if not definition else
+                            "direct_self_definition" if "direct_self_definition" in flags else
+                            "proper_name_sense" if is_name_sense else
+                            "specialist_domain_sense"
+                        )
                         removed_senses[reason] += 1
                         report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
                             "sense_id": sense.get("id", ""), "part_of_speech": sense.get("partOfSpeech", ""),
