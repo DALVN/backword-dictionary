@@ -51,7 +51,7 @@ def main():
                 row["screen_status"], row["screen_reason"] = "REJECTED", "no sense passed plain-language triage"
                 rejects.append(row); continue
             # Cap sense count; preserve source ordering, not alphabetic ordering.
-            row["definitions"] = " || ".join(senses[:5])
+            row["definitions"] = " || ".join(senses[:5])\n            row["primary_definition"] = senses[0]\n            row["retained_sense_count"] = len(senses[:5])
             row["editorial_status"] = "MACHINE_SCREENED_NEEDS_HUMAN_REVIEW"
             row["screen_status"] = "PASS_TO_EDITOR"
             row["screen_reason"] = "frequency and heuristic sense filters passed; not semantically verified"
@@ -59,7 +59,7 @@ def main():
 
     rows.sort(key=lambda r: (-float(r["zipf_frequency"]), r["word"], r["part_of_speech"]))
     out = Path(args.output); out.parent.mkdir(parents=True, exist_ok=True)
-    fields = ["word","part_of_speech","zipf_frequency","suggested_difficulty","definitions","editorial_status","review_notes","screen_status","screen_reason"]
+    fields = ["word","part_of_speech","zipf_frequency","suggested_difficulty","definitions","primary_definition","retained_sense_count","editorial_status","review_notes","screen_status","screen_reason"]
     with out.open("w", newline="", encoding="utf-8") as f:
         wr=csv.DictWriter(f, fieldnames=fields); wr.writeheader(); wr.writerows(rows)
     reject_path = out.with_name("screened-rejections.csv")
