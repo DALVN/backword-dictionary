@@ -29,17 +29,17 @@ VALID_POS = {
     "acronym", "symbol", "phrase"
 }
 SPECIALIST_CUES = re.compile(
-    r"\\b(medical|medicine|anatomy|pathology|clinical|surgical|legal|law|"
+    r"\b(medical|medicine|anatomy|pathology|clinical|surgical|legal|law|"
     r"jurisprudence|chemistry|chemical|physics|mathematics|mathematical|"
     r"engineering|geology|botany|zoology|taxonomy|biochemistry|"
-    r"pharmacology|linguistics|computer science|algorithmic|electrical)\\b",
+    r"pharmacology|linguistics|computer science|algorithmic|electrical)\b",
     re.I
 )
-TOKEN_RE = re.compile(r"[\\w'-]+", re.UNICODE)
+TOKEN_RE = re.compile(r"[\w'-]+", re.UNICODE)
 
 
 def norm(text):
-    return re.sub(r"\\s+", " ", unicodedata.normalize("NFKC", str(text or "")).casefold()).strip()
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFKC", str(text or "")).casefold()).strip()
 
 
 def is_clear_self_definition(word, definition):
@@ -49,7 +49,7 @@ def is_clear_self_definition(word, definition):
     if d == w:
         return True
     # Obvious direct self-reference, not ordinary examples that happen to mention the word.
-    return bool(re.match(rf"^{re.escape(w)}\\s+(?:is|means|refers to|:)", d))
+    return bool(re.match(rf"^{re.escape(w)}\s+(?:is|means|refers to|:)", d))
 
 
 def audit_sense(word, sense, difficulty):
@@ -66,7 +66,7 @@ def audit_sense(word, sense, difficulty):
         flags.append("direct_self_definition")
     if definition and SPECIALIST_CUES.search(definition):
         flags.append("specialist_domain_definition")
-    if definition and (len(definition) > 420 or re.search(r"\\b(?:see also|compare with|q\\.v\\.|etc\\.)", definition, re.I)):
+    if definition and (len(definition) > 420 or re.search(r"\b(?:see also|compare with|q\.v\.|etc\.)", definition, re.I)):
         flags.append("definition_needs_editorial_review")
     if definition and norm(word) in {norm(t) for t in TOKEN_RE.findall(definition)}:
         flags.append("headword_mentioned_in_definition")
@@ -116,12 +116,19 @@ def main():
                     flags = audit_sense(word, sense, difficulty)
                     safe_remove = (not definition) or ("direct_self_definition" in flags)
                     if args.apply and safe_remove:
-                        removed_senses["empty_or_self_referential_sense"] += 1
+                        reason = "empty_definition" if not definition else "direct_self_definition"
+                        removed_senses[reason] += 1
+                        report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
+                            "sense_id": sense.get("id", ""), "part_of_speech": sense.get("partOfSpeech", ""),
+                            "flags": "auto_removed_" + reason, "definition": definition})
                         file_changed = True
                         continue
                     if signature in seen_senses:
                         if args.apply:
                             removed_senses["exact_duplicate_sense"] += 1
+                            report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
+                                "sense_id": sense.get("id", ""), "part_of_speech": sense.get("partOfSpeech", ""),
+                                "flags": "auto_removed_exact_duplicate_sense", "definition": definition})
                             file_changed = True
                             continue
                         flags.append("exact_duplicate_sense")
@@ -144,7 +151,7 @@ def main():
                 total_senses_after += len(kept_senses) if args.apply else len(senses)
 
                 # Frequency and form are review signals only; never auto-delete a word.
-                if word and not re.fullmatch(r"[\\w'-]+", word, re.UNICODE):
+                if word and not re.fullmatch(r"[\w'-]+", word, re.UNICODE):
                     report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
                         "sense_id": "", "part_of_speech": "", "flags": "nonstandard_headword_form", "definition": ""})
                 if word and word != word.casefold():
@@ -163,7 +170,7 @@ def main():
             if args.apply and len(cleaned_words) != len(words):
                 file_changed = True
             if args.apply and file_changed:
-                path.write_text(json.dumps(cleaned_words, ensure_ascii=False, separators=(",", ":")) + "\\n", encoding="utf-8")
+                path.write_text(json.dumps(cleaned_words, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
                 changed_files += 1
             item["count"] = len(cleaned_words) if args.apply else original_count
 
@@ -177,7 +184,7 @@ def main():
                     "part_of_speech": "", "flags": "duplicate_headword_across_shards", "definition": ""})
 
     if args.apply:
-        manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     report_path = Path("dictionary-review-report.csv")
     fields = ["file", "word", "difficulty", "sense_id", "part_of_speech", "flags", "definition"]
@@ -198,7 +205,7 @@ def main():
         "report": str(report_path),
         "note": "Semantic, proper-name, specialist-term and difficulty flags are review candidates, not proof of an error."
     }
-    Path("dictionary-review-summary.json").write_text(json.dumps(summary, indent=2) + "\\n", encoding="utf-8")
+    Path("dictionary-review-summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=2))
 
 
