@@ -1,0 +1,402 @@
+[
+  {
+    "word": "abstain",
+    "normalizedAnswer": "ABSTAIN",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-abstain",
+        "partOfSpeech": "verb",
+        "definition": "To deliberately choose not to do or take part in something.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "abstain"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "alleviate",
+    "normalizedAnswer": "ALLEVIATE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-alleviate",
+        "partOfSpeech": "verb",
+        "definition": "To make pain, difficulty, or a problem less severe.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "alleviate"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "anomaly",
+    "normalizedAnswer": "ANOMALY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-anomaly",
+        "partOfSpeech": "noun",
+        "definition": "Something that differs from what is normal or expected.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "anomaly"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "arbitrary",
+    "normalizedAnswer": "ARBITRARY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-arbitrary",
+        "partOfSpeech": "adjective",
+        "definition": "Chosen without a clear reason, plan, or consistent rule.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "arbitrary"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "articulate",
+    "normalizedAnswer": "ARTICULATE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-articulate",
+        "partOfSpeech": "adjective",
+        "definition": "Able to express thoughts clearly and effectively.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "articulate"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "candid",
+    "normalizedAnswer": "CANDID",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-candid",
+        "partOfSpeech": "adjective",
+        "definition": "Honest and direct, even when the truth may be uncomfortable.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "candid"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "coincide",
+    "normalizedAnswer": "COINCIDE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-coincide",
+        "partOfSpeech": "verb",
+        "definition": "To happen at the same time or to match exactly.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "coincide"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "compelling",
+    "normalizedAnswer": "COMPELLING",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-compelling",
+        "partOfSpeech": "adjective",
+        "definition": "Strong enough to attract attention or make someone believe something.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "compelling"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "concede",
+    "normalizedAnswer": "CONCEDE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-concede",
+        "partOfSpeech": "verb",
+        "definition": "To admit that something is true, often after first denying or resisting it.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "concede"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "conventional",
+    "normalizedAnswer": "CONVENTIONAL",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-conventional",
+        "partOfSpeech": "adjective",
+        "definition": "Following practices or ideas that are widely accepted as normal.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "conventional"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "diligent",
+    "normalizedAnswer": "DILIGENT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-diligent",
+        "partOfSpeech": "adjective",
+        "definition": "Showing steady care and effort in doing a task.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "diligent"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "discrepancy",
+    "normalizedAnswer": "DISCREPANCY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-discrepancy",
+        "partOfSpeech": "noun",
+        "definition": "A difference between two things that should be similar or agree.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "discrepancy"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "elusive",
+    "normalizedAnswer": "ELUSIVE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-elusive",
+        "partOfSpeech": "adjective",
+        "definition": "Difficult to find, catch, understand, or achieve.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "elusive"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "exacerbate",
+    "normalizedAnswer": "EXACERBATE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-exacerbate",
+        "partOfSpeech": "verb",
+        "definition": "To make a problem or unpleasant situation worse.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "exacerbate"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "exemplary",
+    "normalizedAnswer": "EXEMPLARY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-exemplary",
+        "partOfSpeech": "adjective",
+        "definition": "So good that it should be used as an example for others.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "exemplary"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "feasible",
+    "normalizedAnswer": "FEASIBLE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-feasible",
+        "partOfSpeech": "adjective",
+        "definition": "Possible to do successfully with the available time, money, or resources.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "feasible"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "impartial",
+    "normalizedAnswer": "IMPARTIAL",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-impartial",
+        "partOfSpeech": "adjective",
+        "definition": "Treating all sides fairly without favoring one of them.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "impartial"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inhibit",
+    "normalizedAnswer": "INHIBIT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-inhibit",
+        "partOfSpeech": "verb",
+        "definition": "To hold back or prevent an action, process, or feeling.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "inhibit"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "nuance",
+    "normalizedAnswer": "NUANCE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-nuance",
+        "partOfSpeech": "noun",
+        "definition": "A small difference in meaning, feeling, or expression.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "nuance"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "obsolete",
+    "normalizedAnswer": "OBSOLETE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-obsolete",
+        "partOfSpeech": "adjective",
+        "definition": "No longer used because something newer or better has replaced it.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "obsolete"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "paradox",
+    "normalizedAnswer": "PARADOX",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-paradox",
+        "partOfSpeech": "noun",
+        "definition": "A statement or situation that seems impossible or contradictory but may be true.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "paradox"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "pragmatic",
+    "normalizedAnswer": "PRAGMATIC",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-pragmatic",
+        "partOfSpeech": "adjective",
+        "definition": "Focused on practical results rather than theories or ideals.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "pragmatic"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "provisional",
+    "normalizedAnswer": "PROVISIONAL",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-provisional",
+        "partOfSpeech": "adjective",
+        "definition": "Temporary and likely to be changed or replaced later.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "provisional"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "redundant",
+    "normalizedAnswer": "REDUNDANT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-redundant",
+        "partOfSpeech": "adjective",
+        "definition": "No longer needed because it is repeated or an extra copy of something.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "redundant"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "scrupulous",
+    "normalizedAnswer": "SCRUPULOUS",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d3-scrupulous",
+        "partOfSpeech": "adjective",
+        "definition": "Very careful to act honestly and pay attention to every detail.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "scrupulous"
+        ]
+      }
+    ]
+  }
+]
