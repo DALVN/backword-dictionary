@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0-curated-review",
+  "status": "curated-candidate-not-production",
+  "note": "A compact editorially reviewed subset. Review status and limitations are documented in EDITORIAL_REVIEW.md.",
+  "difficulties": {
+    "1": {
+      "count": 20,
+      "files": [
+        {
+          "file": "d1-001.json",
+          "count": 20
+        }
+      ]
+    },
+    "2": {
+      "count": 20,
+      "files": [
+        {
+          "file": "d2-001.json",
+          "count": 20
+        }
+      ]
+    },
+    "3": {
+      "count": 20,
+      "files": [
+        {
+          "file": "d3-001.json",
+          "count": 20
+        }
+      ]
+    }
+  }
+}
