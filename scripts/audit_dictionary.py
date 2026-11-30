@@ -40,13 +40,12 @@ SPECIALIST_CUES = re.compile(
     r"neuroscience|veterinary medicine|civil engineering|mechanical engineering)\)\s*",
     re.I
 )
-OUTDATED_SENSE_CUES = re.compile(
-    r"^\s*(?:obsolete|archaic|dated|rare|dialectal|regional)\s+"
-    r"(?:form|spelling|variant|usage|word|term|sense|meaning|use)\b"
-    r"|^\s*chiefly\s+(?:British|American|Australian|Canadian|Irish|Scottish|Southern|Northern)\b"
-    r"|\((?:obsolete|archaic|dated|historical|rare|regional|dialectal|"
+OUTDATED_CLAUSE_CUE = re.compile(
+    r"^\s*(?:\((?:obsolete|archaic|dated|historical|rare|regional|dialectal|"
     r"chiefly\s+(?:British|American|Australian|Canadian|Irish|Scottish|Southern|Northern))"
-    r"(?:,\s*[^)]*)?\)",
+    r"(?:,\s*[^)]*)?\)\s*|(?:obsolete|archaic|dated|rare|dialectal|regional)\s+"
+    r"(?:form|spelling|variant|usage|word|term|sense|meaning|use)\b|"
+    r"chiefly\s+(?:British|American|Australian|Canadian|Irish|Scottish|Southern|Northern)\b)",
     re.I
 )
 GIVEN_NAME_CUE = re.compile(
@@ -58,9 +57,9 @@ GIVEN_NAME_CUE = re.compile(
 PLACE_NAME_CUE = re.compile(
     r"^(?i:a|an|the)\s+(?:(?i:port|coastal|capital|unincorporated|census-designated|small|large|"
     r"ancient|historic|northern|southern|eastern|western)\s+)*(?i:city|town|village|hamlet|river|"
-    r"lake|mountain|mountain range|island|peninsula|province|county|state|region|country|bay|sea|"
-    r"ocean|desert|strait|waterfall|commune|settlement)\b.*?\b(?i:in|of|near|on|off|along|within)"
-    r"\s+(?:(?i:western|eastern|northern|southern|central|northwestern|northeastern|southwestern|"
+    r"lake|mountain|mountain range|island|peninsula|province|county|state|country|bay|sea|ocean|"
+    r"desert|strait|waterfall)\s+(?i:in|of|near|on|off|along|within)\s+"
+    r"(?:(?i:western|eastern|northern|southern|central|northwestern|northeastern|southwestern|"
     r"southeastern)\s+)?(?:the\s+)?[A-Z][A-Za-z'-]+"
 )
 CAPITAL_NAME_CUE = re.compile(
@@ -72,8 +71,7 @@ LANGUAGE_NAME_CUE = re.compile(
     r"(?i:spoken|used|of)\s+(?:(?i:in|by)\s+)?[A-Z][A-Za-z'-]+"
 )
 FICTIONAL_ENTITY_CUE = re.compile(
-    r"^(?i:a|an|the)\s+(?:(?i:fictional|mythological|legendary)\s+)"
-    r"(?i:character|person|figure|place|state|organization|creature)\b"
+    r"^(?i:a|an|the)\s+(?i:fictional)\s+(?i:character|person|figure|state|organization)\b"
     r"|^(?i:a|an|the)\s+(?i:character)\s+(?i:in|from)\s+(?:the\s+)?[A-Z]"
 )
 BRAND_NAME_CUE = re.compile(
@@ -86,7 +84,10 @@ BRAND_NAME_CUE = re.compile(
 GENERAL_KNOWLEDGE_WHITELIST = {
     "photosynthesis", "gravity", "atom", "molecule", "energy", "electricity",
     "evolution", "ecosystem", "climate", "planet", "galaxy", "oxygen", "carbon",
-    "dna", "cell", "force", "friction", "magnetism", "solar system", "moon", "star"
+    "dna", "cell", "force", "friction", "magnetism", "solar system", "moon", "star",
+    "bacteria", "bacterium", "virus", "gene", "species", "organism", "rna", "protein",
+    "heat", "light", "sound", "mass", "volume", "speed", "acceleration", "temperature",
+    "pressure", "matter", "water", "air", "earth", "sun"
 }
 
 
@@ -249,6 +250,19 @@ def build_word_form_removals(manifest):
     return removals
 
 
+def strip_obsolete_clauses(definition):
+    """Remove only explicitly marked obsolete/rare clauses, preserving current senses."""
+    parts = str(definition or "").split(";")
+    kept = []
+    removed = []
+    for part in parts:
+        if OUTDATED_CLAUSE_CUE.match(part.strip()):
+            removed.append(part.strip())
+        elif part.strip():
+            kept.append(part.strip())
+    return "; ".join(kept), removed
+
+
 def audit_sense(word, sense, difficulty):
     flags = []
     definition = str(sense.get("definition") or "").strip()
@@ -263,8 +277,6 @@ def audit_sense(word, sense, difficulty):
         flags.append("direct_self_definition")
     if definition and SPECIALIST_CUES.search(definition) and norm(word) not in GENERAL_KNOWLEDGE_WHITELIST:
         flags.append("specialist_domain_definition")
-    if definition and OUTDATED_SENSE_CUES.search(definition):
-        flags.append("obsolete_rare_or_regional_sense")
     if definition and is_proper_name_sense(word, definition):
         flags.append("proper_name_definition_candidate")
     if definition and (len(definition) > 420 or re.search(r"\b(?:see also|compare with|q\.v\.|etc\.)", definition, re.I)):
@@ -290,6 +302,7 @@ def main():
     total_senses_before = 0
     total_senses_after = 0
     removed_senses = Counter()
+    removed_sense_fragments = Counter()
     removed_words = 0
     changed_files = 0
 
@@ -335,6 +348,20 @@ def main():
                 kept_senses = []
                 for sense in senses:
                     definition = str(sense.get("definition") or "").strip()
+                    cleaned_definition, removed_clauses = strip_obsolete_clauses(definition)
+                    if removed_clauses:
+                        if args.apply:
+                            sense["definition"] = cleaned_definition
+                            definition = cleaned_definition
+                            removed_sense_fragments["obsolete_rare_or_regional_clause"] += len(removed_clauses)
+                            file_changed = True
+                            report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
+                                "sense_id": sense.get("id", ""), "part_of_speech": sense.get("partOfSpeech", ""),
+                                "flags": "auto_removed_obsolete_rare_or_regional_clause", "definition": " | ".join(removed_clauses)})
+                        else:
+                            report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
+                                "sense_id": sense.get("id", ""), "part_of_speech": sense.get("partOfSpeech", ""),
+                                "flags": "obsolete_rare_or_regional_clause_candidate", "definition": definition})
                     signature = (
                         norm(sense.get("partOfSpeech")), norm(definition),
                         tuple(sorted(norm(x) for x in (sense.get("acceptedAnswers") or []) if isinstance(x, str))),
@@ -358,7 +385,7 @@ def main():
                         is_specialist and norm(word) not in GENERAL_KNOWLEDGE_WHITELIST and
                         (len(senses) > 1 or zipf_frequency(word.casefold(), "en") < 3.5)
                     )
-                    is_outdated = "obsolete_rare_or_regional_sense" in flags
+                    is_outdated = not definition
                     is_named_entity = "proper_name_definition_candidate" in flags
                     safe_remove = (
                         (not definition) or ("direct_self_definition" in flags) or is_name_sense or
@@ -455,6 +482,7 @@ def main():
         "senses_before": total_senses_before,
         "senses_after": total_senses_after,
         "safe_sense_removals": dict(removed_senses),
+        "removed_sense_fragments": dict(removed_sense_fragments),
         "headword_entries_removed": removed_words,
         "shards_changed": changed_files,
         "review_flags": len(report_rows),
