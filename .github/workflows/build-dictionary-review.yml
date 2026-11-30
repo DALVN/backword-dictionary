@@ -11,7 +11,7 @@ on:
       min_zipf:
         description: Minimum English word frequency (Zipf scale)
         required: true
-        default: "3.4"
+        default: "3.0"
       limit:
         description: Maximum candidate rows (0 = no limit)
         required: true
@@ -41,7 +41,7 @@ jobs:
             --limit "${{ inputs.limit || '0' }}" \
             --output build/review-candidates.csv
       - name: Screen candidate queue
-        run: python rebuild/screen_candidates.py build/review-candidates.csv --output build/screened-review-queue.csv
+        run: python rebuild/screen_candidates.py build/review-candidates.csv --min-zipf "${{ inputs.min_zipf || '3.0' }}" --output build/screened-review-queue.csv
       - name: Upload review queue
         uses: actions/upload-artifact@v4
         with:
