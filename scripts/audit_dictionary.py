@@ -369,7 +369,7 @@ def find_circular_synonym_senses(manifest):
 
     edge_senses = defaultdict(list)
     graph = defaultdict(set)
-    synonym_re = re.compile(r"^synonym of\\s+(.+?)[.!]?$", re.I)
+    synonym_re = re.compile(r"^synonym of\s+(.+?)[.!]?$", re.I)
     for word, entry in entries.items():
         for sense in entry.get("senses") or []:
             definition = str(sense.get("definition") or "").strip()
