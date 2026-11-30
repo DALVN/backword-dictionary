@@ -97,7 +97,9 @@ def main() -> None:
             # transparent inflection of it.
             if re.search(rf"\b{re.escape(lemma)}(?:s|es|ed|ing)?\b", definition, re.I):
                 continue
-            if definition not in entries[key]["definitions_seen"]:\n                entries[key]["definitions"].append(definition)\n                entries[key]["definitions_seen"].add(definition)
+            if definition not in entries[key]["definitions_seen"]:
+                entries[key]["definitions"].append(definition)
+                entries[key]["definitions_seen"].add(definition)
 
     rows = []
     for item in entries.values():
