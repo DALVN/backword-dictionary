@@ -43,7 +43,7 @@ BAD_DEFINITION = re.compile(
     r"abbreviation for|initialism for|acronym for)\b",
     re.I,
 )
-MIN_ZIPF = 3.4
+MIN_ZIPF = 3.0
 MAX_WORD_LENGTH = 18
 MIN_WORD_LENGTH = 3
 
