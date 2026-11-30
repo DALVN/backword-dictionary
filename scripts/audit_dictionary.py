@@ -54,6 +54,137 @@ def is_clear_self_definition(word, definition):
     return bool(re.match(rf"^{re.escape(w)}\s+(?:is|means|refers to|:)", d))
 
 
+FORM_OF_RE = re.compile(
+    r"^(?:the )?(?:third-person singular simple present indicative|third-person singular present indicative|"
+    r"third-person singular|simple past and past participle|past tense and past participle|past tense|"
+    r"past participle|present participle and gerund|present participle|gerund|plural|comparative|"
+    r"superlative|simple past|simple present)(?: form)? of\s+([A-Za-z][A-Za-z -]*)[.!]?$",
+    re.I
+)
+DERIV_SUFFIXES = (
+    "lessness", "fulness", "ness", "ment", "tion", "sion", "ity", "ship",
+    "hood", "dom", "ance", "ence", "er", "or", "ist", "ian", "ful",
+    "less", "able", "ible", "ive", "ous", "al", "ic", "ish"
+)
+
+
+def _root_options(word, suffix):
+    stem = word[:-len(suffix)]
+    options = {stem}
+    if stem.endswith("i"):
+        options.add(stem[:-1] + "y")
+    if suffix in {"er", "or", "able", "ible", "ive", "ous", "al", "ic", "ment", "tion", "sion", "ity"}:
+        options.add(stem + "e")
+    if len(stem) > 2 and stem[-1] == stem[-2]:
+        options.add(stem[:-1])
+    return {x for x in options if x and len(x) >= 3}
+
+
+def _root_forms(base, headword):
+    forms = {
+        base, base + "s", base + "es", base + "ed", base + "d", base + "ing",
+        base + "er", base + "ers", base + "ful", base + "fulness",
+        base + "less", base + "lessness", base + "ish"
+    }
+    forms.discard(headword)
+    return forms
+
+
+def build_word_form_removals(manifest):
+    """Find conservative inflection/derivation candidates using dictionary forms and definitions."""
+    entries = {}
+    for difficulty_key in sorted(manifest["difficulties"], key=int):
+        for item in manifest["difficulties"][difficulty_key]["files"]:
+            data = json.loads((ROOT / item["file"]).read_text(encoding="utf-8"))
+            for entry in data:
+                word = norm(entry.get("word"))
+                if word:
+                    entries[word] = entry
+    headwords = set(entries)
+    removals = {}
+
+    # Pure inflection entries: every sense explicitly says it is a form of a base word.
+    for word, entry in entries.items():
+        senses = entry.get("senses") or []
+        bases = []
+        for sense in senses:
+            match = FORM_OF_RE.match(str(sense.get("definition") or "").strip())
+            if not match:
+                bases = []
+                break
+            base = norm(match.group(1))
+            if base not in headwords or base == word:
+                bases = []
+                break
+            bases.append(base)
+        if senses and bases and len(bases) == len(senses):
+            removals[word] = ("inflection_only_headword", ", ".join(sorted(set(bases))))
+            continue
+
+        # Past-tense/past-participle entries may also contain adjective senses derived
+        # from that participle (e.g. "played"). Keep only entries with no other POS.
+        if word.endswith("ed"):
+            past_bases = []
+            for sense in senses:
+                match = re.match(
+                    r"^(?:simple past|past tense|past participle|simple past and past participle|past tense and past participle)(?: form)? of\s+([A-Za-z][A-Za-z -]*)[.!]?$",
+                    str(sense.get("definition") or "").strip(), re.I
+                )
+                if match:
+                    past_bases.append(norm(match.group(1)))
+            if past_bases and all(norm(s.get("partOfSpeech")) in {"verb", "adj"} for s in senses) and all(b in headwords for b in past_bases):
+                removals[word] = ("past_participle_word_form", ", ".join(sorted(set(past_bases))))
+                continue
+
+        # Gerund/participle entries: require an explicit form label and root-linked
+        # wording in every sense, so independent homonyms are not removed.
+        if word.endswith("ing"):
+            stem = word[:-3]
+            bases = {stem, stem + "e"}
+            if len(stem) > 2 and stem[-1] == stem[-2]:
+                bases.add(stem[:-1])
+            for base in sorted(bases):
+                if base not in headwords:
+                    continue
+                has_form_label = any(
+                    re.search(r"(?:present participle|gerund) of\s+" + re.escape(base) + r"\b", str(s.get("definition") or ""), re.I)
+                    for s in senses
+                )
+                forms = _root_forms(base, word)
+                if has_form_label and senses and all(
+                    set(TOKEN_RE.findall(str(s.get("definition") or "").casefold())) & forms
+                    for s in senses
+                ):
+                    removals[word] = ("gerund_or_participle_word_form", base)
+                    break
+            if word in removals:
+                continue
+
+        # Derivational families: require an existing base, an orthographic suffix
+        # pattern, a lexical POS, and explicit base-family wording in definitions.
+        pos_values = {norm(s.get("partOfSpeech")) for s in senses}
+        if not pos_values.issubset({"noun", "adj", "verb", "adv"}):
+            continue
+        for suffix in DERIV_SUFFIXES:
+            if not word.endswith(suffix) or len(word) <= len(suffix) + 2:
+                continue
+            for base in sorted(_root_options(word, suffix)):
+                if base not in headwords or zipf_frequency(base, "en") < 2.0:
+                    continue
+                forms = _root_forms(base, word)
+                mentions = sum(
+                    bool(set(TOKEN_RE.findall(str(s.get("definition") or "").casefold())) & forms)
+                    for s in senses
+                )
+                threshold = 1.0 if suffix in {"ness", "fulness", "lessness", "ity", "ship", "hood", "dom"} else 0.2
+                if senses and mentions / len(senses) >= threshold:
+                    removals[word] = ("derivational_word_family", base)
+                    break
+            if word in removals:
+                break
+    return removals
+
+
 def audit_sense(word, sense, difficulty):
     flags = []
     definition = str(sense.get("definition") or "").strip()
@@ -82,6 +213,9 @@ def main():
 
     manifest_path = ROOT / "dictionary.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    print("Building conservative word-family removals...")
+    word_form_removals = build_word_form_removals(manifest)
+    print(f"Word-family candidates: {len(word_form_removals):,}")
     report_rows = []
     duplicate_words = defaultdict(list)
     total_words = 0
@@ -108,6 +242,16 @@ def main():
                 duplicate_words[key].append((item["file"], word))
                 senses = entry.get("senses") if isinstance(entry.get("senses"), list) else []
                 total_senses_before += len(senses)
+
+                if key in word_form_removals:
+                    reason, base = word_form_removals[key]
+                    report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
+                        "sense_id": "", "part_of_speech": "", "flags": f"auto_removed_{reason}_base_{base}", "definition": ""})
+                    if args.apply:
+                        removed_senses[reason] += len(senses)
+                        removed_words += 1
+                        file_changed = True
+                        continue
 
                 normalized_answer = str(entry.get("normalizedAnswer") or "")
                 if not normalized_answer or norm(normalized_answer) != key:
@@ -228,7 +372,7 @@ def main():
         "senses_before": total_senses_before,
         "senses_after": total_senses_after,
         "safe_sense_removals": dict(removed_senses),
-        "empty_entries_removed": removed_words,
+        "headword_entries_removed": removed_words,
         "shards_changed": changed_files,
         "review_flags": len(report_rows),
         "report": str(report_path),
