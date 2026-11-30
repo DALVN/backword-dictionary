@@ -1,0 +1,34 @@
+{
+  "version": "0.1.0-seed",
+  "status": "candidate-not-for-production",
+  "note": "Initial hand-authored pilot set. Expand and review before production use.",
+  "difficulties": {
+    "1": {
+      "count": 20,
+      "files": [
+        {
+          "file": "d1-001.json",
+          "count": 20
+        }
+      ]
+    },
+    "2": {
+      "count": 20,
+      "files": [
+        {
+          "file": "d2-001.json",
+          "count": 20
+        }
+      ]
+    },
+    "3": {
+      "count": 20,
+      "files": [
+        {
+          "file": "d3-001.json",
+          "count": 20
+        }
+      ]
+    }
+  }
+}
