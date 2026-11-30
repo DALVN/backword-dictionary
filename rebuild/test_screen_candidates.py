@@ -16,6 +16,7 @@ def main():
         {"word":"particle","part_of_speech":"n","zipf_frequency":"4.0","suggested_difficulty":"2","definitions":"a molecule made of two or more atoms","review_notes":""},
         {"word":"nickname","part_of_speech":"n","zipf_frequency":"4.0","suggested_difficulty":"2","definitions":"a surname passed down through a family line","review_notes":""},
         {"word":"harbor","part_of_speech":"n","zipf_frequency":"4.0","suggested_difficulty":"2","definitions":"a sheltered place where ships can anchor safely","review_notes":""},
+        {"word":"bank","part_of_speech":"n","zipf_frequency":"4.5","suggested_difficulty":"1","definitions":"a financial institution that accepts deposits and lends money || the land alongside a river","review_notes":""},
     ]
     with tempfile.TemporaryDirectory() as tmp:
         root=Path(tmp); source=root/"input.csv"; output=root/"screened.csv"
@@ -28,9 +29,12 @@ def main():
             rejected=list(csv.DictReader(f))
         accepted={r["word"] for r in passed}
         rejected_words={r["word"] for r in rejected}
-        assert {"apple","bridge","harbor"} <= accepted, accepted
+        assert {"apple","bridge","harbor","bank"} <= accepted, accepted
         assert {"capital","particle","nickname"} <= rejected_words, rejected_words
         assert all(r["screen_status"]=="PASS_TO_EDITOR" for r in passed)
+        bank=next(r for r in passed if r["word"]=="bank")
+        assert bank["primary_definition"].startswith("a financial institution"), bank["primary_definition"]
+        assert int(bank["retained_sense_count"]) == 2
     print("Screening regression tests passed.")
 
 if __name__=="__main__": main()
