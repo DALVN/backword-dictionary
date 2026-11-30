@@ -31,10 +31,10 @@ VALID_POS = {
 # Flag only explicit domain labels, not ordinary mentions of law, medicine,
 # chemistry, etc. in otherwise general-English definitions.
 SPECIALIST_CUES = re.compile(
-    r"(?:^|[;,.]\\s*)\\((?:medical|medicine|anatomy|pathology|clinical|surgical|"
+    r"(?:^|[;,.]\s*)\((?:medical|medicine|anatomy|pathology|clinical|surgical|"
     r"law|legal|chemistry|chemical|physics|mathematics|mathematical|engineering|"
     r"geology|botany|zoology|taxonomy|biochemistry|pharmacology|linguistics|"
-    r"computer science|electrical engineering|biology|astronomy|statistics|economics|meteorology|ecology|mechanics|architecture|grammar|music theory|electronics|computing|thermodynamics|optics|geography|microbiology|genetics|neuroscience|veterinary medicine|civil engineering|mechanical engineering)\\)\\s*",
+    r"computer science|electrical engineering|biology|astronomy|statistics|economics|meteorology|ecology|mechanics|architecture|grammar|music theory|electronics|computing|thermodynamics|optics|geography|microbiology|genetics|neuroscience|veterinary medicine|civil engineering|mechanical engineering)\)\s*",
     re.I
 )
 TOKEN_RE = re.compile(r"[\w'-]+", re.UNICODE)
