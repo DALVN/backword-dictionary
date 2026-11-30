@@ -15,8 +15,9 @@ from pathlib import Path
 
 try:
     from wordfreq import zipf_frequency
+    from nltk.corpus import wordnet as wn
 except ImportError:
-    print("Missing dependency: wordfreq", file=sys.stderr)
+    print("Missing dependency: wordfreq or nltk", file=sys.stderr)
     raise
 
 ROOT = Path("public/dictionary")
