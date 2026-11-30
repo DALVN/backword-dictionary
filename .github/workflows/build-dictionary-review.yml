@@ -1,6 +1,11 @@
 name: Build dictionary review queue
 
 on:
+  push:
+    branches: [dictionary-rebuild]
+    paths:
+      - '.github/workflows/build-dictionary-review.yml'
+      - 'rebuild/**'
   workflow_dispatch:
     inputs:
       min_zipf:
