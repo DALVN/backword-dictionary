@@ -38,9 +38,14 @@ jobs:
             --min-zipf "${{ inputs.min_zipf || '3.4' }}" \
             --limit "${{ inputs.limit || '0' }}" \
             --output build/review-candidates.csv
+      - name: Screen candidate queue
+        run: python rebuild/screen_candidates.py build/review-candidates.csv --output build/screened-review-queue.csv
       - name: Upload review queue
         uses: actions/upload-artifact@v4
         with:
           name: backword-review-candidates
-          path: build/review-candidates.csv
+          path: |
+            build/review-candidates.csv
+            build/screened-review-queue.csv
+            build/screened-rejections.csv
           retention-days: 14
