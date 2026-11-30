@@ -111,13 +111,6 @@ def main():
                 if not normalized_answer or norm(normalized_answer) != key:
                     report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
                         "sense_id": "", "part_of_speech": "", "flags": "normalized_answer_missing_or_mismatched", "definition": ""})
-                accepted = entry.get("acceptedAnswers")
-                if not isinstance(accepted, list) or not accepted:
-                    report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
-                        "sense_id": "", "part_of_speech": "", "flags": "entry_accepted_answers_missing", "definition": ""})
-                elif normalized_answer and norm(normalized_answer) not in {norm(x) for x in accepted if isinstance(x, str)}:
-                    report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
-                        "sense_id": "", "part_of_speech": "", "flags": "normalized_answer_not_accepted", "definition": ""})
                 variants = entry.get("spellingVariants", [])
                 if not isinstance(variants, list) or len({norm(x) for x in variants if isinstance(x, str)}) != len(variants):
                     report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
@@ -135,6 +128,11 @@ def main():
                         sense.get("difficulty")
                     )
                     flags = audit_sense(word, sense, difficulty)
+                    accepted = sense.get("acceptedAnswers")
+                    if not isinstance(accepted, list) or not accepted:
+                        flags.append("sense_accepted_answers_missing")
+                    elif normalized_answer and norm(normalized_answer) not in {norm(x) for x in accepted if isinstance(x, str)}:
+                        flags.append("normalized_answer_not_accepted")
                     if sense.get("difficulty") != difficulty:
                         flags.append("sense_difficulty_mismatches_shard")
                     safe_remove = (not definition) or ("direct_self_definition" in flags)
