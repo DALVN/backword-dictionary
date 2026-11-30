@@ -31,3 +31,8 @@ Candidate shards must preserve the existing `DictionaryWord` / `WordSense` shape
 ## Bulk candidate pipeline
 
 The GitHub Actions workflow `Build dictionary review queue` builds a frequency-ranked source queue and runs a second-pass heuristic screen. The screen is intentionally conservative but is not a semantic review. See [SCREENING_REPORT.md](SCREENING_REPORT.md) for the latest measured counts and release gate. Candidate rows marked `MACHINE_SCREENED_NEEDS_HUMAN_REVIEW` are not approved game content.
+
+
+## Curated candidate subset
+
+A separate 60-word editorial draft is stored in `rebuild/curated/`. It has 20 entries per difficulty, original definitions, and a dedicated manifest and validator. See [editorial review notes](curated/EDITORIAL_REVIEW.md). It is not production data; the main dictionary and app URL remain unchanged.
