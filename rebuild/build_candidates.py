@@ -86,7 +86,7 @@ def main() -> None:
         key = (lemma, pos)
         if key not in entries:
             entries[key] = {"word": lemma, "pos": pos,
-                            "frequency": frequency, "definitions": set()}
+                            "frequency": frequency, "definitions": [], "definitions_seen": set()}
         for synset in word.synsets():
             definition = " ".join(synset.definition().split())
             if not definition or len(definition) < 18:
@@ -97,7 +97,7 @@ def main() -> None:
             # transparent inflection of it.
             if re.search(rf"\b{re.escape(lemma)}(?:s|es|ed|ing)?\b", definition, re.I):
                 continue
-            entries[key]["definitions"].add(definition)
+            if definition not in entries[key]["definitions_seen"]:\n                entries[key]["definitions"].append(definition)\n                entries[key]["definitions_seen"].add(definition)
 
     rows = []
     for item in entries.values():
@@ -111,7 +111,7 @@ def main() -> None:
             "part_of_speech": item["pos"],
             "zipf_frequency": f,
             "suggested_difficulty": difficulty,
-            "definitions": " || ".join(sorted(item["definitions"])),
+            "definitions": " || ".join(item["definitions"]),
             "editorial_status": "UNREVIEWED",
             "review_notes": "",
         })
