@@ -34,6 +34,12 @@ The successful GitHub Actions artifact contains:
 - `screened-review-queue.csv`: 15,242 rows passed to editorial review.
 - `screened-rejections.csv`: 4,594 rows rejected by heuristics, with reasons.
 
+## Separate curated subset
+
+A separate, independently authored candidate now lives in `rebuild/curated/`. It contains 60 headwords (20 per difficulty), one selected sense per word, original concise definitions, canonical accepted answers, and one documented spelling variant (`skeptical` / `sceptical`). The source-derived review queue is not imported into this subset.
+
+See [curated editorial review](curated/EDITORIAL_REVIEW.md) and [curated manifest](curated/dictionary.json). The subset is an editorial draft, not a production release: the difficulty bands are provisional and native-speaker playtesting is still required to check clue ambiguity and answer acceptance.
+
 ## Release gate
 
 Do not copy this queue into `public/dictionary/` or change the game’s dictionary URL based on these results. Next work is sense-level editorial selection, original concise definitions, answer-equivalence mapping, difficulty calibration, and a second validation pass. The live dictionary remains unchanged.
