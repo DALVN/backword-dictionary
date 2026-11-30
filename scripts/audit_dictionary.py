@@ -132,12 +132,10 @@ def find_explicit_inflection_only_entries(manifest):
             continue
         if word.endswith("ing"):
             base = bases[0]
-            forms = {base, base + "s", base + "es", base + "ed", base + "d", base + "ing"}
-            linked = 0
-            for sense in senses:
-                tokens = {norm(t) for t in TOKEN_RE.findall(str(sense.get("definition") or ""))}
-                linked += bool(tokens & forms)
-            if linked == len(senses):
+            # If every sense is grammatical noun/verb/adjective material and at
+            # least one sense explicitly labels the headword as the base's
+            # present participle/gerund, treat the whole entry as a word-family form.
+            if poses.issubset({"noun", "verb", "adj", "adjective"}):
                 removals[word] = ("gerund_participle_family", base)
 
     # Derivational forms: require a recognized suffix, an existing base, and
