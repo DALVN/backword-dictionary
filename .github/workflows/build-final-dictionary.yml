@@ -5,6 +5,10 @@ on:
     branches: [final-dictionary-build]
   workflow_dispatch:
 
+concurrency:
+  group: final-dictionary-build
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
