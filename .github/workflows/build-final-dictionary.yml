@@ -29,7 +29,8 @@ jobs:
           git checkout origin/main -- public/dictionary
       - name: Install offline audit dependency
         run: |
-          python -m pip install --upgrade pip wordfreq
+          python -m pip install --upgrade pip wordfreq nltk
+          python -m nltk.downloader wordnet omw-1.4
       - name: Apply deterministic cleanup
         run: python scripts/audit_dictionary.py --apply
       - name: Validate all dictionary shards and manifest counts
