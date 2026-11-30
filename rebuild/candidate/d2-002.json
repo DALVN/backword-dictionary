@@ -1,0 +1,402 @@
+[
+  {
+    "word": "adapt",
+    "normalizedAnswer": "ADAPT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-adapt",
+        "partOfSpeech": "verb",
+        "definition": "To change your behavior or approach to suit a new situation.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "adapt"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "accurate",
+    "normalizedAnswer": "ACCURATE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-accurate",
+        "partOfSpeech": "adjective",
+        "definition": "Correct and free from mistakes.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "accurate"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "apparent",
+    "normalizedAnswer": "APPARENT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-apparent",
+        "partOfSpeech": "adjective",
+        "definition": "Easy to notice or understand; seeming to be true.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "apparent"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "approach",
+    "normalizedAnswer": "APPROACH",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-approach",
+        "partOfSpeech": "noun",
+        "definition": "A way of dealing with a task, problem, or situation.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "approach"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "assess",
+    "normalizedAnswer": "ASSESS",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-assess",
+        "partOfSpeech": "verb",
+        "definition": "To judge the quality, value, or importance of something.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "assess"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "assume",
+    "normalizedAnswer": "ASSUME",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-assume",
+        "partOfSpeech": "verb",
+        "definition": "To accept something as true without having proof.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "assume"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "beneficial",
+    "normalizedAnswer": "BENEFICIAL",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-beneficial",
+        "partOfSpeech": "adjective",
+        "definition": "Producing a helpful or positive result.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "beneficial"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "capacity",
+    "normalizedAnswer": "CAPACITY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-capacity",
+        "partOfSpeech": "noun",
+        "definition": "The maximum amount that something can contain or produce.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "capacity"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "clarify",
+    "normalizedAnswer": "CLARIFY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-clarify",
+        "partOfSpeech": "verb",
+        "definition": "To make something easier to understand by giving more information.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "clarify"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "complex",
+    "normalizedAnswer": "COMPLEX",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-complex",
+        "partOfSpeech": "adjective",
+        "definition": "Made of many connected parts and therefore not simple.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "complex"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "conclude",
+    "normalizedAnswer": "CONCLUDE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-conclude",
+        "partOfSpeech": "verb",
+        "definition": "To reach a decision or judgment after thinking about something.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "conclude"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "consistent",
+    "normalizedAnswer": "CONSISTENT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-consistent",
+        "partOfSpeech": "adjective",
+        "definition": "Staying the same in behavior, quality, or pattern over time.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "consistent"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "contribute",
+    "normalizedAnswer": "CONTRIBUTE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-contribute",
+        "partOfSpeech": "verb",
+        "definition": "To give something, such as time, money, or ideas, to help achieve a result.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "contribute"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "decline",
+    "normalizedAnswer": "DECLINE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-decline",
+        "partOfSpeech": "verb",
+        "definition": "To become smaller, weaker, or less in amount or quality.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "decline"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "demonstrate",
+    "normalizedAnswer": "DEMONSTRATE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-demonstrate",
+        "partOfSpeech": "verb",
+        "definition": "To show clearly how something works or that something is true.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "demonstrate"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "distinct",
+    "normalizedAnswer": "DISTINCT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-distinct",
+        "partOfSpeech": "adjective",
+        "definition": "Clearly different from something else.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "distinct"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "emerge",
+    "normalizedAnswer": "EMERGE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-emerge",
+        "partOfSpeech": "verb",
+        "definition": "To appear or become known after being hidden or unclear.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "emerge"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "emphasize",
+    "normalizedAnswer": "EMPHASIZE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-emphasize",
+        "partOfSpeech": "verb",
+        "definition": "To give special importance or attention to something.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "emphasize"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "establish",
+    "normalizedAnswer": "ESTABLISH",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-establish",
+        "partOfSpeech": "verb",
+        "definition": "To create something that is intended to continue or become accepted.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "establish"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "evident",
+    "normalizedAnswer": "EVIDENT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-evident",
+        "partOfSpeech": "adjective",
+        "definition": "Clear to see or understand.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "evident"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "flexible",
+    "normalizedAnswer": "FLEXIBLE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-flexible",
+        "partOfSpeech": "adjective",
+        "definition": "Able to bend or change without breaking or causing difficulty.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "flexible"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "fundamental",
+    "normalizedAnswer": "FUNDAMENTAL",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-fundamental",
+        "partOfSpeech": "adjective",
+        "definition": "Forming a necessary or basic part of something.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "fundamental"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "interpret",
+    "normalizedAnswer": "INTERPRET",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-interpret",
+        "partOfSpeech": "verb",
+        "definition": "To explain the meaning of something or understand it in a particular way.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "interpret"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "modify",
+    "normalizedAnswer": "MODIFY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-modify",
+        "partOfSpeech": "verb",
+        "definition": "To make changes to something, usually without replacing it completely.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "modify"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "obtain",
+    "normalizedAnswer": "OBTAIN",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d2-obtain",
+        "partOfSpeech": "verb",
+        "definition": "To get something through effort, action, or a process.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "obtain"
+        ]
+      }
+    ]
+  }
+]
