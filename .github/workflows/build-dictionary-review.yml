@@ -34,6 +34,8 @@ jobs:
         run: pip install -r rebuild/requirements.txt
       - name: Test candidate screening
         run: python rebuild/test_screen_candidates.py
+      - name: Validate curated candidate
+        run: node rebuild/validate_curated.mjs
       - name: Export candidates
         run: |
           python rebuild/build_candidates.py \
