@@ -78,10 +78,9 @@ def audit_sense(word, sense, difficulty):
 
 FORM_OF_RE = re.compile(
     r"^(?:(?:the )?(?:plural|third[- ]person singular|simple past|past tense|past participle|"
-    r"present participle|gerund|comparative|superlative)(?: form)? of)\\s+([A-Za-z][A-Za-z -]*)[.!]?$",
+    r"present participle|gerund|comparative|superlative)(?: form)? of)\s+([A-Za-z][A-Za-z -]*)[.!]?$",
     re.I
 )
-
 
 def find_explicit_inflection_only_entries(manifest):
     """Remove only headwords whose every sense explicitly labels it as a form of an existing headword."""
