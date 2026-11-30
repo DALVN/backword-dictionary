@@ -70,7 +70,7 @@ def main() -> None:
         pos = word.pos
         if pos not in {"n", "v", "a", "r"}:
             continue
-        if not lemma.isascii() or NAME_STYLE.fullmatch(lemma) is None:
+        if not lemma.isascii() or NAME_STYLE.search(lemma):
             continue
         if not (MIN_WORD_LENGTH <= len(lemma) <= MAX_WORD_LENGTH):
             continue
