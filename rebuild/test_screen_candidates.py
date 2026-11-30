@@ -13,7 +13,7 @@ def main():
         {"word":"apple","part_of_speech":"n","zipf_frequency":"4.2","suggested_difficulty":"2","definitions":"edible fruit produced by a tree","review_notes":""},
         {"word":"bridge","part_of_speech":"n","zipf_frequency":"4.1","suggested_difficulty":"2","definitions":"a structure built to cross a river or road","review_notes":""},
         {"word":"capital","part_of_speech":"n","zipf_frequency":"4.0","suggested_difficulty":"2","definitions":"the capital of a country where its government is based","review_notes":""},
-        {"word":"molecule","part_of_speech":"n","zipf_frequency":"4.0","suggested_difficulty":"2","definitions":"a tiny particle made of two or more atoms","review_notes":""},
+        {"word":"particle","part_of_speech":"n","zipf_frequency":"4.0","suggested_difficulty":"2","definitions":"a molecule made of two or more atoms","review_notes":""},
         {"word":"nickname","part_of_speech":"n","zipf_frequency":"4.0","suggested_difficulty":"2","definitions":"a surname passed down through a family line","review_notes":""},
         {"word":"harbor","part_of_speech":"n","zipf_frequency":"4.0","suggested_difficulty":"2","definitions":"a sheltered place where ships can anchor safely","review_notes":""},
     ]
@@ -29,7 +29,7 @@ def main():
         accepted={r["word"] for r in passed}
         rejected_words={r["word"] for r in rejected}
         assert {"apple","bridge","harbor"} <= accepted, accepted
-        assert {"capital","molecule","nickname"} <= rejected_words, rejected_words
+        assert {"capital","particle","nickname"} <= rejected_words, rejected_words
         assert all(r["screen_status"]=="PASS_TO_EDITOR" for r in passed)
     print("Screening regression tests passed.")
 
