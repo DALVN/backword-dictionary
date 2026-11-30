@@ -1,0 +1,322 @@
+[
+  {
+    "word": "apple",
+    "normalizedAnswer": "APPLE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-apple",
+        "partOfSpeech": "noun",
+        "definition": "A round fruit with firm flesh and seeds in the middle.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "apple"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "bridge",
+    "normalizedAnswer": "BRIDGE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-bridge",
+        "partOfSpeech": "noun",
+        "definition": "A structure built over a river, road, or gap so people or vehicles can cross.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "bridge"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "candle",
+    "normalizedAnswer": "CANDLE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-candle",
+        "partOfSpeech": "noun",
+        "definition": "A stick of wax with a wick that gives light when it burns.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "candle"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "borrow",
+    "normalizedAnswer": "BORROW",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-borrow",
+        "partOfSpeech": "verb",
+        "definition": "To take something for a while and agree to give it back.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "borrow"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "whisper",
+    "normalizedAnswer": "WHISPER",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-whisper",
+        "partOfSpeech": "verb",
+        "definition": "To speak very quietly so that only nearby people can hear.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hungry",
+    "normalizedAnswer": "HUNGRY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-hungry",
+        "partOfSpeech": "adjective",
+        "definition": "Needing or wanting food.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "hungry"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "repair",
+    "normalizedAnswer": "REPAIR",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-repair",
+        "partOfSpeech": "verb",
+        "definition": "To fix something that is broken or damaged.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "repair"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "journey",
+    "normalizedAnswer": "JOURNEY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-journey",
+        "partOfSpeech": "noun",
+        "definition": "The act of travelling from one place to another.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "journey"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "blanket",
+    "normalizedAnswer": "BLANKET",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-blanket",
+        "partOfSpeech": "noun",
+        "definition": "A large piece of warm cloth used to cover a person in bed.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "blanket"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "pocket",
+    "normalizedAnswer": "POCKET",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-pocket",
+        "partOfSpeech": "noun",
+        "definition": "A small cloth bag sewn into clothing for carrying things.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "pocket"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "polite",
+    "normalizedAnswer": "POLITE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-polite",
+        "partOfSpeech": "adjective",
+        "definition": "Showing respect and good manners toward other people.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "polite"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "discover",
+    "normalizedAnswer": "DISCOVER",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-discover",
+        "partOfSpeech": "verb",
+        "definition": "To find something or learn about it for the first time.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "discover"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "smooth",
+    "normalizedAnswer": "SMOOTH",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-smooth",
+        "partOfSpeech": "adjective",
+        "definition": "Having an even surface with no rough parts.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "smooth"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "invite",
+    "normalizedAnswer": "INVITE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-invite",
+        "partOfSpeech": "verb",
+        "definition": "To ask someone to come to an event or visit.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "invite"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "danger",
+    "normalizedAnswer": "DANGER",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-danger",
+        "partOfSpeech": "noun",
+        "definition": "The possibility that someone or something may be harmed.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "danger"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "harvest",
+    "normalizedAnswer": "HARVEST",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-harvest",
+        "partOfSpeech": "noun",
+        "definition": "The act of gathering crops when they are ready.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "harvest"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ordinary",
+    "normalizedAnswer": "ORDINARY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-ordinary",
+        "partOfSpeech": "adjective",
+        "definition": "Normal or usual, rather than special or unusual.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "ordinary"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "patient",
+    "normalizedAnswer": "PATIENT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-patient",
+        "partOfSpeech": "adjective",
+        "definition": "Able to wait calmly without becoming annoyed.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "patient"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "protect",
+    "normalizedAnswer": "PROTECT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-protect",
+        "partOfSpeech": "verb",
+        "definition": "To keep someone or something safe from harm.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "shallow",
+    "normalizedAnswer": "SHALLOW",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d1-shallow",
+        "partOfSpeech": "adjective",
+        "definition": "Not deep; having only a short distance from top to bottom.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "shallow"
+        ]
+      }
+    ]
+  }
+]
