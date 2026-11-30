@@ -106,7 +106,7 @@ def is_proper_name_sense(sense):
         return True
     definition = str(sense.get("definition") or "").strip()
     urban_entity_cue = re.search(
-        r"^(?i:the\\s+)?(?:(?i:capital\\s+and\\s+)?(?i:largest\\s+)?(?i:city|town)\\s+(?i:of|in)\\s+)[A-Z][A-Za-z\\u00C0-\\u024F'-]+",
+        r"^(?i:the\s+)?(?:(?i:capital\s+and\s+)?(?i:largest\s+)?(?i:city|town)\s+(?i:of|in)\s+)[A-Z][A-Za-z\u00C0-\u024F'-]+",
         definition
     )
     return bool(
