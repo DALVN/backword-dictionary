@@ -6,10 +6,10 @@ from pathlib import Path
 STOP = set("""a an the and or but if then else when while because as at by for from in into of on onto out over under to up down with without within about above below after before between through during against among around across behind beside near beyond per since than until via is am are was were be been being have has had having do does did doing can could may might must shall should will would ought i me my mine we us our ours you your yours he him his she her hers it its they them their theirs this that these those who whom whose which what where why how not no nor so too very just also only own same such there here all any both each few more most other some much many every either neither one ones once twice""".split())
 
 # These terms are reliable warning signs of domain-specific senses, not a complete ontology.
-SPECIALIST = re.compile(r"\\b(?:anatomy|botany|chemistry|computing|computer science|economics|engineering|genetics|geology|jurisprudence|linguistics|mathematics|medicine|medical|pathology|pharmacology|physics|physiology|statistics|taxonomy|zoology|enzyme|chromosome|neuron|molecule|isotope|polynomial|algorithm|myocardium|leukocyte|haematology|hematology|subspecies|genotype|phenotype|morpheme|phoneme|allomorph|eigenvalue|eigenvector)\\b", re.I)
-ENTITY = re.compile(r"\\b(?:United States|American|British|English|French|German|Canadian|Australian|New York|London|Hollywood|Middle Ages|Wicca|Christian|Catholic|Buddhist|Islamic)\\b")
-NAME_CUES = re.compile(r"\\b(?:surname|family name|given name|born in|named after|city of|town of|village of|capital of|brand of|company called|fictional character|mythical character|proper name)\\b", re.I)
-ACRONYM_CUES = re.compile(r"\\b(?:abbreviation|initialism|acronym|operating system|computer system|government department)\\b", re.I)
+SPECIALIST = re.compile(r"\b(?:anatomy|botany|chemistry|computing|computer science|economics|engineering|genetics|geology|jurisprudence|linguistics|mathematics|medicine|medical|pathology|pharmacology|physics|physiology|statistics|taxonomy|zoology|enzyme|chromosome|neuron|molecule|isotope|polynomial|algorithm|myocardium|leukocyte|haematology|hematology|subspecies|genotype|phenotype|morpheme|phoneme|allomorph|eigenvalue|eigenvector)\b", re.I)
+ENTITY = re.compile(r"\b(?:United States|American|British|English|French|German|Canadian|Australian|New York|London|Hollywood|Middle Ages|Wicca|Christian|Catholic|Buddhist|Islamic)\b")
+NAME_CUES = re.compile(r"\b(?:surname|family name|given name|born in|named after|city of|town of|village of|capital of|brand of|company called|fictional character|mythical character|proper name)\b", re.I)
+ACRONYM_CUES = re.compile(r"\b(?:abbreviation|initialism|acronym|operating system|computer system|government department)\b", re.I)
 INCOMPLETE = re.compile(r"^(?:of |to |in |on |at |for |from |with |without |by |having |being |used of |relating to |pertaining to |characterized by )", re.I)
 MIN_WORDS, MAX_WORDS = 5, 26
 
@@ -43,8 +43,8 @@ def main():
                 if SPECIALIST.search(s) or NAME_CUES.search(s) or ACRONYM_CUES.search(s): continue
                 if ENTITY.search(s): continue
                 if INCOMPLETE.search(s): continue
-                if re.search(rf"\\b{re.escape(w)}(?:s|es|ed|ing)?\\b", s, re.I): continue
-                if re.search(r"\\b(?:surname|abbreviation|acronym|initialism)\\b", s, re.I): continue
+                if re.search(rf"\b{re.escape(w)}(?:s|es|ed|ing)?\b", s, re.I): continue
+                if re.search(r"\b(?:surname|abbreviation|acronym|initialism)\b", s, re.I): continue
                 senses.append(s)
             # Do not retain a headword unless at least one definition survives.
             if not senses:
