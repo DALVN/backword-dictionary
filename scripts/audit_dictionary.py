@@ -77,8 +77,10 @@ def audit_sense(word, sense, difficulty):
 
 
 FORM_OF_RE = re.compile(
-    r"^(?:(?:the )?(?:plural|third[- ]person singular|simple past|past tense|past participle|"
-    r"present participle|gerund|comparative|superlative)(?: form)? of)\s+([A-Za-z][A-Za-z -]*)[.!]?$",
+    r"^(?:(?:the )?(?:plural|third[- ]person singular(?: simple present indicative| present indicative)?|"
+    r"simple past(?: and past participle)?|past tense(?: and past participle)?|past participle|"
+    r"present participle(?: and gerund)?|gerund|comparative|superlative)(?: form)? of)\s+"
+    r"([A-Za-z][A-Za-z -]*)[.!]?$",
     re.I
 )
 
