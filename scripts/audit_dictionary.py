@@ -56,7 +56,7 @@ def rewrite_redundant_headword_prefix(word, definition):
     """Remove a redundant 'HEADWORD is/means/refers to' wrapper when the gloss stands alone."""
     raw = str(definition or "").strip()
     match = re.match(
-        rf"^{re.escape(str(word).strip())}\\s+(?:is|means|refers to)\\s+(.+)$",
+        rf"^{re.escape(str(word).strip())}\s+(?:is|means|refers to)\s+(.+)$",
         raw, re.I
     )
     if not match:
