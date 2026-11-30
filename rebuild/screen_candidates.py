@@ -7,7 +7,7 @@ STOP = set("""a an the and or but if then else when while because as at by for f
 
 # These terms are reliable warning signs of domain-specific senses, not a complete ontology.
 SPECIALIST = re.compile(r"\b(?:anatomy|botany|chemistry|computing|computer science|economics|engineering|genetics|geology|jurisprudence|linguistics|mathematics|medicine|medical|pathology|pharmacology|physics|physiology|statistics|taxonomy|zoology|enzyme|chromosome|neuron|molecule|isotope|polynomial|algorithm|myocardium|leukocyte|haematology|hematology|subspecies|genotype|phenotype|morpheme|phoneme|allomorph|eigenvalue|eigenvector)\b", re.I)
-ENTITY = re.compile(r"\b(?:United States|American|British|English|French|German|Canadian|Australian|New York|London|Hollywood|Middle Ages|Wicca|Christian|Catholic|Buddhist|Islamic)\b")
+ENTITY = re.compile(r"\b(?:United States|American|British|English|French|German|Canadian|Australian|New York|London|Hollywood|Middle Ages|Wicca|Christian|Catholic|Buddhist|Islamic)\b", re.I)
 NAME_CUES = re.compile(r"\b(?:surname|family name|given name|born in|named after|city of|town of|village of|capital of|brand of|company called|fictional character|mythical character|proper name)\b", re.I)
 ACRONYM_CUES = re.compile(r"\b(?:abbreviation|initialism|acronym|operating system|computer system|government department)\b", re.I)
 INCOMPLETE = re.compile(r"^(?:of |to |in |on |at |for |from |with |without |by |having |being |used of |relating to |pertaining to |characterized by )", re.I)
