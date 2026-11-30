@@ -57,10 +57,15 @@ jobs:
                           assert str(sense.get("definition") or "").strip(), f"{path}: empty definition for {entry['word']}"
                           assert isinstance(sense.get("acceptedAnswers"), list) and sense["acceptedAnswers"], f"{path}: no acceptedAnswers for {entry['word']}"
                           assert sense.get("difficulty") == int(difficulty), f"{path}: difficulty mismatch for {entry['word']}"
+                      seen.add(entry["word"].casefold())
                   group_total += len(rows)
               assert group_total == group["count"], f"difficulty {difficulty}: group count mismatch"
               total += group_total
-          print(f"Validated {total:,} entries across all manifest shards.")
+          required_roots = {"play", "dog", "child", "run", "nation", "photosynthesis"}
+          forbidden_forms = {"plays", "played", "playing", "player", "playful", "playfulness", "dogs", "children", "london"}
+          assert required_roots <= seen, f"Missing root/general words: {sorted(required_roots - seen)}"
+          assert not (forbidden_forms & seen), f"Derived forms or names remain: {sorted(forbidden_forms & seen)}"
+          print(f"Validated {total:,} entries across all manifest shards and root-form smoke tests.")
           PY
       - name: Upload final candidate and audit summary
         uses: actions/upload-artifact@v4
