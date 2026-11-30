@@ -63,29 +63,29 @@ GENERAL_KNOWLEDGE_WHITELIST = {
     "pressure", "matter", "water", "air", "earth", "sun"
 }
 GIVEN_NAME_CUE = re.compile(
-    r"^(?:a|an)\\s+(?:(?:male|female|masculine|feminine|British|Scottish|Irish|Dutch|Hebrew|"
-    r"Arabic|Persian|German|French|English|Old Norse)\\s+)*(?:given name|first name|forename|"
-    r"surname|family name|last name)\\b", re.I
+    r"^(?:a|an)\s+(?:(?:male|female|masculine|feminine|British|Scottish|Irish|Dutch|Hebrew|"
+    r"Arabic|Persian|German|French|English|Old Norse)\s+)*(?:given name|first name|forename|"
+    r"surname|family name|last name)\b", re.I
 )
 PLACE_NAME_CUE = re.compile(
-    r"^(?:a|an|the)\\s+(?:(?:port|coastal|capital|unincorporated|census-designated|small|large|"
-    r"ancient|historic|northern|southern|eastern|western)\\s+)*(?:city|town|village|hamlet|river|"
+    r"^(?:a|an|the)\s+(?:(?:port|coastal|capital|unincorporated|census-designated|small|large|"
+    r"ancient|historic|northern|southern|eastern|western)\s+)*(?:city|town|village|hamlet|river|"
     r"lake|mountain|mountain range|island|peninsula|province|county|state|country|bay|sea|ocean|"
-    r"desert|strait|waterfall)\\s+(?:in|of|near|on|off|along|within)\\s+(?:the\\s+)?[A-Z]", re.I
+    r"desert|strait|waterfall)\s+(?:in|of|near|on|off|along|within)\s+(?:the\s+)?[A-Z]", re.I
 )
-CAPITAL_NAME_CUE = re.compile(r"^(?:the\\s+)?(?:(?:state|provincial|national|regional)\\s+)?capital\\s+of\\s+(?:the\\s+)?[A-Z]", re.I)
+CAPITAL_NAME_CUE = re.compile(r"^(?:the\s+)?(?:(?:state|provincial|national|regional)\s+)?capital\s+of\s+(?:the\s+)?[A-Z]", re.I)
 FICTIONAL_ENTITY_CUE = re.compile(
-    r"^(?:a|an|the)\\s+fictional\\s+(?:character|person|figure|state|organization)\\b|"
-    r"^(?:a|an|the)\\s+character\\s+(?:in|from)\\s+(?:the\\s+)?[A-Z]", re.I
+    r"^(?:a|an|the)\s+fictional\s+(?:character|person|figure|state|organization)\b|"
+    r"^(?:a|an|the)\s+character\s+(?:in|from)\s+(?:the\s+)?[A-Z]", re.I
 )
 BRAND_NAME_CUE = re.compile(
-    r"^(?:a|an|the)\\s+(?:registered\\s+)?(?:trademark|trade name|brand name)\\s+(?:of|for)\\b|"
-    r"^(?:a|an|the)\\s+brand\\s+(?:of|for)\\s+[A-Z]|"
-    r"^(?:a|an|the)\\s+(?:company|organization|institution)\\s+(?:named|called)\\s+[A-Z]", re.I
+    r"^(?:a|an|the)\s+(?:registered\s+)?(?:trademark|trade name|brand name)\s+(?:of|for)\b|"
+    r"^(?:a|an|the)\s+brand\s+(?:of|for)\s+[A-Z]|"
+    r"^(?:a|an|the)\s+(?:company|organization|institution)\s+(?:named|called)\s+[A-Z]", re.I
 )
 LANGUAGE_NAME_CUE = re.compile(
-    r"^(?:a|an|the)\\s+(?:[A-Z][A-Za-z'-]+\\s+)?language\\s+(?:spoken|used|of)\\s+"
-    r"(?:(?:in|by)\\s+)?[A-Z]", re.I
+    r"^(?:a|an|the)\s+(?:[A-Z][A-Za-z'-]+\s+)?language\s+(?:spoken|used|of)\s+"
+    r"(?:(?:in|by)\s+)?[A-Z]", re.I
 )
 
 
