@@ -1,32 +1,44 @@
 {
-  "version": "0.1.0-seed",
+  "version": "0.2.0-seed",
   "status": "candidate-not-for-production",
   "note": "Initial hand-authored pilot set. Expand and review before production use.",
   "difficulties": {
     "1": {
-      "count": 20,
+      "count": 45,
       "files": [
         {
           "file": "d1-001.json",
           "count": 20
+        },
+        {
+          "file": "d1-002.json",
+          "count": 25
         }
       ]
     },
     "2": {
-      "count": 20,
+      "count": 45,
       "files": [
         {
           "file": "d2-001.json",
           "count": 20
+        },
+        {
+          "file": "d2-002.json",
+          "count": 25
         }
       ]
     },
     "3": {
-      "count": 20,
+      "count": 45,
       "files": [
         {
           "file": "d3-001.json",
           "count": 20
+        },
+        {
+          "file": "d3-002.json",
+          "count": 25
         }
       ]
     }
