@@ -33,7 +33,8 @@ def main():
         assert {"capital","particle","nickname"} <= rejected_words, rejected_words
         assert all(r["screen_status"]=="PASS_TO_EDITOR" for r in passed)
         bank=next(r for r in passed if r["word"]=="bank")
-        assert bank["primary_definition"].startswith("a financial institution"), bank["primary_definition"]
+        assert bank["source_first_definition"].startswith("a financial institution"), bank["source_first_definition"]
+        assert bank["sense_order_status"] == "SOURCE_ORDER_UNVERIFIED_NOT_A_DEFAULT_GAME_SENSE"
         assert int(bank["retained_sense_count"]) == 2
     print("Screening regression tests passed.")
 
