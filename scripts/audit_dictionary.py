@@ -151,10 +151,12 @@ def build_word_form_removals(manifest):
                     for s in senses
                 )
                 forms = _root_forms(base, word)
-                if has_form_label and senses and all(
-                    set(TOKEN_RE.findall(str(s.get("definition") or "").casefold())) & forms
+                forms.add(word)
+                linked_senses = sum(
+                    bool(set(TOKEN_RE.findall(str(s.get("definition") or "").casefold())) & forms)
                     for s in senses
-                ):
+                )
+                if has_form_label and senses and linked_senses / len(senses) >= 0.4:
                     removals[word] = ("gerund_or_participle_word_form", base)
                     break
             if word in removals:
@@ -176,7 +178,7 @@ def build_word_form_removals(manifest):
                     bool(set(TOKEN_RE.findall(str(s.get("definition") or "").casefold())) & forms)
                     for s in senses
                 )
-                threshold = 0.15 if suffix in {"ness", "ity"} else (1.0 if suffix in {"ship", "hood", "dom"} else 0.2)
+                threshold = 0.15 if suffix in {"ness", "ity"} else (0.1 if suffix == "ful" else (1.0 if suffix in {"ship", "hood", "dom"} else 0.2))
                 if senses and mentions / len(senses) >= threshold:
                     removals[word] = ("derivational_word_family", base)
                     break
