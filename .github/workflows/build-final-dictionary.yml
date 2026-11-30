@@ -3,6 +3,9 @@ name: Build final dictionary candidate
 on:
   push:
     branches: [final-dictionary-build]
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
   workflow_dispatch:
 
 concurrency:
