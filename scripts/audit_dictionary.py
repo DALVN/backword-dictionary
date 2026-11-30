@@ -137,9 +137,15 @@ def main():
                         flags.append("normalized_answer_not_accepted")
                     if sense.get("difficulty") != difficulty:
                         flags.append("sense_difficulty_mismatches_shard")
-                    safe_remove = (not definition) or ("direct_self_definition" in flags)
+                    # A Wiktionary-style "name" POS denotes proper-name senses,
+                    # place/person/entity names, or initialisms. Remove the sense only;
+                    # retain the headword whenever another ordinary sense remains.
+                    is_name_sense = norm(sense.get("partOfSpeech")) == "name"
+                    safe_remove = (not definition) or ("direct_self_definition" in flags) or is_name_sense
                     if args.apply and safe_remove:
-                        reason = "empty_definition" if not definition else "direct_self_definition"
+                        reason = ("empty_definition" if not definition else
+                                  "direct_self_definition" if "direct_self_definition" in flags else
+                                  "proper_name_pos_sense")
                         removed_senses[reason] += 1
                         report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
                             "sense_id": sense.get("id", ""), "part_of_speech": sense.get("partOfSpeech", ""),
