@@ -67,7 +67,7 @@ def main() -> None:
     entries: dict[tuple[str, str], dict] = {}
     for word in lexicon.words():
         lemma = clean_lemma(word.lemma())
-        pos = word.pos()
+        pos = word.pos
         if pos not in {"n", "v", "a", "r"}:
             continue
         if not lemma.isascii() or NAME_STYLE.fullmatch(lemma) is None:
