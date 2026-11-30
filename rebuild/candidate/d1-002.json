@@ -1,0 +1,402 @@
+[
+  {
+    "word": "bicycle",
+    "normalizedAnswer": "BICYCLE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-bicycle",
+        "partOfSpeech": "noun",
+        "definition": "A vehicle with two wheels that a person moves by pushing pedals.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "bicycle"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "kitchen",
+    "normalizedAnswer": "KITCHEN",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-kitchen",
+        "partOfSpeech": "noun",
+        "definition": "A room where food is prepared and cooked.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "kitchen"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "traffic",
+    "normalizedAnswer": "TRAFFIC",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-traffic",
+        "partOfSpeech": "noun",
+        "definition": "Vehicles moving along a road or street.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "traffic"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "sunlight",
+    "normalizedAnswer": "SUNLIGHT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-sunlight",
+        "partOfSpeech": "noun",
+        "definition": "Light that comes from the sun.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "sunlight"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "neighbor",
+    "normalizedAnswer": "NEIGHBOR",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-neighbor",
+        "partOfSpeech": "noun",
+        "definition": "A person who lives near you.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "neighbor"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "thirsty",
+    "normalizedAnswer": "THIRSTY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-thirsty",
+        "partOfSpeech": "adjective",
+        "definition": "Needing or wanting a drink.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "thirsty"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "careful",
+    "normalizedAnswer": "CAREFUL",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-careful",
+        "partOfSpeech": "adjective",
+        "definition": "Taking steps to avoid mistakes or danger.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "careful"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "explain",
+    "normalizedAnswer": "EXPLAIN",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-explain",
+        "partOfSpeech": "verb",
+        "definition": "To make an idea or situation easier to understand.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "explain"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "measure",
+    "normalizedAnswer": "MEASURE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-measure",
+        "partOfSpeech": "verb",
+        "definition": "To find the size, amount, or length of something.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "measure"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "replace",
+    "normalizedAnswer": "REPLACE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-replace",
+        "partOfSpeech": "verb",
+        "definition": "To take the place of something or put something new in its place.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "replace"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "borrower",
+    "normalizedAnswer": "BORROWER",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-borrower",
+        "partOfSpeech": "noun",
+        "definition": "A person who receives something temporarily and must return it.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "borrower"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "empty",
+    "normalizedAnswer": "EMPTY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-empty",
+        "partOfSpeech": "adjective",
+        "definition": "Containing nothing or no one.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "empty"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "crowded",
+    "normalizedAnswer": "CROWDED",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-crowded",
+        "partOfSpeech": "adjective",
+        "definition": "Containing many people or things close together.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "crowded"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "weather",
+    "normalizedAnswer": "WEATHER",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-weather",
+        "partOfSpeech": "noun",
+        "definition": "The condition of the air outside, such as whether it is sunny, windy, or rainy.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "weather"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "climb",
+    "normalizedAnswer": "CLIMB",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-climb",
+        "partOfSpeech": "verb",
+        "definition": "To move upward using your hands and feet or by stepping.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "climb"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "collect",
+    "normalizedAnswer": "COLLECT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-collect",
+        "partOfSpeech": "verb",
+        "definition": "To bring things together in one place.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "collect"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "delicious",
+    "normalizedAnswer": "DELICIOUS",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-delicious",
+        "partOfSpeech": "adjective",
+        "definition": "Having a very pleasant taste.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "delicious"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "entrance",
+    "normalizedAnswer": "ENTRANCE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-entrance",
+        "partOfSpeech": "noun",
+        "definition": "A door or other place through which people can enter.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "entrance"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "message",
+    "normalizedAnswer": "MESSAGE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-message",
+        "partOfSpeech": "noun",
+        "definition": "Information sent from one person to another.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "message"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "quietly",
+    "normalizedAnswer": "QUIETLY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-quietly",
+        "partOfSpeech": "adverb",
+        "definition": "In a way that makes little or no noise.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "quietly"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "protective",
+    "normalizedAnswer": "PROTECTIVE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-protective",
+        "partOfSpeech": "adjective",
+        "definition": "Intended to keep someone or something safe from harm.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "protective"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "return",
+    "normalizedAnswer": "RETURN",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-return",
+        "partOfSpeech": "verb",
+        "definition": "To go or come back to a place or person.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "return"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "careless",
+    "normalizedAnswer": "CARELESS",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-careless",
+        "partOfSpeech": "adjective",
+        "definition": "Not giving enough attention to avoid mistakes or harm.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "careless"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "weekly",
+    "normalizedAnswer": "WEEKLY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-weekly",
+        "partOfSpeech": "adjective",
+        "definition": "Happening or appearing once every week.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "weekly"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "sunrise",
+    "normalizedAnswer": "SUNRISE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed2-d1-sunrise",
+        "partOfSpeech": "noun",
+        "definition": "The time in the morning when the sun first appears above the horizon.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "sunrise"
+        ]
+      }
+    ]
+  }
+]
