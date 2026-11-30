@@ -52,7 +52,8 @@ def main():
                 rejects.append(row); continue
             # Cap sense count; preserve source ordering, not alphabetic ordering.
             row["definitions"] = " || ".join(senses[:5])
-            row["primary_definition"] = senses[0]
+            row["source_first_definition"] = senses[0]
+            row["sense_order_status"] = "SOURCE_ORDER_UNVERIFIED_NOT_A_DEFAULT_GAME_SENSE"
             row["retained_sense_count"] = len(senses[:5])
             row["editorial_status"] = "MACHINE_SCREENED_NEEDS_HUMAN_REVIEW"
             row["screen_status"] = "PASS_TO_EDITOR"
@@ -61,7 +62,7 @@ def main():
 
     rows.sort(key=lambda r: (-float(r["zipf_frequency"]), r["word"], r["part_of_speech"]))
     out = Path(args.output); out.parent.mkdir(parents=True, exist_ok=True)
-    fields = ["word","part_of_speech","zipf_frequency","suggested_difficulty","definitions","primary_definition","retained_sense_count","editorial_status","review_notes","screen_status","screen_reason"]
+    fields = ["word","part_of_speech","zipf_frequency","suggested_difficulty","definitions","source_first_definition","sense_order_status","retained_sense_count","editorial_status","review_notes","screen_status","screen_reason"]
     with out.open("w", newline="", encoding="utf-8") as f:
         wr=csv.DictWriter(f, fieldnames=fields); wr.writeheader(); wr.writerows(rows)
     reject_path = out.with_name("screened-rejections.csv")
