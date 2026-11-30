@@ -107,13 +107,36 @@ def main():
                 senses = entry.get("senses") if isinstance(entry.get("senses"), list) else []
                 total_senses_before += len(senses)
 
+                normalized_answer = str(entry.get("normalizedAnswer") or "")
+                if not normalized_answer or norm(normalized_answer) != key:
+                    report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
+                        "sense_id": "", "part_of_speech": "", "flags": "normalized_answer_missing_or_mismatched", "definition": ""})
+                accepted = entry.get("acceptedAnswers")
+                if not isinstance(accepted, list) or not accepted:
+                    report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
+                        "sense_id": "", "part_of_speech": "", "flags": "entry_accepted_answers_missing", "definition": ""})
+                elif normalized_answer and norm(normalized_answer) not in {norm(x) for x in accepted if isinstance(x, str)}:
+                    report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
+                        "sense_id": "", "part_of_speech": "", "flags": "normalized_answer_not_accepted", "definition": ""})
+                variants = entry.get("spellingVariants", [])
+                if not isinstance(variants, list) or len({norm(x) for x in variants if isinstance(x, str)}) != len(variants):
+                    report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
+                        "sense_id": "", "part_of_speech": "", "flags": "spelling_variants_malformed_or_duplicated", "definition": ""})
+
                 # Exact duplicate senses are safe to collapse. Keep first occurrence and ID.
                 seen_senses = set()
                 kept_senses = []
                 for sense in senses:
                     definition = str(sense.get("definition") or "").strip()
-                    signature = (norm(sense.get("partOfSpeech")), norm(definition))
+                    signature = (
+                        norm(sense.get("partOfSpeech")), norm(definition),
+                        tuple(sorted(norm(x) for x in (sense.get("acceptedAnswers") or []) if isinstance(x, str))),
+                        tuple(norm(x) for x in (sense.get("examples") or []) if isinstance(x, str)),
+                        sense.get("difficulty")
+                    )
                     flags = audit_sense(word, sense, difficulty)
+                    if sense.get("difficulty") != difficulty:
+                        flags.append("sense_difficulty_mismatches_shard")
                     safe_remove = (not definition) or ("direct_self_definition" in flags)
                     if args.apply and safe_remove:
                         reason = "empty_definition" if not definition else "direct_self_definition"
