@@ -105,10 +105,15 @@ def is_proper_name_sense(sense):
     if pos in {"name", "proper noun"}:
         return True
     definition = str(sense.get("definition") or "").strip()
+    urban_entity_cue = re.search(
+        r"^(?i:the\\s+)?(?:(?i:capital\\s+and\\s+)?(?i:largest\\s+)?(?i:city|town)\\s+(?i:of|in)\\s+)[A-Z][A-Za-z\\u00C0-\\u024F'-]+",
+        definition
+    )
     return bool(
         GIVEN_NAME_CUE.search(definition) or PLACE_NAME_CUE.search(definition) or
         CAPITAL_NAME_CUE.search(definition) or FICTIONAL_ENTITY_CUE.search(definition) or
-        BRAND_NAME_CUE.search(definition) or LANGUAGE_NAME_CUE.search(definition)
+        BRAND_NAME_CUE.search(definition) or LANGUAGE_NAME_CUE.search(definition) or
+        urban_entity_cue
     )
 
 
@@ -253,6 +258,7 @@ def find_explicit_inflection_only_entries(manifest):
         senses = entry.get("senses") or []
         if not senses:
             continue
+        poses = {norm(sense.get("partOfSpeech")) for sense in senses}
         for suffix in suffixes:
             if not word.endswith(suffix) or len(word) <= len(suffix) + 2:
                 continue
@@ -264,13 +270,12 @@ def find_explicit_inflection_only_entries(manifest):
                     base + "ing", base + "er", base + "ers", base + "ful",
                     base + "fulness", base + "less", base + "lessness", base + "ish"
                 }
-                reasons = []
+                matched_reasons = []
                 for sense in senses:
                     definition = str(sense.get("definition") or "")
                     tokens = {norm(t) for t in TOKEN_RE.findall(definition)}
                     if not (tokens & forms):
-                        reasons = []
-                        break
+                        continue
                     reason = None
                     if suffix in {"er", "or", "ist", "ian"} and agent_cue.search(definition):
                         reason = "agent_derivation"
@@ -288,14 +293,14 @@ def find_explicit_inflection_only_entries(manifest):
                         reason = "relational_adjective_derivation"
                     elif suffix in {"ize", "ise", "ify", "en"} and verb_making_cue.search(definition):
                         reason = "verb_derivation"
-                    if not reason:
-                        reasons = []
-                        break
-                    reasons.append(reason)
-                # Remove a headword only when every sense is demonstrably
-                # derived from this same base. Preserve lexicalized homonyms.
-                if len(reasons) == len(senses) and reasons:
-                    removals[word] = (reasons[0], base)
+                    if reason:
+                        matched_reasons.append(reason)
+                # A single explicit derivational sense is sufficient when all
+                # senses share one POS: the remaining glosses are expansions of
+                # that same lexical family (e.g. player/playful/playfulness).
+                # Mixed-POS homographs are kept to avoid deleting root senses.
+                if matched_reasons and len(poses) == 1:
+                    removals[word] = (matched_reasons[0], base)
                     break
             if word in removals:
                 break
