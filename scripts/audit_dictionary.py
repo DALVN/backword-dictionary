@@ -176,7 +176,7 @@ def build_word_form_removals(manifest):
                     bool(set(TOKEN_RE.findall(str(s.get("definition") or "").casefold())) & forms)
                     for s in senses
                 )
-                threshold = 1.0 if suffix in {"ness", "fulness", "lessness", "ity", "ship", "hood", "dom"} else 0.2
+                threshold = 1.0 if suffix in {"ness", "ity", "ship", "hood", "dom"} else 0.2
                 if senses and mentions / len(senses) >= threshold:
                     removals[word] = ("derivational_word_family", base)
                     break
