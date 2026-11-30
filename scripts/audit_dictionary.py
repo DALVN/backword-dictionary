@@ -15,7 +15,7 @@ from pathlib import Path
 
 try:
     from wordfreq import zipf_frequency
-from nltk.corpus import wordnet as wn
+    from nltk.corpus import wordnet as wn
 except ImportError:
     print("Missing dependency: wordfreq", file=sys.stderr)
     raise
@@ -32,7 +32,7 @@ VALID_POS = {
 # Flag only explicit domain labels, not ordinary mentions of law, medicine,
 # chemistry, etc. in otherwise general-English definitions.
 SPECIALIST_CUES = re.compile(
-    r"(?:^|[;,.]\s*)\\((?:medical|medicine|anatomy|pathology|clinical|surgical|"
+    r"(?:^|[;,.]\s*)\((?:medical|medicine|anatomy|pathology|clinical|surgical|"
     r"law|legal|chemistry|chemical|physics|mathematics|mathematical|engineering|"
     r"geology|botany|zoology|taxonomy|biochemistry|pharmacology|linguistics|"
     r"computer science|electrical engineering)\)\s*",
