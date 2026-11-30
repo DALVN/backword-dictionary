@@ -32,6 +32,8 @@ jobs:
           cache: pip
       - name: Install dependencies
         run: pip install -r rebuild/requirements.txt
+      - name: Test candidate screening
+        run: python rebuild/test_screen_candidates.py
       - name: Export candidates
         run: |
           python rebuild/build_candidates.py \
