@@ -35,8 +35,8 @@ jobs:
       - name: Export candidates
         run: |
           python rebuild/build_candidates.py \
-            --min-zipf "${{ inputs.min_zipf }}" \
-            --limit "${{ inputs.limit }}" \
+            --min-zipf "${{ inputs.min_zipf || '3.4' }}" \
+            --limit "${{ inputs.limit || '0' }}" \
             --output build/review-candidates.csv
       - name: Upload review queue
         uses: actions/upload-artifact@v4
