@@ -31,17 +31,17 @@ VALID_POS = {
 # Flag only explicit domain labels, not ordinary mentions of law, medicine,
 # chemistry, etc. in otherwise general-English definitions.
 SPECIALIST_CUES = re.compile(
-    r"(?:^|[;,.]\\s*)\\((?:medical|medicine|anatomy|pathology|clinical|surgical|"
+    r"(?:^|[;,.]\s*)\((?:medical|medicine|anatomy|pathology|clinical|surgical|"
     r"law|legal|chemistry|chemical|physics|mathematics|mathematical|engineering|"
     r"geology|botany|zoology|taxonomy|biochemistry|pharmacology|linguistics|"
-    r"computer science|electrical engineering|biology|astronomy|statistics|economics|meteorology|ecology|mechanics|architecture|grammar|music theory|electronics|computing|thermodynamics|optics|geography|microbiology|genetics|neuroscience|veterinary medicine|civil engineering|mechanical engineering)\\)\\s*|"
-    r"^(?i:in|within)\\s+(?i:mathematics|law|medicine|chemistry|physics|engineering|biology|geology|botany|zoology|"
+    r"computer science|electrical engineering|biology|astronomy|statistics|economics|meteorology|ecology|mechanics|architecture|grammar|music theory|electronics|computing|thermodynamics|optics|geography|microbiology|genetics|neuroscience|veterinary medicine|civil engineering|mechanical engineering)\)\s*|"
+    r"^(?i:in|within)\s+(?i:mathematics|law|medicine|chemistry|physics|engineering|biology|geology|botany|zoology|"
     r"pharmacology|linguistics|computer science|statistics|economics|meteorology|ecology|architecture|"
-    r"thermodynamics|optics|microbiology|genetics|neuroscience)\\b|"
-    r"^(?i:a term used in|a term in|a concept in|a method in)\\s+(?i:mathematics|law|medicine|chemistry|"
+    r"thermodynamics|optics|microbiology|genetics|neuroscience)\b|"
+    r"^(?i:a term used in|a term in|a concept in|a method in)\s+(?i:mathematics|law|medicine|chemistry|"
     r"physics|engineering|biology|geology|botany|zoology|pharmacology|linguistics|computer science|"
     r"statistics|economics|meteorology|ecology|architecture|thermodynamics|optics|microbiology|"
-    r"genetics|neuroscience)\\b",
+    r"genetics|neuroscience)\b",
     re.I
 )
 TOKEN_RE = re.compile(r"[\w'-]+", re.UNICODE)
@@ -75,27 +75,27 @@ GIVEN_NAME_CUE = re.compile(
     r"surname|family name|last name)\b", re.I
 )
 PLACE_NAME_CUE = re.compile(
-    r"^(?i:a|an|the)\\s+(?:(?i:port|coastal|capital|unincorporated|census-designated|small|large|"
-    r"ancient|historic|northern|southern|eastern|western)\\s+)*(?i:city|town|village|hamlet|river|"
+    r"^(?i:a|an|the)\s+(?:(?i:port|coastal|capital|unincorporated|census-designated|small|large|"
+    r"ancient|historic|northern|southern|eastern|western)\s+)*(?i:city|town|village|hamlet|river|"
     r"lake|mountain|mountain range|island|peninsula|province|county|state|country|bay|sea|ocean|"
-    r"desert|strait|waterfall)\\s+(?i:in|of|near|on|off|along|within)\\s+(?i:the\\s+)?[A-Z][A-Za-z\\u00C0-\\u024F'-]+"
+    r"desert|strait|waterfall)\s+(?i:in|of|near|on|off|along|within)\s+(?i:the\s+)?[A-Z][A-Za-z\u00C0-\u024F'-]+"
 )
 CAPITAL_NAME_CUE = re.compile(
-    r"^(?i:the\\s+)?(?:(?i:state|provincial|national|regional)\\s+)?(?i:capital\\s+of\\s+)"
-    r"(?i:the\\s+)?[A-Z][A-Za-z\\u00C0-\\u024F'-]+"
+    r"^(?i:the\s+)?(?:(?i:state|provincial|national|regional)\s+)?(?i:capital\s+of\s+)"
+    r"(?i:the\s+)?[A-Z][A-Za-z\u00C0-\u024F'-]+"
 )
 FICTIONAL_ENTITY_CUE = re.compile(
-    r"^(?i:a|an|the)\\s+(?i:fictional\\s+(?:character|person|figure|state|organization)\\b)|"
-    r"^(?i:a|an|the)\\s+(?i:character\\s+(?:in|from)\\s+(?:the\\s+)?)[A-Z][A-Za-z0-9_'-]*"
+    r"^(?i:a|an|the)\s+(?i:fictional\s+(?:character|person|figure|state|organization)\b)|"
+    r"^(?i:a|an|the)\s+(?i:character\s+(?:in|from)\s+(?:the\s+)?)[A-Z][A-Za-z0-9_'-]*"
 )
 BRAND_NAME_CUE = re.compile(
-    r"^(?i:a|an|the)\\s+(?i:(?:registered\\s+)?(?:trademark|trade name|brand name)\\s+(?:of|for)\\b)|"
-    r"^(?i:a|an|the)\\s+(?i:brand\\s+(?:of|for)\\s+)[A-Z][A-Za-z0-9&._'-]*|"
-    r"^(?i:a|an|the)\\s+(?i:(?:company|organization|institution)\\s+(?:named|called)\\s+)[A-Z][A-Za-z0-9&._'-]*"
+    r"^(?i:a|an|the)\s+(?i:(?:registered\s+)?(?:trademark|trade name|brand name)\s+(?:of|for)\b)|"
+    r"^(?i:a|an|the)\s+(?i:brand\s+(?:of|for)\s+)[A-Z][A-Za-z0-9&._'-]*|"
+    r"^(?i:a|an|the)\s+(?i:(?:company|organization|institution)\s+(?:named|called)\s+)[A-Z][A-Za-z0-9&._'-]*"
 )
 LANGUAGE_NAME_CUE = re.compile(
-    r"^(?i:a|an|the)\\s+(?:[A-Z][A-Za-z'-]+\\s+)?(?i:language\\s+(?:spoken|used|of)\\s+)"
-    r"(?:(?i:in|by)\\s+)?[A-Z][A-Za-z\\u00C0-\\u024F'-]+"
+    r"^(?i:a|an|the)\s+(?:[A-Z][A-Za-z'-]+\s+)?(?i:language\s+(?:spoken|used|of)\s+)"
+    r"(?:(?i:in|by)\s+)?[A-Z][A-Za-z\u00C0-\u024F'-]+"
 )
 
 
