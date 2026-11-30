@@ -1,6 +1,8 @@
 name: Build final dictionary candidate
 
 on:
+  push:
+    branches: [final-dictionary-build]
   workflow_dispatch:
 
 permissions:
