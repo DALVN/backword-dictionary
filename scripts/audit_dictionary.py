@@ -15,6 +15,7 @@ from pathlib import Path
 
 try:
     from wordfreq import zipf_frequency
+from nltk.corpus import wordnet as wn
 except ImportError:
     print("Missing dependency: wordfreq", file=sys.stderr)
     raise
@@ -75,6 +76,32 @@ def audit_sense(word, sense, difficulty):
     return flags
 
 
+
+def build_word_form_candidates(manifest):
+    """Find conservative WordNet inflection/derivation links; candidates are review-only."""
+    headwords = set()
+    for difficulty_key in sorted(manifest["difficulties"], key=int):
+        for item in manifest["difficulties"][difficulty_key]["files"]:
+            data = json.loads((ROOT / item["file"]).read_text(encoding="utf-8"))
+            headwords.update(norm(entry.get("word")) for entry in data if entry.get("word"))
+
+    candidates = defaultdict(set)
+    for word in sorted(headwords):
+        try:
+            lemma = wn.morphy(word)
+            if lemma and lemma.casefold() != word and lemma.casefold() in headwords:
+                candidates[word].add((lemma.casefold(), "inflection"))
+            for synset in wn.synsets(word):
+                for source_lemma in synset.lemmas():
+                    for related in source_lemma.derivationally_related_forms():
+                        base = related.name().replace("_", " ").casefold()
+                        if base != word and base in headwords:
+                            candidates[word].add((base, "derivational"))
+        except LookupError as exc:
+            raise RuntimeError("WordNet corpus is unavailable; install/download nltk wordnet data.") from exc
+    return candidates
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--apply", action="store_true", help="apply only safe deterministic fixes")
@@ -83,6 +110,8 @@ def main():
     manifest_path = ROOT / "dictionary.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     report_rows = []
+    print("Building conservative WordNet word-family candidates...")
+    word_form_candidates = build_word_form_candidates(manifest)
     duplicate_words = defaultdict(list)
     total_words = 0
     total_senses_before = 0
@@ -180,6 +209,10 @@ def main():
                 if word and word != word.casefold():
                     report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
                         "sense_id": "", "part_of_speech": "", "flags": "capitalization_or_proper_name_candidate", "definition": ""})
+                for candidate_base, relation in sorted(word_form_candidates.get(key, set())):
+                    report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
+                        "sense_id": "", "part_of_speech": "", 
+                        "flags": f"related_word_form_candidate_{relation}_base_{candidate_base}", "definition": ""})
                 freq = zipf_frequency(word.casefold(), "en") if word else 0.0
                 if word and freq < 2.0:
                     report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
