@@ -49,7 +49,7 @@ for (const d of [1,2,3]) {
         if (!allowedPos.has(sense.partOfSpeech)) add(item.file,word,'invalid part of speech')
         if (sense.difficulty !== d) add(item.file,word,'sense difficulty does not match shard')
         const definition = String(sense.definition ?? '').trim()
-        if (definition.length < 20 || definition.split(/\\s+/).length < 4) add(item.file,word,'definition too short')
+        if (definition.length < 20 || definition.split(/\s+/).length < 4) add(item.file,word,'definition too short')
         const defTokens = tokens(definition)
         const forms = new Set([word, word+'s', word+'es', word+'ed', word+'ing', word+'d'])
         if (defTokens.some(t => forms.has(t))) add(item.file,word,'definition repeats headword or simple inflection')
