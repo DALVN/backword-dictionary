@@ -85,7 +85,7 @@ FORM_OF_RE = re.compile(
 )
 
 def find_explicit_inflection_only_entries(manifest):
-    """Remove only headwords whose every sense explicitly labels it as a form of an existing headword."""
+    """Find explicit inflections and high-confidence derivations with definition evidence."""
     entries = {}
     for group in manifest["difficulties"].values():
         for item in group["files"]:
@@ -95,6 +95,8 @@ def find_explicit_inflection_only_entries(manifest):
                     entries[word] = entry
     headwords = set(entries)
     removals = {}
+
+    # A pure inflection: every sense explicitly identifies the entry as a form of a base.
     for word, entry in entries.items():
         senses = entry.get("senses") or []
         bases = []
@@ -109,7 +111,110 @@ def find_explicit_inflection_only_entries(manifest):
                 break
             bases.append(base)
         if senses and len(bases) == len(senses):
-            removals[word] = ", ".join(sorted(set(bases)))
+            removals[word] = ("explicit_inflection", ", ".join(sorted(set(bases))))
+            continue
+
+    # Participles that have additional grammatical senses (e.g. "played", "playing").
+    for word, entry in entries.items():
+        if word in removals or not word.endswith(("ed", "ing")):
+            continue
+        senses = entry.get("senses") or []
+        matches = [
+            FORM_OF_RE.match(str(sense.get("definition") or "").strip())
+            for sense in senses
+        ]
+        bases = [norm(m.group(1)) for m in matches if m]
+        if not bases or not all(base in headwords and base != word for base in bases):
+            continue
+        poses = {norm(s.get("partOfSpeech")) for s in senses}
+        if word.endswith("ed") and poses.issubset({"verb", "adj", "adjective"}):
+            removals[word] = ("participle_form", ", ".join(sorted(set(bases))))
+            continue
+        if word.endswith("ing"):
+            base = bases[0]
+            forms = {base, base + "s", base + "es", base + "ed", base + "d", base + "ing"}
+            linked = 0
+            for sense in senses:
+                tokens = {norm(t) for t in TOKEN_RE.findall(str(sense.get("definition") or ""))}
+                linked += bool(tokens & forms)
+            if linked == len(senses):
+                removals[word] = ("gerund_participle_family", base)
+
+    # Derivational forms: require a recognized suffix, an existing base, and
+    # a definition that explicitly describes the agent/quality/state/process
+    # using the base or one of its inflected forms.
+    suffixes = (
+        "lessness", "fulness", "ness", "ment", "tion", "sion", "ity",
+        "ship", "hood", "dom", "ance", "ence", "er", "or", "ist", "ian",
+        "ful", "less", "able", "ible", "ive", "ous", "al", "ic", "ish"
+    )
+    agent_cue = re.compile(
+        r"^(?:one who\b|one that\b|someone who\b|someone that\b|a person who\b|"
+        r"a person that\b|a person or thing that\b|someone or something that\b)",
+        re.I
+    )
+    quality_cue = re.compile(r"\b(?:full of|enjoying|prone to|having|characterized by|marked by)\b", re.I)
+    state_cue = re.compile(
+        r"\b(?:quality|state|condition|property|disposition|tendency|act|process|practice) of (?:being )?",
+        re.I
+    )
+    without_cue = re.compile(r"\bwithout\b|\blacking\b", re.I)
+    ability_cue = re.compile(r"\b(?:able to be|capable of being|fit to be|suitable to be)\b", re.I)
+    process_cue = re.compile(r"\b(?:act|process|result|state) of\b", re.I)
+
+    def root_options(word, suffix):
+        stem = word[:-len(suffix)]
+        options = {stem}
+        if stem.endswith("i"):
+            options.add(stem[:-1] + "y")
+        if suffix in {"er", "or", "able", "ible", "ive", "ous", "al", "ic", "ment", "tion", "sion", "ity"}:
+            options.add(stem + "e")
+        if len(stem) > 2 and stem[-1] == stem[-2]:
+            options.add(stem[:-1])
+        return {x for x in options if x and len(x) >= 3}
+
+    for word, entry in entries.items():
+        if word in removals:
+            continue
+        senses = entry.get("senses") or []
+        for suffix in suffixes:
+            if not word.endswith(suffix) or len(word) <= len(suffix) + 2:
+                continue
+            for base in sorted(root_options(word, suffix)):
+                if base not in headwords or base == word:
+                    continue
+                forms = {
+                    base, base + "s", base + "es", base + "ed", base + "d",
+                    base + "ing", base + "er", base + "ers", base + "ful",
+                    base + "fulness", base + "less", base + "lessness", base + "ish"
+                }
+                for sense in senses:
+                    definition = str(sense.get("definition") or "")
+                    tokens = {norm(t) for t in TOKEN_RE.findall(definition)}
+                    if not (tokens & forms):
+                        continue
+                    if suffix in {"er", "or", "ist", "ian"} and agent_cue.search(definition):
+                        removals[word] = ("agent_derivation", base)
+                        break
+                    if suffix in {"ful"} and quality_cue.search(definition):
+                        removals[word] = ("quality_derivation", base)
+                        break
+                    if suffix in {"ness", "fulness"} and state_cue.search(definition):
+                        removals[word] = ("quality_or_state_derivation", base)
+                        break
+                    if suffix in {"less", "lessness"} and without_cue.search(definition):
+                        removals[word] = ("absence_derivation", base)
+                        break
+                    if suffix in {"able", "ible"} and ability_cue.search(definition):
+                        removals[word] = ("ability_derivation", base)
+                        break
+                    if suffix in {"ment", "tion", "sion", "ance", "ence"} and process_cue.search(definition):
+                        removals[word] = ("process_derivation", base)
+                        break
+                if word in removals:
+                    break
+            if word in removals:
+                break
     return removals
 
 
@@ -120,8 +225,8 @@ def main():
 
     manifest_path = ROOT / "dictionary.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    inflection_removals = find_explicit_inflection_only_entries(manifest)
-    print(f"Explicit inflection-only headwords: {len(inflection_removals):,}")
+    word_family_removals = find_explicit_inflection_only_entries(manifest)
+    print(f"Explicit inflection and definition-backed derivation headwords: {len(word_family_removals):,}")
     report_rows = []
     duplicate_words = defaultdict(list)
     total_words = 0
@@ -149,9 +254,9 @@ def main():
                 senses = entry.get("senses") if isinstance(entry.get("senses"), list) else []
                 total_senses_before += len(senses)
 
-                if key in inflection_removals:
+                if key in word_family_removals:
                     report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
-                        "sense_id": "", "part_of_speech": "", "flags": f"inflection_only_headword_base_{inflection_removals[key]}", "definition": ""})
+                        "sense_id": "", "part_of_speech": "", "flags": f"removed_{word_family_removals[key][0]}_base_{word_family_removals[key][1]}", "definition": ""})
                     if args.apply:
                         removed_words += 1
                         file_changed = True
@@ -270,8 +375,8 @@ def main():
         "senses_before": total_senses_before,
         "senses_after": total_senses_after,
         "safe_sense_removals": dict(removed_senses),
-        "empty_entries_removed": removed_words,
-        "explicit_inflection_only_headwords_removed": len(inflection_removals) if args.apply else 0,
+        "headword_entries_removed": removed_words,
+        "word_family_headwords_removed": len(word_family_removals) if args.apply else 0,
         "shards_changed": changed_files,
         "review_flags": len(report_rows),
         "report": str(report_path),
