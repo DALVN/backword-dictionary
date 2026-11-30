@@ -258,7 +258,10 @@ def find_explicit_inflection_only_entries(manifest):
         senses = entry.get("senses") or []
         if not senses:
             continue
-        poses = {norm(sense.get("partOfSpeech")) for sense in senses}
+        poses = {
+            norm(sense.get("partOfSpeech")) for sense in senses
+            if not is_proper_name_sense(sense)
+        }
         for suffix in suffixes:
             if not word.endswith(suffix) or len(word) <= len(suffix) + 2:
                 continue
