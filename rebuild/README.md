@@ -26,3 +26,8 @@ No files in the live dictionary directory should be deleted or overwritten until
 
 Candidate shards must preserve the existing `DictionaryWord` / `WordSense` shape used by Backword:
 `word`, `normalizedAnswer`, `spellingVariants`, `senses`; and per sense `id`, `partOfSpeech`, `definition`, `difficulty`, `acceptedAnswers`, optional `examples`.
+
+
+## Bulk candidate pipeline
+
+The GitHub Actions workflow `Build dictionary review queue` builds a frequency-ranked source queue and runs a second-pass heuristic screen. The screen is intentionally conservative but is not a semantic review. See [SCREENING_REPORT.md](SCREENING_REPORT.md) for the latest measured counts and release gate. Candidate rows marked `MACHINE_SCREENED_NEEDS_HUMAN_REVIEW` are not approved game content.
