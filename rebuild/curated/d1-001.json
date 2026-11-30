@@ -1,0 +1,322 @@
+[
+  {
+    "word": "apple",
+    "normalizedAnswer": "APPLE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-apple",
+        "partOfSpeech": "noun",
+        "definition": "A round fruit with firm flesh and small seeds in its centre.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "apple"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "bridge",
+    "normalizedAnswer": "BRIDGE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-bridge",
+        "partOfSpeech": "noun",
+        "definition": "A structure built over a river, road, or gap so people or vehicles can cross.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "bridge"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "candle",
+    "normalizedAnswer": "CANDLE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-candle",
+        "partOfSpeech": "noun",
+        "definition": "A stick of wax with a wick that gives light when it burns.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "candle"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "bicycle",
+    "normalizedAnswer": "BICYCLE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-bicycle",
+        "partOfSpeech": "noun",
+        "definition": "A two-wheeled vehicle moved by turning pedals with the feet.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "bicycle"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "kitchen",
+    "normalizedAnswer": "KITCHEN",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-kitchen",
+        "partOfSpeech": "noun",
+        "definition": "A room where food is prepared and cooked.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "kitchen"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "sunlight",
+    "normalizedAnswer": "SUNLIGHT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-sunlight",
+        "partOfSpeech": "noun",
+        "definition": "Natural light that comes from the sun.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "sunlight"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "neighbor",
+    "normalizedAnswer": "NEIGHBOR",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-neighbor",
+        "partOfSpeech": "noun",
+        "definition": "A person who lives near your home.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "neighbor"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "thirsty",
+    "normalizedAnswer": "THIRSTY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-thirsty",
+        "partOfSpeech": "adjective",
+        "definition": "Needing or wanting something to drink.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "thirsty"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "careful",
+    "normalizedAnswer": "CAREFUL",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-careful",
+        "partOfSpeech": "adjective",
+        "definition": "Taking steps to avoid mistakes, damage, or danger.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "careful"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "explain",
+    "normalizedAnswer": "EXPLAIN",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-explain",
+        "partOfSpeech": "verb",
+        "definition": "To make an idea or situation easier to understand.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "explain"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "measure",
+    "normalizedAnswer": "MEASURE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-measure",
+        "partOfSpeech": "verb",
+        "definition": "To find the size, amount, or length of something.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "measure"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "replace",
+    "normalizedAnswer": "REPLACE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-replace",
+        "partOfSpeech": "verb",
+        "definition": "To put something new where another thing was.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "replace"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "empty",
+    "normalizedAnswer": "EMPTY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-empty",
+        "partOfSpeech": "adjective",
+        "definition": "Containing nothing or no one.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "empty"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "crowded",
+    "normalizedAnswer": "CROWDED",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-crowded",
+        "partOfSpeech": "adjective",
+        "definition": "Containing many people or things close together.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "crowded"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "weather",
+    "normalizedAnswer": "WEATHER",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-weather",
+        "partOfSpeech": "noun",
+        "definition": "The condition of the air outside, such as whether it is sunny, windy, or rainy.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "weather"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "climb",
+    "normalizedAnswer": "CLIMB",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-climb",
+        "partOfSpeech": "verb",
+        "definition": "To move upward using your hands and feet or by stepping.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "climb"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "collect",
+    "normalizedAnswer": "COLLECT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-collect",
+        "partOfSpeech": "verb",
+        "definition": "To bring separate things together in one place.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "collect"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "delicious",
+    "normalizedAnswer": "DELICIOUS",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-delicious",
+        "partOfSpeech": "adjective",
+        "definition": "Having a very pleasant taste.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "delicious"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "entrance",
+    "normalizedAnswer": "ENTRANCE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-entrance",
+        "partOfSpeech": "noun",
+        "definition": "A door or other opening through which people can go in.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "entrance"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "sunrise",
+    "normalizedAnswer": "SUNRISE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "curated-v1-d1-sunrise",
+        "partOfSpeech": "noun",
+        "definition": "The time in the morning when the sun first appears above the horizon.",
+        "difficulty": 1,
+        "acceptedAnswers": [
+          "sunrise"
+        ]
+      }
+    ]
+  }
+]
