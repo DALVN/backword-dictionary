@@ -17,7 +17,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("input")
     ap.add_argument("--output", default="build/screened-review-queue.csv")
-    ap.add_argument("--min-zipf", type=float, default=3.7)
+    ap.add_argument("--min-zipf", type=float, default=3.0)
     args = ap.parse_args()
     rows, rejects = [], []
     with open(args.input, newline="", encoding="utf-8") as f:
