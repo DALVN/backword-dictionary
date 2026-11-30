@@ -52,6 +52,22 @@ def norm(text):
     return re.sub(r"\s+", " ", unicodedata.normalize("NFKC", str(text or "")).casefold()).strip()
 
 
+def rewrite_redundant_headword_prefix(word, definition):
+    """Remove a redundant 'HEADWORD is/means/refers to' wrapper when the gloss stands alone."""
+    raw = str(definition or "").strip()
+    match = re.match(
+        rf"^{re.escape(str(word).strip())}\\s+(?:is|means|refers to)\\s+(.+)$",
+        raw, re.I
+    )
+    if not match:
+        return raw, False
+    candidate = match.group(1).strip()
+    # Do not turn exact self-references into empty or circular definitions.
+    if norm(candidate) in {norm(word), ""}:
+        return raw, False
+    return candidate[0].upper() + candidate[1:], True
+
+
 def is_clear_self_definition(word, definition):
     w, d = norm(word), norm(definition)
     if not w or not d:
@@ -399,6 +415,15 @@ def main():
                 kept_senses = []
                 for sense in senses:
                     definition = str(sense.get("definition") or "").strip()
+                    if args.apply:
+                        rewritten, did_rewrite = rewrite_redundant_headword_prefix(word, definition)
+                        if did_rewrite:
+                            sense["definition"] = rewritten
+                            definition = rewritten
+                            report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
+                                "sense_id": sense.get("id", ""), "part_of_speech": sense.get("partOfSpeech", ""),
+                                "flags": "rewrote_redundant_headword_prefix", "definition": rewritten})
+                            file_changed = True
                     signature = (
                         norm(sense.get("partOfSpeech")), norm(definition),
                         tuple(sorted(norm(x) for x in (sense.get("acceptedAnswers") or []) if isinstance(x, str))),
@@ -513,6 +538,7 @@ def main():
         "safe_sense_removals": dict(removed_senses),
         "headword_entries_removed": removed_words,
         "word_family_headwords_removed": len(word_family_removals) if args.apply else 0,
+        "redundant_headword_prefixes_rewritten": sum(1 for row in report_rows if row.get("flags") == "rewrote_redundant_headword_prefix"),
         "shards_changed": changed_files,
         "review_flags": len(report_rows),
         "report": str(report_path),
