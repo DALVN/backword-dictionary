@@ -52,7 +52,8 @@ def main():
                 rejects.append(row); continue
             # Cap sense count; preserve source ordering, not alphabetic ordering.
             row["definitions"] = " || ".join(senses[:5])
-            row["primary_definition"] = senses[0]\n            row["retained_sense_count"] = len(senses[:5])
+            row["primary_definition"] = senses[0]
+            row["retained_sense_count"] = len(senses[:5])
             row["editorial_status"] = "MACHINE_SCREENED_NEEDS_HUMAN_REVIEW"
             row["screen_status"] = "PASS_TO_EDITOR"
             row["screen_reason"] = "frequency and heuristic sense filters passed; not semantically verified"
