@@ -59,7 +59,7 @@ def main():
 
     rows.sort(key=lambda r: (-float(r["zipf_frequency"]), r["word"], r["part_of_speech"]))
     out = Path(args.output); out.parent.mkdir(parents=True, exist_ok=True)
-    fields = ["word","part_of_speech","zipf_frequency","suggested_difficulty","definitions","editorial_status","screen_status","screen_reason"]
+    fields = ["word","part_of_speech","zipf_frequency","suggested_difficulty","definitions","editorial_status","review_notes","screen_status","screen_reason"]
     with out.open("w", newline="", encoding="utf-8") as f:
         wr=csv.DictWriter(f, fieldnames=fields); wr.writeheader(); wr.writerows(rows)
     reject_path = out.with_name("screened-rejections.csv")
