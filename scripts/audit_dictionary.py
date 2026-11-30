@@ -233,10 +233,25 @@ def find_explicit_inflection_only_entries(manifest):
             options.add(stem[:-1])
         return {x for x in options if x and len(x) >= 3}
 
+    def root_options(word, suffix):
+        stem = word[:-len(suffix)]
+        options = {stem}
+        if stem.endswith("i"):
+            options.add(stem[:-1] + "y")
+        if suffix in {"er", "or", "able", "ible", "ive", "ous", "al", "ic", "ment", "tion", "sion", "ity", "ize", "ise"}:
+            options.add(stem + "e")
+        if suffix == "ify":
+            options.add(stem + "y")
+        if len(stem) > 2 and stem[-1] == stem[-2]:
+            options.add(stem[:-1])
+        return {x for x in options if x and len(x) >= 3}
+
     for word, entry in entries.items():
         if word in removals:
             continue
         senses = entry.get("senses") or []
+        if not senses:
+            continue
         for suffix in suffixes:
             if not word.endswith(suffix) or len(word) <= len(suffix) + 2:
                 continue
@@ -248,39 +263,72 @@ def find_explicit_inflection_only_entries(manifest):
                     base + "ing", base + "er", base + "ers", base + "ful",
                     base + "fulness", base + "less", base + "lessness", base + "ish"
                 }
+                reasons = []
                 for sense in senses:
                     definition = str(sense.get("definition") or "")
                     tokens = {norm(t) for t in TOKEN_RE.findall(definition)}
                     if not (tokens & forms):
-                        continue
+                        reasons = []
+                        break
+                    reason = None
                     if suffix in {"er", "or", "ist", "ian"} and agent_cue.search(definition):
-                        removals[word] = ("agent_derivation", base)
+                        reason = "agent_derivation"
+                    elif suffix == "ful" and quality_cue.search(definition):
+                        reason = "quality_derivation"
+                    elif suffix in {"ness", "fulness"} and state_cue.search(definition):
+                        reason = "quality_or_state_derivation"
+                    elif suffix in {"less", "lessness"} and without_cue.search(definition):
+                        reason = "absence_derivation"
+                    elif suffix in {"able", "ible"} and ability_cue.search(definition):
+                        reason = "ability_derivation"
+                    elif suffix in {"ment", "tion", "sion", "ance", "ence"} and process_cue.search(definition):
+                        reason = "process_derivation"
+                    elif suffix in {"al", "ary", "ory", "ic", "ish", "ous", "ive", "y"} and relation_cue.search(definition):
+                        reason = "relational_adjective_derivation"
+                    elif suffix in {"ize", "ise", "ify", "en"} and verb_making_cue.search(definition):
+                        reason = "verb_derivation"
+                    if not reason:
+                        reasons = []
                         break
-                    if suffix in {"ful"} and quality_cue.search(definition):
-                        removals[word] = ("quality_derivation", base)
-                        break
-                    if suffix in {"ness", "fulness"} and state_cue.search(definition):
-                        removals[word] = ("quality_or_state_derivation", base)
-                        break
-                    if suffix in {"less", "lessness"} and without_cue.search(definition):
-                        removals[word] = ("absence_derivation", base)
-                        break
-                    if suffix in {"able", "ible"} and ability_cue.search(definition):
-                        removals[word] = ("ability_derivation", base)
-                        break
-                    if suffix in {"ment", "tion", "sion", "ance", "ence"} and process_cue.search(definition):
-                        removals[word] = ("process_derivation", base)
-                        break
-                    if suffix in {"al", "ary", "ory", "ic", "ish", "ous", "ive", "y"} and relation_cue.search(definition):
-                        removals[word] = ("relational_adjective_derivation", base)
-                        break
-                    if suffix in {"ize", "ise", "ify", "en"} and verb_making_cue.search(definition):
-                        removals[word] = ("verb_derivation", base)
-                        break
-                if word in removals:
+                    reasons.append(reason)
+                # Remove a headword only when every sense is demonstrably
+                # derived from this same base. Preserve lexicalized homonyms.
+                if len(reasons) == len(senses) and reasons:
+                    removals[word] = (reasons[0], base)
                     break
             if word in removals:
                 break
+
+    # WordNet morphology covers irregular noun plurals, verb inflections,
+    # and adjective comparatives/superlatives. Ambiguous forms are retained.
+    wn_pos = {
+        "noun": wn.NOUN, "n": wn.NOUN,
+        "verb": wn.VERB, "v": wn.VERB, "modal verb": wn.VERB,
+        "auxiliary verb": wn.VERB, "phrasal verb": wn.VERB,
+        "adjective": wn.ADJ, "adj": wn.ADJ,
+    }
+    for word, entry in entries.items():
+        if word in removals:
+            continue
+        senses = entry.get("senses") or []
+        inferred_bases = []
+        eligible = bool(senses)
+        for sense in senses:
+            pos_key = wn_pos.get(norm(sense.get("partOfSpeech")))
+            if not pos_key:
+                eligible = False
+                break
+            candidates = {
+                norm(form) for form in wn._morphy(word, pos_key)
+                if norm(form) in headwords and norm(form) != word
+            }
+            if len(candidates) != 1:
+                eligible = False
+                break
+            inferred_bases.append(next(iter(candidates)))
+        if eligible and inferred_bases and len(set(inferred_bases)) == 1:
+            removals[word] = ("wordnet_inflection", inferred_bases[0])
+
     return removals
 
 
