@@ -201,7 +201,8 @@ def find_explicit_inflection_only_entries(manifest):
     suffixes = (
         "lessness", "fulness", "ness", "ment", "tion", "sion", "ity",
         "ship", "hood", "dom", "ance", "ence", "er", "or", "ist", "ian",
-        "ful", "less", "able", "ible", "ive", "ous", "al", "ic", "ish"
+        "ful", "less", "able", "ible", "ive", "ous", "al", "ic", "ish",
+        "ize", "ise", "ify", "en", "y", "ary", "ory"
     )
     agent_cue = re.compile(
         r"^(?:one who\b|one that\b|someone who\b|someone that\b|a person who\b|"
@@ -216,14 +217,18 @@ def find_explicit_inflection_only_entries(manifest):
     without_cue = re.compile(r"\bwithout\b|\blacking\b", re.I)
     ability_cue = re.compile(r"\b(?:able to be|capable of being|fit to be|suitable to be)\b", re.I)
     process_cue = re.compile(r"\b(?:act|process|result|state) of\b", re.I)
+    relation_cue = re.compile(r"\b(?:of or )?relating to\b|\bcharacteristic of\b|\blike\b|\bhaving the (?:qualities|characteristics) of\b", re.I)
+    verb_making_cue = re.compile(r"\b(?:to )?(?:make|cause|turn|change)\b|\bto become\b", re.I)
 
     def root_options(word, suffix):
         stem = word[:-len(suffix)]
         options = {stem}
         if stem.endswith("i"):
             options.add(stem[:-1] + "y")
-        if suffix in {"er", "or", "able", "ible", "ive", "ous", "al", "ic", "ment", "tion", "sion", "ity"}:
+        if suffix in {"er", "or", "able", "ible", "ive", "ous", "al", "ic", "ment", "tion", "sion", "ity", "ize", "ise"}:
             options.add(stem + "e")
+        if suffix == "ify":
+            options.add(stem + "y")
         if len(stem) > 2 and stem[-1] == stem[-2]:
             options.add(stem[:-1])
         return {x for x in options if x and len(x) >= 3}
@@ -265,6 +270,12 @@ def find_explicit_inflection_only_entries(manifest):
                         break
                     if suffix in {"ment", "tion", "sion", "ance", "ence"} and process_cue.search(definition):
                         removals[word] = ("process_derivation", base)
+                        break
+                    if suffix in {"al", "ary", "ory", "ic", "ish", "ous", "ive", "y"} and relation_cue.search(definition):
+                        removals[word] = ("relational_adjective_derivation", base)
+                        break
+                    if suffix in {"ize", "ise", "ify", "en"} and verb_making_cue.search(definition):
+                        removals[word] = ("verb_derivation", base)
                         break
                 if word in removals:
                     break
