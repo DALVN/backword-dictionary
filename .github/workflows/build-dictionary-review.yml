@@ -52,4 +52,5 @@ jobs:
             build/review-candidates.csv
             build/screened-review-queue.csv
             build/screened-rejections.csv
+            rebuild/curated/
           retention-days: 14
