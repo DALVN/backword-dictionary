@@ -1,0 +1,322 @@
+[
+  {
+    "word": "subtle",
+    "normalizedAnswer": "SUBTLE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-subtle",
+        "partOfSpeech": "adjective",
+        "definition": "Present or done in a way that is not immediately obvious.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "subtle"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "resilient",
+    "normalizedAnswer": "RESILIENT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-resilient",
+        "partOfSpeech": "adjective",
+        "definition": "Able to recover quickly after difficulty or change.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "resilient"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "skeptical",
+    "normalizedAnswer": "SKEPTICAL",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-skeptical",
+        "partOfSpeech": "adjective",
+        "definition": "Not easily convinced; tending to question whether something is true.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "skeptical"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inevitable",
+    "normalizedAnswer": "INEVITABLE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-inevitable",
+        "partOfSpeech": "adjective",
+        "definition": "Certain to happen and impossible to avoid.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "inevitable"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "improvise",
+    "normalizedAnswer": "IMPROVISE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-improvise",
+        "partOfSpeech": "verb",
+        "definition": "To create or perform something without preparing it in advance.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "improvise"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ambiguous",
+    "normalizedAnswer": "AMBIGUOUS",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-ambiguous",
+        "partOfSpeech": "adjective",
+        "definition": "Having more than one possible meaning, so it is not clear which is intended.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "ambiguous"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "meticulous",
+    "normalizedAnswer": "METICULOUS",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-meticulous",
+        "partOfSpeech": "adjective",
+        "definition": "Extremely careful about small details and accuracy.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "meticulous"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "compromise",
+    "normalizedAnswer": "COMPROMISE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-compromise",
+        "partOfSpeech": "noun",
+        "definition": "An agreement in which each side accepts less than it originally wanted.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "compromise"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "contradict",
+    "normalizedAnswer": "CONTRADICT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-contradict",
+        "partOfSpeech": "verb",
+        "definition": "To state the opposite of what someone else has said, or to show that it is false.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "contradict"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "deteriorate",
+    "normalizedAnswer": "DETERIORATE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-deteriorate",
+        "partOfSpeech": "verb",
+        "definition": "To become worse in quality, condition, or strength.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "deteriorate"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "contemplate",
+    "normalizedAnswer": "CONTEMPLATE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-contemplate",
+        "partOfSpeech": "verb",
+        "definition": "To think about something carefully for a period of time.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "contemplate"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hypothetical",
+    "normalizedAnswer": "HYPOTHETICAL",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-hypothetical",
+        "partOfSpeech": "adjective",
+        "definition": "Based on an imagined situation rather than one known to be real.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "hypothetical"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "coherent",
+    "normalizedAnswer": "COHERENT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-coherent",
+        "partOfSpeech": "adjective",
+        "definition": "Clear and logically connected, so that the parts make sense together.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "coherent"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "scrutinize",
+    "normalizedAnswer": "SCRUTINIZE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-scrutinize",
+        "partOfSpeech": "verb",
+        "definition": "To examine something very carefully and closely.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "scrutinize"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "plausible",
+    "normalizedAnswer": "PLAUSIBLE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-plausible",
+        "partOfSpeech": "adjective",
+        "definition": "Seeming reasonable or likely to be true.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "plausible"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "relentless",
+    "normalizedAnswer": "RELENTLESS",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-relentless",
+        "partOfSpeech": "adjective",
+        "definition": "Continuing strongly without stopping or becoming less intense.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "relentless"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "allocate",
+    "normalizedAnswer": "ALLOCATE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-allocate",
+        "partOfSpeech": "verb",
+        "definition": "To give a particular amount of something to a person or purpose.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "allocate"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "precedent",
+    "normalizedAnswer": "PRECEDENT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-precedent",
+        "partOfSpeech": "noun",
+        "definition": "An earlier event or decision that can guide how a similar later case is handled.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "precedent"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "undermine",
+    "normalizedAnswer": "UNDERMINE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-undermine",
+        "partOfSpeech": "verb",
+        "definition": "To gradually weaken someone's confidence, authority, or position.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "undermine"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "versatile",
+    "normalizedAnswer": "VERSATILE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d3-versatile",
+        "partOfSpeech": "adjective",
+        "definition": "Able to be used for many different purposes or able to do many different things.",
+        "difficulty": 3,
+        "acceptedAnswers": [
+          "versatile"
+        ]
+      }
+    ]
+  }
+]
