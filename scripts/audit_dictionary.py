@@ -357,6 +357,75 @@ def find_explicit_inflection_only_entries(manifest):
     return removals
 
 
+def find_circular_synonym_senses(manifest):
+    """Find explicit synonym-only senses that participate in headword reference cycles."""
+    entries = {}
+    for group in manifest["difficulties"].values():
+        for item in group["files"]:
+            for entry in json.loads((ROOT / item["file"]).read_text(encoding="utf-8")):
+                key = norm(entry.get("word"))
+                if key:
+                    entries[key] = entry
+
+    edge_senses = defaultdict(list)
+    graph = defaultdict(set)
+    synonym_re = re.compile(r"^synonym of\\s+(.+?)[.!]?$", re.I)
+    for word, entry in entries.items():
+        for sense in entry.get("senses") or []:
+            definition = str(sense.get("definition") or "").strip()
+            match = synonym_re.match(definition)
+            if not match:
+                continue
+            target = norm(match.group(1))
+            if target in entries and target != word:
+                graph[word].add(target)
+                edge_senses[(word, target)].append(str(sense.get("id") or ""))
+
+    # Tarjan strongly-connected-components algorithm.
+    index = 0
+    stack = []
+    on_stack = set()
+    indices = {}
+    lowlinks = {}
+    components = []
+
+    def visit(node):
+        nonlocal index
+        indices[node] = lowlinks[node] = index
+        index += 1
+        stack.append(node)
+        on_stack.add(node)
+        for target in graph.get(node, ()):
+            if target not in indices:
+                visit(target)
+                lowlinks[node] = min(lowlinks[node], lowlinks[target])
+            elif target in on_stack:
+                lowlinks[node] = min(lowlinks[node], indices[target])
+        if lowlinks[node] == indices[node]:
+            component = set()
+            while True:
+                member = stack.pop()
+                on_stack.remove(member)
+                component.add(member)
+                if member == node:
+                    break
+            if len(component) > 1:
+                components.append(component)
+
+    for node in graph:
+        if node not in indices:
+            visit(node)
+
+    circular = set()
+    for component in components:
+        for source in component:
+            for target in graph.get(source, ()):
+                if target in component:
+                    for sense_id in edge_senses.get((source, target), ()):
+                        circular.add((source, sense_id))
+    return circular
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--apply", action="store_true", help="apply only safe deterministic fixes")
@@ -365,6 +434,8 @@ def main():
     manifest_path = ROOT / "dictionary.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     word_family_removals = find_explicit_inflection_only_entries(manifest)
+    circular_synonym_senses = find_circular_synonym_senses(manifest)
+    print(f"Explicit synonym-cycle senses: {len(circular_synonym_senses):,}")
     print(f"Explicit inflection and definition-backed derivation headwords: {len(word_family_removals):,}")
     report_rows = []
     duplicate_words = defaultdict(list)
@@ -443,16 +514,19 @@ def main():
                         "specialist_domain_definition" in flags and
                         norm(word) not in GENERAL_KNOWLEDGE_WHITELIST
                     )
+                    is_circular_synonym = (key, str(sense.get("id") or "")) in circular_synonym_senses
                     safe_remove = (
                         (not definition) or ("direct_self_definition" in flags) or
-                        is_name_sense or is_specialist_sense
+                        is_name_sense or is_specialist_sense or
+                        (is_circular_synonym and len(senses) > 1)
                     )
                     if args.apply and safe_remove:
                         reason = (
                             "empty_definition" if not definition else
                             "direct_self_definition" if "direct_self_definition" in flags else
                             "proper_name_sense" if is_name_sense else
-                            "specialist_domain_sense"
+                            "specialist_domain_sense" if is_specialist_sense else
+                            "circular_synonym_cycle"
                         )
                         removed_senses[reason] += 1
                         report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
