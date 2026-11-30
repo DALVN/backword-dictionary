@@ -26,17 +26,79 @@ VALID_POS = {
     "particle", "prefix", "suffix", "affix", "proper noun", "adj", "adv",
     "n", "v", "prep", "conj", "pron", "int", "det", "modal verb",
     "auxiliary verb", "phrasal verb", "abbreviation", "initialism",
-    "acronym", "symbol", "phrase"
+    "acronym", "symbol", "phrase", "intj", "contraction", "num", "prep_phrase", "postp", "proverb"
 }
 # Flag only explicit domain labels, not ordinary mentions of law, medicine,
 # chemistry, etc. in otherwise general-English definitions.
 SPECIALIST_CUES = re.compile(
-    r"(?:^|[;,.]\\s*)\\((?:medical|medicine|anatomy|pathology|clinical|surgical|"
+    r"(?:^|[;,.]\s*)\((?:medical|medicine|anatomy|pathology|clinical|surgical|"
     r"law|legal|chemistry|chemical|physics|mathematics|mathematical|engineering|"
     r"geology|botany|zoology|taxonomy|biochemistry|pharmacology|linguistics|"
-    r"computer science|electrical engineering)\\)\\s*",
+    r"computer science|electrical engineering|biology|astronomy|statistics|economics|"
+    r"meteorology|ecology|mechanics|architecture|grammar|music theory|electronics|"
+    r"computing|thermodynamics|optics|geography|pharmacology|microbiology|genetics|"
+    r"neuroscience|veterinary medicine|civil engineering|mechanical engineering)\)\s*",
     re.I
 )
+OUTDATED_SENSE_CUES = re.compile(
+    r"^\s*(?:obsolete|archaic|dated|rare|dialectal|regional)\s+"
+    r"(?:form|spelling|variant|usage|word|term|sense|meaning|use)\b"
+    r"|^\s*chiefly\s+(?:British|American|Australian|Canadian|Irish|Scottish|Southern|Northern)\b"
+    r"|\((?:obsolete|archaic|dated|historical|rare|regional|dialectal|"
+    r"chiefly\s+(?:British|American|Australian|Canadian|Irish|Scottish|Southern|Northern))"
+    r"(?:,\s*[^)]*)?\)",
+    re.I
+)
+GIVEN_NAME_CUE = re.compile(
+    r"^(?:a|an)\s+(?:(?:male|female|masculine|feminine|British|Scottish|Irish|Dutch|Hebrew|"
+    r"Arabic|Persian|German|French|English|Old Norse)\s+)*(?:given name|first name|forename|"
+    r"surname|family name|last name)\b",
+    re.I
+)
+PLACE_NAME_CUE = re.compile(
+    r"^(?i:a|an|the)\s+(?:(?i:port|coastal|capital|unincorporated|census-designated|small|large|"
+    r"ancient|historic|northern|southern|eastern|western)\s+)*(?i:city|town|village|hamlet|river|"
+    r"lake|mountain|mountain range|island|peninsula|province|county|state|region|country|bay|sea|"
+    r"ocean|desert|strait|waterfall|commune|settlement)\b.*?\b(?i:in|of|near|on|off|along|within)"
+    r"\s+(?:(?i:western|eastern|northern|southern|central|northwestern|northeastern|southwestern|"
+    r"southeastern)\s+)?(?:the\s+)?[A-Z][A-Za-z'-]+"
+)
+CAPITAL_NAME_CUE = re.compile(
+    r"^(?i:the\s+)?(?:(?i:state|provincial|national|regional)\s+)?(?i:capital)\s+of\s+"
+    r"(?:the\s+)?[A-Z][A-Za-z'-]+"
+)
+LANGUAGE_NAME_CUE = re.compile(
+    r"^(?i:a|an|the)\s+(?:[A-Z][A-Za-z'-]+\s+)?(?i:language)\s+"
+    r"(?i:spoken|used|of)\s+(?:(?i:in|by)\s+)?[A-Z][A-Za-z'-]+"
+)
+FICTIONAL_ENTITY_CUE = re.compile(
+    r"^(?i:a|an|the)\s+(?:(?i:fictional|mythological|legendary)\s+)"
+    r"(?i:character|person|figure|place|state|organization|creature)\b"
+    r"|^(?i:a|an|the)\s+(?i:character)\s+(?i:in|from)\s+(?:the\s+)?[A-Z]"
+)
+BRAND_NAME_CUE = re.compile(
+    r"^(?i:a|an|the)\s+(?i:registered\s+)?(?i:trademark|trade name|brand name)\s+"
+    r"(?i:of|for)\b"
+    r"|^(?i:a|an|the)\s+(?i:brand)\s+(?i:of|for)\s+[A-Z]"
+    r"|^(?i:a|an|the)\s+(?i:company|organization|institution)\s+"
+    r"(?i:named|called)\s+[A-Z]"
+)
+GENERAL_KNOWLEDGE_WHITELIST = {
+    "photosynthesis", "gravity", "atom", "molecule", "energy", "electricity",
+    "evolution", "ecosystem", "climate", "planet", "galaxy", "oxygen", "carbon",
+    "dna", "cell", "force", "friction", "magnetism", "solar system", "moon", "star"
+}
+
+
+def is_proper_name_sense(word, definition):
+    d = str(definition or "").strip()
+    return bool(
+        GIVEN_NAME_CUE.search(d) or PLACE_NAME_CUE.search(d) or
+        CAPITAL_NAME_CUE.search(d) or LANGUAGE_NAME_CUE.search(d) or
+        FICTIONAL_ENTITY_CUE.search(d) or BRAND_NAME_CUE.search(d)
+    )
+
+
 TOKEN_RE = re.compile(r"[\w'-]+", re.UNICODE)
 
 
@@ -199,8 +261,12 @@ def audit_sense(word, sense, difficulty):
         flags.append("unrecognized_pos")
     if definition and is_clear_self_definition(word, definition):
         flags.append("direct_self_definition")
-    if definition and SPECIALIST_CUES.search(definition):
+    if definition and SPECIALIST_CUES.search(definition) and norm(word) not in GENERAL_KNOWLEDGE_WHITELIST:
         flags.append("specialist_domain_definition")
+    if definition and OUTDATED_SENSE_CUES.search(definition):
+        flags.append("obsolete_rare_or_regional_sense")
+    if definition and is_proper_name_sense(word, definition):
+        flags.append("proper_name_definition_candidate")
     if definition and (len(definition) > 420 or re.search(r"\b(?:see also|compare with|q\.v\.|etc\.)", definition, re.I)):
         flags.append("definition_needs_editorial_review")
     if definition and norm(word) in {norm(t) for t in TOKEN_RE.findall(definition)}:
@@ -287,11 +353,26 @@ def main():
                     # place/person/entity names, or initialisms. Remove the sense only;
                     # retain the headword whenever another ordinary sense remains.
                     is_name_sense = norm(sense.get("partOfSpeech")) == "name"
-                    safe_remove = (not definition) or ("direct_self_definition" in flags) or is_name_sense
+                    is_specialist = "specialist_domain_definition" in flags
+                    specialist_should_remove = (
+                        is_specialist and norm(word) not in GENERAL_KNOWLEDGE_WHITELIST and
+                        (len(senses) > 1 or zipf_frequency(word.casefold(), "en") < 3.5)
+                    )
+                    is_outdated = "obsolete_rare_or_regional_sense" in flags
+                    is_named_entity = "proper_name_definition_candidate" in flags
+                    safe_remove = (
+                        (not definition) or ("direct_self_definition" in flags) or is_name_sense or
+                        specialist_should_remove or is_outdated or is_named_entity
+                    )
                     if args.apply and safe_remove:
-                        reason = ("empty_definition" if not definition else
-                                  "direct_self_definition" if "direct_self_definition" in flags else
-                                  "proper_name_pos_sense")
+                        reason = (
+                            "empty_definition" if not definition else
+                            "direct_self_definition" if "direct_self_definition" in flags else
+                            "proper_name_pos_sense" if is_name_sense else
+                            "specialist_domain_sense" if specialist_should_remove else
+                            "obsolete_rare_or_regional_sense" if is_outdated else
+                            "proper_name_definition_sense"
+                        )
                         removed_senses[reason] += 1
                         report_rows.append({"file": item["file"], "word": word, "difficulty": difficulty,
                             "sense_id": sense.get("id", ""), "part_of_speech": sense.get("partOfSpeech", ""),
