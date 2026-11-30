@@ -87,8 +87,7 @@ def main() -> None:
         if key not in entries:
             entries[key] = {"word": lemma, "pos": pos,
                             "frequency": frequency, "definitions": set()}
-        for sense in word.senses():
-            synset = sense.synset()
+        for synset in word.synsets():
             definition = " ".join(synset.definition().split())
             if not definition or len(definition) < 18:
                 continue
