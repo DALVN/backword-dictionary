@@ -1,0 +1,322 @@
+[
+  {
+    "word": "reluctant",
+    "normalizedAnswer": "RELUCTANT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-reluctant",
+        "partOfSpeech": "adjective",
+        "definition": "Not willing or eager to do something.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "reluctant"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "fragile",
+    "normalizedAnswer": "FRAGILE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-fragile",
+        "partOfSpeech": "adjective",
+        "definition": "Easily broken, damaged, or harmed.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "fragile"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "endorse",
+    "normalizedAnswer": "ENDORSE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-endorse",
+        "partOfSpeech": "verb",
+        "definition": "To publicly say that you support or approve of something.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "endorse"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "mimic",
+    "normalizedAnswer": "MIMIC",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-mimic",
+        "partOfSpeech": "verb",
+        "definition": "To copy the way someone speaks, moves, or behaves.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "mimic"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "scarce",
+    "normalizedAnswer": "SCARCE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-scarce",
+        "partOfSpeech": "adjective",
+        "definition": "Available in such small amounts that there is not enough for everyone.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "scarce"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "stumble",
+    "normalizedAnswer": "STUMBLE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-stumble",
+        "partOfSpeech": "verb",
+        "definition": "To nearly fall while walking, usually after hitting something with a foot.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "stumble"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "vivid",
+    "normalizedAnswer": "VIVID",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-vivid",
+        "partOfSpeech": "adjective",
+        "definition": "Producing strong, clear images or feelings in the mind.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "vivid"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "generous",
+    "normalizedAnswer": "GENEROUS",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-generous",
+        "partOfSpeech": "adjective",
+        "definition": "Willing to give money, time, or help to others.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "generous"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hesitate",
+    "normalizedAnswer": "HESITATE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-hesitate",
+        "partOfSpeech": "verb",
+        "definition": "To pause before doing or saying something because you are unsure.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "hesitate"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "convince",
+    "normalizedAnswer": "CONVINCE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-convince",
+        "partOfSpeech": "verb",
+        "definition": "To make someone believe that something is true or worthwhile.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "convince"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "efficient",
+    "normalizedAnswer": "EFFICIENT",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-efficient",
+        "partOfSpeech": "adjective",
+        "definition": "Working well without wasting time, effort, or resources.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "efficient"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "grateful",
+    "normalizedAnswer": "GRATEFUL",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-grateful",
+        "partOfSpeech": "adjective",
+        "definition": "Feeling or showing thanks for something received.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "grateful"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "observe",
+    "normalizedAnswer": "OBSERVE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-observe",
+        "partOfSpeech": "verb",
+        "definition": "To watch something carefully, especially to learn about it.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "observe"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "temporary",
+    "normalizedAnswer": "TEMPORARY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-temporary",
+        "partOfSpeech": "adjective",
+        "definition": "Lasting for a limited time, rather than being permanent.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "temporary"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "maintain",
+    "normalizedAnswer": "MAINTAIN",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-maintain",
+        "partOfSpeech": "verb",
+        "definition": "To keep something in good condition or at the same level.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "maintain"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "consequence",
+    "normalizedAnswer": "CONSEQUENCE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-consequence",
+        "partOfSpeech": "noun",
+        "definition": "A result or effect of an action or situation.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "consequence"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ambitious",
+    "normalizedAnswer": "AMBITIOUS",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-ambitious",
+        "partOfSpeech": "adjective",
+        "definition": "Having a strong desire to achieve success or reach difficult goals.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "ambitious"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "cautious",
+    "normalizedAnswer": "CAUTIOUS",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-cautious",
+        "partOfSpeech": "adjective",
+        "definition": "Taking care to avoid danger or mistakes.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "cautious"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "persuade",
+    "normalizedAnswer": "PERSUADE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-persuade",
+        "partOfSpeech": "verb",
+        "definition": "To get someone to do or believe something by giving reasons.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "persuade"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "precise",
+    "normalizedAnswer": "PRECISE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "seed-d2-precise",
+        "partOfSpeech": "adjective",
+        "definition": "Exact and carefully correct, with little or no error.",
+        "difficulty": 2,
+        "acceptedAnswers": [
+          "precise"
+        ]
+      }
+    ]
+  }
+]
