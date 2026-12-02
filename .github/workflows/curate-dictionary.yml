@@ -1,0 +1,53 @@
+name: Curate game dictionary
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/curate_dictionary.py"
+      - ".github/workflows/curate-dictionary.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: curate-dictionary-main
+  cancel-in-progress: false
+
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install free offline tools
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install wordfreq nltk spacy
+          python -m spacy download en_core_web_sm
+
+      - name: Curate all dictionary shards
+        run: python scripts/curate_dictionary.py
+
+      - name: Commit curated dictionary to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/dictionary
+          if git diff --cached --quiet; then
+            echo "No dictionary changes to commit."
+          else
+            git commit -m "Curate dictionary for definition guessing game"
+            git push origin HEAD:main
+          fi
