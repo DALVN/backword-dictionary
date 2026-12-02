@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ai-definition-pipeline
           fetch-depth: 0
       - name: Check Ollama
         shell: pwsh
@@ -55,7 +55,6 @@ jobs:
           Move-Item public/dictionary-cleaned public/dictionary
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c ai-definition-pipeline
           git add public/dictionary
           git commit -m "Clean dictionary definitions with AI"
           git push --force-with-lease origin ai-definition-pipeline
