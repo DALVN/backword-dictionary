@@ -23,19 +23,19 @@ jobs:
           ref: ai-definition-pipeline
           fetch-depth: 0
       - name: Check Ollama
-        shell: pwsh
+        shell: powershell
         run: |
           python --version
           $r = Invoke-RestMethod http://localhost:11434/api/tags
           if (-not $r.models) { throw "No Ollama models found." }
       - name: Install dependencies
-        shell: pwsh
+        shell: powershell
         run: python -m pip install requests wordfreq
       - name: Pull model
-        shell: pwsh
+        shell: powershell
         run: ollama pull "${{ inputs.model }}"
       - name: Run AI cleanup
-        shell: pwsh
+        shell: powershell
         run: |
           $n = [int]"${{ inputs.test_files }}"
           $a = @("--input-dir","public/dictionary","--output-dir","public/dictionary-cleaned","--model","${{ inputs.model }}")
@@ -43,13 +43,13 @@ jobs:
           python scripts/clean_dictionary_ai.py @a
           if ($LASTEXITCODE -ne 0) { throw "Cleanup failed." }
       - name: Validate and rebuild index
-        shell: pwsh
+        shell: powershell
         run: |
           python scripts/finalize_dictionary.py --source public/dictionary --cleaned public/dictionary-cleaned --test-files "${{ inputs.test_files }}"
           if ($LASTEXITCODE -ne 0) { throw "Validation failed." }
       - name: Publish full result on working branch
         if: inputs.test_files == '0'
-        shell: pwsh
+        shell: powershell
         run: |
           Remove-Item -Recurse -Force public/dictionary
           Move-Item public/dictionary-cleaned public/dictionary
