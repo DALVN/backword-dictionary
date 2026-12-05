@@ -51,7 +51,7 @@ def safe_entry(entry, item):
     if item["specialized"] and zipf_frequency(word.lower(), "en") < 3.5: return None
     definition = re.sub(r"\s+", " ", item["definition"]).strip()
     tokens = set(re.findall(r"[a-z]+", definition.lower()))
-    if not 4 <= len(tokens) or not 4 <= len(re.findall(r"[A-Za-z]+", definition)) <= 24: return None
+    if not 4 <= len(re.findall(r"[A-Za-z]+", definition)) <= 24: return None
     if tokens.intersection(family(word)): return None
     senses = entry.get("senses", [])
     difficulty = senses[0].get("difficulty", 1) if senses else 1
@@ -134,7 +134,7 @@ def main():
     subprocess.run(["git","-C",str(REPO),"add","public/dictionary"],check=True)
     subprocess.run(["git","-C",str(REPO),"commit","-m","Clean dictionary definitions for word-guessing game"],check=True)
     askpass = Path("/tmp/git-askpass.sh")
-    askpass.write_text('#!/bin/sh\necho "$GITHUB_TOKEN"\n')
+    askpass.write_text('#!/bin/sh\ncase "$1" in *Username*) echo x-access-token ;; *Password*) echo "$GITHUB_TOKEN" ;; esac\n')
     askpass.chmod(0o700)
     env = os.environ.copy()
     env["GITHUB_TOKEN"] = token
