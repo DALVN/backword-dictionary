@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "input_words": 637296,
+    "name_words_removed": 246060,
+    "non_root_or_pos_senses_removed": 59199,
+    "hint_senses_removed": 12652,
+    "empty_words_removed": 43896,
+    "low_zipf_specialized_words_removed": 1813,
+    "output_words": 345527
+  },
+  "ollama_model": "qwen2.5:3b-instruct",
+  "zipf_threshold": 3.0,
+  "files_processed": 639,
+  "notes": [
+    "Named-entity detection uses spaCy NER.",
+    "Specialist classification uses Ollama only for definitions containing explicit domain cues.",
+    "Zipf scores are from wordfreq."
+  ]
+}
