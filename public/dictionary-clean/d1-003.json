@@ -291,7 +291,7 @@
       {
         "id": "wortuniversum:170:definition_entry:3",
         "partOfSpeech": "adjective",
-        "definition": "Open to all members of a community, as opposed to only a segment of it; especially, provided by national or local authorities and supported by money from taxes.; Of a company: having shares of stock traded publicly, for example, through a stock market.",
+        "definition": "Open or available to everyone in a community.",
         "difficulty": 1,
         "acceptedAnswers": [
           "PUBLIC"
@@ -12367,7 +12367,7 @@
       {
         "id": "wortuniversum:7523:definition_entry:5",
         "partOfSpeech": "noun",
-        "definition": "The carved end of a violin, viola, cello or other stringed instrument, most commonly scroll-shaped but occasionally in the form of a human or animal head.",
+        "definition": "The carved decorative end of a bowed string instrument, usually shaped as a spiral.",
         "difficulty": 1,
         "acceptedAnswers": [
           "SCROLL"
@@ -14993,7 +14993,7 @@
       {
         "id": "wortuniversum:10383:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "The cardinal number occurring after sixty-nine and before seventy-one, represented in Roman numerals as LXX and in Arabic numerals as 70.",
+        "definition": "The whole number that comes after sixty-nine and before seventy-one.",
         "difficulty": 1,
         "acceptedAnswers": [
           "SEVENTY"
@@ -19359,7 +19359,7 @@
       {
         "id": "wortuniversum:10476:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "The cardinal number occurring after fifty-nine and before sixty-one, represented in Roman numerals as LX and in Arabic numerals as 60.",
+        "definition": "The whole number that comes after fifty-nine and before sixty-one.",
         "difficulty": 1,
         "acceptedAnswers": [
           "SIXTY"
@@ -21285,7 +21285,7 @@
       {
         "id": "wortuniversum:10532:wordnet_sense:8",
         "partOfSpeech": "verb",
-        "definition": "form a snake-like pattern",
+        "definition": "To form a winding pattern with repeated bends.",
         "difficulty": 1,
         "acceptedAnswers": [
           "SNAKE"
@@ -22772,7 +22772,7 @@
       {
         "id": "wortuniversum:948:definition_entry:3",
         "partOfSpeech": "noun",
-        "definition": "Unlimited or generalized extent, physical or otherwise.; A physical extent in all directions, seen as an attribute of the universe (now usually considered as a part of space-time), or a mathematical model of this.",
+        "definition": "An area or extent in which objects exist and events occur.",
         "difficulty": 1,
         "acceptedAnswers": [
           "SPACE"
@@ -25533,7 +25533,7 @@
       {
         "id": "wortuniversum:952:wordnet_sense:8",
         "partOfSpeech": "noun",
-        "definition": "a star-shaped character * used in printing",
+        "definition": "A printed symbol shaped like a small asterisk.",
         "difficulty": 1,
         "acceptedAnswers": [
           "STAR"
@@ -31571,7 +31571,7 @@
       {
         "id": "wortuniversum:569:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "Furniture with a top surface to accommodate a variety of uses.; The board or table-like furniture on which a game is played, such as snooker, billiards, or draughts.",
+        "definition": "A piece of furniture with a flat top supported by legs or a base.",
         "difficulty": 1,
         "acceptedAnswers": [
           "TABLE"
@@ -34267,7 +34267,7 @@
       {
         "id": "wortuniversum:10937:wordnet_sense:1",
         "partOfSpeech": "noun",
-        "definition": "a building where theatrical performances or motion-picture shows can be presented",
+        "definition": "A building designed for live stage performances or film screenings.",
         "difficulty": 1,
         "acceptedAnswers": [
           "THEATRE"
@@ -35515,7 +35515,7 @@
       {
         "id": "wortuniversum:10958:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "The cardinal number occurring after twenty-nine and before thirty-one, represented in Arabic numerals as 30.",
+        "definition": "The whole number that comes after twenty-nine and before thirty-one.",
         "difficulty": 1,
         "acceptedAnswers": [
           "THIRTY"
@@ -41436,7 +41436,7 @@
       {
         "id": "wortuniversum:11135:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "The cardinal number 20, occurring after nineteen and before twenty-one.",
+        "definition": "The whole number that comes after nineteen and before twenty-one.",
         "difficulty": 1,
         "acceptedAnswers": [
           "TWENTY"
@@ -41912,7 +41912,7 @@
       {
         "id": "wortuniversum:11145:definition_entry:4",
         "partOfSpeech": "noun",
-        "definition": "A strategy in which five players in the offensive zone form an umbrella-shaped formation around the opposition's goal net.",
+        "definition": "A protective covering that opens into a canopy to shield someone from rain or sun.",
         "difficulty": 1,
         "acceptedAnswers": [
           "UMBRELLA"
@@ -50485,7 +50485,7 @@
       {
         "id": "wortuniversum:1009:definition_entry:4",
         "partOfSpeech": "noun",
-        "definition": "The smallest unit of language that has a particular meaning and can be expressed by itself; the smallest discrete, meaningful unit of language. (contrast morpheme.); A discrete, meaningful unit of language approved by an authority or native speaker (compare non-word).",
+        "definition": "A unit of language that carries meaning and can usually stand alone.",
         "difficulty": 1,
         "acceptedAnswers": [
           "WORD"
