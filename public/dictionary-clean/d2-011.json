@@ -3177,7 +3177,7 @@
       {
         "id": "wortuniversum:6940:definition_entry:1",
         "partOfSpeech": "verb",
-        "definition": "To decode the meaning of a topic and then act, whether to continue researching the topic, follow through, act in opposition, or further the understanding through sharing an interpretation.",
+        "definition": "To explain the meaning of something or understand it in a particular way.",
         "difficulty": 2,
         "acceptedAnswers": [
           "INTERPRET"
@@ -3204,7 +3204,7 @@
       {
         "id": "wortuniversum:6940:wordnet_sense:2",
         "partOfSpeech": "verb",
-        "definition": "give an interpretation or explanation to",
+        "definition": "To explain the meaning of something or understand it in a particular way.",
         "difficulty": 2,
         "acceptedAnswers": [
           "INTERPRET"
@@ -3222,7 +3222,7 @@
       {
         "id": "wortuniversum:6940:wordnet_sense:3",
         "partOfSpeech": "verb",
-        "definition": "give an interpretation or rendition of",
+        "definition": "To explain the meaning of something or understand it in a particular way.",
         "difficulty": 2,
         "acceptedAnswers": [
           "INTERPRET"
