@@ -5898,7 +5898,7 @@
       {
         "id": "openjam:15e33a2b-1f66-5595-aecd-addffffc8110:sense:6a85f527-e669-5ca9-9a81-97e6df4b4972",
         "partOfSpeech": "adjective",
-        "definition": "characteristic of maturity",
+        "definition": "Fully developed in body or mind.",
         "difficulty": 2,
         "acceptedAnswers": [
           "MATURE"
@@ -5907,7 +5907,7 @@
       {
         "id": "openjam:15e33a2b-1f66-5595-aecd-addffffc8110:sense:82a8c1c2-4d26-5344-8e3c-9b21d3b4ec4f",
         "partOfSpeech": "verb",
-        "definition": "develop and reach maturity; undergo maturation",
+        "definition": "Fully developed in body or mind.",
         "difficulty": 2,
         "acceptedAnswers": [
           "MATURE"
@@ -6427,7 +6427,7 @@
       {
         "id": "wortuniversum:9100:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "Someone who builds or repairs machinery, a technician; now specifically, someone who works with and repairs the mechanical parts of a motor vehicle, aircraft or similar.",
+        "definition": "A person who repairs machines or vehicles.",
         "difficulty": 2,
         "acceptedAnswers": [
           "MECHANIC"
@@ -8333,7 +8333,7 @@
       {
         "id": "wortuniversum:7027:wordnet_sense:1",
         "partOfSpeech": "adjective",
-        "definition": "of or relating to the economic system of mercantilism",
+        "definition": "Related to trade or the buying and selling of goods.",
         "difficulty": 2,
         "acceptedAnswers": [
           "MERCANTILE"
@@ -8342,7 +8342,7 @@
       {
         "id": "wortuniversum:7027:definition_entry:2",
         "partOfSpeech": "adjective",
-        "definition": "Of or relating to mercantilism.",
+        "definition": "Related to trade or the buying and selling of goods.",
         "difficulty": 2,
         "acceptedAnswers": [
           "MERCANTILE"
@@ -14007,7 +14007,7 @@
       {
         "id": "openjam:224fcd4f-e3e1-5924-9dd6-ad20a3e7763c:sense:06c2bd41-a039-5155-a186-44ccdbefa6d7",
         "partOfSpeech": "verb",
-        "definition": "add a modifier to a constituent",
+        "definition": "To make a change to something without replacing it completely.",
         "difficulty": 2,
         "acceptedAnswers": [
           "MODIFY"
@@ -15645,7 +15645,7 @@
       {
         "id": "wortuniversum:9221:definition_entry:4",
         "partOfSpeech": "noun",
-        "definition": "A morality play.",
+        "definition": "A lesson about right and wrong that can be drawn from a story or experience.",
         "difficulty": 2,
         "acceptedAnswers": [
           "MORAL"
