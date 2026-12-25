@@ -9086,7 +9086,7 @@
       {
         "id": "wortuniversum:1787:definition_entry:3",
         "partOfSpeech": "noun",
-        "definition": "A variant of poker in which cards with baseball-related values have special significance.",
+        "definition": "A card game in which certain ranks or suits have special scoring rules.",
         "difficulty": 1,
         "acceptedAnswers": [
           "BASEBALL"
@@ -14580,7 +14580,7 @@
       {
         "id": "wortuniversum:22:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "A long work fit for publication, typically prose, such as a novel or textbook, and typically published as such a bound collection of sheets, but now sometimes electronically as an e-book.",
+        "definition": "A long written work intended for reading, often published as bound pages or electronically.",
         "difficulty": 1,
         "acceptedAnswers": [
           "BOOK"
@@ -17594,7 +17594,7 @@
       {
         "id": "wortuniversum:2189:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "A male having at least one parent in common with another (see half-brother, stepbrother).",
+        "definition": "A male sibling who shares at least one parent with another person.",
         "difficulty": 1,
         "acceptedAnswers": [
           "BROTHER"
@@ -20541,7 +20541,7 @@
       {
         "id": "wortuniversum:2357:definition_entry:3",
         "partOfSpeech": "noun",
-        "definition": "The capitalist class; investors considered collectively with respect to their societal (economic, political, cultural, etc.) influence.",
+        "definition": "Wealth or assets used to produce goods, provide services, or generate income.",
         "difficulty": 1,
         "acceptedAnswers": [
           "CAPITAL"
@@ -22285,7 +22285,7 @@
       {
         "id": "wortuniversum:2418:wordnet_sense:9",
         "partOfSpeech": "verb",
-        "definition": "beat with a cat-o'-nine-tails",
+        "definition": "To strike with a multi-tailed whip.",
         "difficulty": 1,
         "acceptedAnswers": [
           "CAT"
@@ -25619,7 +25619,7 @@
       {
         "id": "wortuniversum:2586:definition_entry:5",
         "partOfSpeech": "noun",
-        "definition": "A cat having a chocolate-colored coat.",
+        "definition": "A dark brown coat colour found in some domestic animals.",
         "difficulty": 1,
         "acceptedAnswers": [
           "CHOCOLATE"
@@ -28743,7 +28743,7 @@
       {
         "id": "wortuniversum:335:wordnet_sense:11",
         "partOfSpeech": "verb",
-        "definition": "gather into a club-like mass",
+        "definition": "To gather into a dense, compact mass.",
         "difficulty": 1,
         "acceptedAnswers": [
           "CLUB"
@@ -30346,7 +30346,7 @@
       {
         "id": "wortuniversum:2776:wordnet_sense:4",
         "partOfSpeech": "noun",
-        "definition": "ciliated comb-like swimming plate of a ctenophore",
+        "definition": "A ridged swimming structure found in certain marine invertebrates.",
         "difficulty": 1,
         "acceptedAnswers": [
           "COMB"
@@ -30876,7 +30876,7 @@
       {
         "id": "wortuniversum:687:wordnet_sense:4",
         "partOfSpeech": "adjective",
-        "definition": "commonly encountered",
+        "definition": "Frequently encountered or shared by many people.",
         "difficulty": 1,
         "acceptedAnswers": [
           "COMMON"
@@ -36350,7 +36350,7 @@
       {
         "id": "wortuniversum:3170:wordnet_sense:3",
         "partOfSpeech": "noun",
-        "definition": "any cup-shaped concavity",
+        "definition": "A hollow, curved area or structure.",
         "difficulty": 1,
         "acceptedAnswers": [
           "CUP"
@@ -36386,7 +36386,7 @@
       {
         "id": "wortuniversum:3170:wordnet_sense:5",
         "partOfSpeech": "noun",
-        "definition": "cup-shaped plant organ",
+        "definition": "A hollow, curved area or structure.",
         "difficulty": 1,
         "acceptedAnswers": [
           "CUP"
@@ -37973,7 +37973,7 @@
       {
         "id": "wortuniversum:43:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "A period of time equal or almost equal to a full day-night cycle, being 24 hours long.",
+        "definition": "A period of approximately 24 hours.",
         "difficulty": 1,
         "acceptedAnswers": [
           "DAY"
@@ -43044,7 +43044,7 @@
       {
         "id": "wortuniversum:51:wordnet_sense:10",
         "partOfSpeech": "noun",
-        "definition": "English physician who first described Down's syndrome (1828-1896)",
+        "definition": "An English physician known for describing a particular genetic condition in the nineteenth century.",
         "difficulty": 1,
         "acceptedAnswers": [
           "DOWN"
@@ -46359,7 +46359,7 @@
       {
         "id": "wortuniversum:724:definition_entry:3",
         "partOfSpeech": "noun",
-        "definition": "the solid part of the earth's surface",
+        "definition": "The solid outer surface of the planet.",
         "difficulty": 1,
         "acceptedAnswers": [
           "EARTH"
@@ -47149,7 +47149,7 @@
       {
         "id": "wortuniversum:8450:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "The cardinal number occurring after seventy-nine and before eighty-one, represented in Roman numerals as LXXX and in Arabic numerals as 80.",
+        "definition": "The whole number that comes after seventy-nine and before eighty-one.",
         "difficulty": 1,
         "acceptedAnswers": [
           "EIGHTY"
@@ -47208,7 +47208,7 @@
       {
         "id": "word_atlas:electric:sense:1",
         "partOfSpeech": "adjective",
-        "definition": "Powered by, producing, or carrying an electrical current.",
+        "definition": "Operating by means of an energy supply that drives current through a circuit.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ELECTRIC"
@@ -47226,7 +47226,7 @@
       {
         "id": "wortuniversum:3831:definition_entry:1",
         "partOfSpeech": "adjective",
-        "definition": "Powered by, producing, or carrying an electrical current.",
+        "definition": "Operating by means of an energy supply that drives current through a circuit.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ELECTRIC"
@@ -47235,7 +47235,7 @@
       {
         "id": "wortuniversum:3831:wordnet_sense:1",
         "partOfSpeech": "adjective",
-        "definition": "Powered by, producing, or carrying an electrical current.",
+        "definition": "Operating by means of an energy supply that drives current through a circuit.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ELECTRIC"
@@ -47271,7 +47271,7 @@
       {
         "id": "wortuniversum:3831:wordnet_sense:3",
         "partOfSpeech": "adjective",
-        "definition": "Powered by, producing, or carrying an electrical current.",
+        "definition": "Operating by means of an energy supply that drives current through a circuit.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ELECTRIC"
@@ -47280,7 +47280,7 @@
       {
         "id": "wortuniversum:3831:wordnet_sense:4",
         "partOfSpeech": "noun",
-        "definition": "Powered by, producing, or carrying an electrical current.",
+        "definition": "Operating by means of an energy supply that drives current through a circuit.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ELECTRIC"
@@ -47289,7 +47289,7 @@
       {
         "id": "wortuniversum:3831:definition_entry:7",
         "partOfSpeech": "adjective",
-        "definition": "Powered by, producing, or carrying an electrical current.",
+        "definition": "Operating by means of an energy supply that drives current through a circuit.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ELECTRIC"
@@ -52857,7 +52857,7 @@
       {
         "id": "wortuniversum:4181:definition_entry:5",
         "partOfSpeech": "noun",
-        "definition": "Polite, fashionable, or genteel life; social position; good breeding.",
+        "definition": "A prevailing style of dress, appearance, or behaviour.",
         "difficulty": 1,
         "acceptedAnswers": [
           "FASHION"
@@ -53362,7 +53362,7 @@
       {
         "id": "wortuniversum:4192:wordnet_sense:4",
         "partOfSpeech": "noun",
-        "definition": "a feeling of favorable regard",
+        "definition": "A feeling of approval or goodwill toward someone.",
         "difficulty": 1,
         "acceptedAnswers": [
           "FAVOR"
@@ -54841,7 +54841,7 @@
       {
         "id": "wortuniversum:4253:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "The cardinal number occurring after forty-nine and before fifty-one.",
+        "definition": "The whole number that comes after forty-nine and before fifty-one.",
         "difficulty": 1,
         "acceptedAnswers": [
           "FIFTY"
@@ -59777,7 +59777,7 @@
       {
         "id": "wortuniversum:4437:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "The cardinal number occurring after thirty-nine and before forty-one, represented in Roman numerals as XL and in Arabic numerals as 40.",
+        "definition": "The whole number that comes after thirty-nine and before forty-one.",
         "difficulty": 1,
         "acceptedAnswers": [
           "FORTY"
