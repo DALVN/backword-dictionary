@@ -2651,7 +2651,7 @@
       {
         "id": "wortuniversum:11287:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "The process of vaccination; immunization, inoculation.",
+        "definition": "A preparation that trains the body's immune system to recognize and resist a disease.",
         "difficulty": 2,
         "acceptedAnswers": [
           "VACCINE"
@@ -2660,7 +2660,7 @@
       {
         "id": "wortuniversum:11287:definition_entry:3",
         "partOfSpeech": "noun",
-        "definition": "The material taken from cowpox pustules used for vaccination against smallpox.",
+        "definition": "A preparation that trains the body's immune system to recognize and resist a disease.",
         "difficulty": 2,
         "acceptedAnswers": [
           "VACCINE"
@@ -2669,7 +2669,7 @@
       {
         "id": "wortuniversum:11287:definition_entry:4",
         "partOfSpeech": "noun",
-        "definition": "The disease cowpox, especially as a source of material for vaccination against smallpox.",
+        "definition": "A preparation that trains the body's immune system to recognize and resist a disease.",
         "difficulty": 2,
         "acceptedAnswers": [
           "VACCINE"
@@ -5638,7 +5638,7 @@
       {
         "id": "wortuniversum:11313:definition_entry:4",
         "partOfSpeech": "noun",
-        "definition": "A vibrational energy of spiritual nature through which mediumistic and other paranormal phenomena are conveyed or affected.",
+        "definition": "A rapid repeated movement back and forth.",
         "difficulty": 2,
         "acceptedAnswers": [
           "VIBRATION"
@@ -6597,7 +6597,7 @@
       {
         "id": "wortuniversum:11327:wordnet_sense:4",
         "partOfSpeech": "adjective",
-        "definition": "marked by extreme intensity of emotions or convictions; inclined to react violently; fervid",
+        "definition": "Using or involving physical force intended to hurt, damage, or kill.",
         "difficulty": 2,
         "acceptedAnswers": [
           "VIOLENT"
