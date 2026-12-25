@@ -846,7 +846,7 @@
       {
         "id": "openjam:89776d2e-be62-5bbd-b0bc-61b9be1b6145:sense:39d9a9df-b458-5394-ab24-aa51b5951dff",
         "partOfSpeech": "adjective",
-        "definition": "relating to or resembling mysticism",
+        "definition": "Concerned with spiritual knowledge that is believed to go beyond ordinary understanding.",
         "difficulty": 2,
         "acceptedAnswers": [
           "MYSTIC"
@@ -1256,7 +1256,7 @@
       {
         "id": "wortuniversum:9284:definition_entry:4",
         "partOfSpeech": "adjective",
-        "definition": "Characterized by the nakedness of the people concerned or to whom the described noun is attributed.",
+        "definition": "Not covered by clothing.",
         "difficulty": 2,
         "acceptedAnswers": [
           "NAKED"
@@ -9814,7 +9814,7 @@
       {
         "id": "wortuniversum:9406:definition_entry:4",
         "partOfSpeech": "verb",
-        "definition": "To comment on something; to make an observation.",
+        "definition": "To watch something carefully, especially in order to learn about it.",
         "difficulty": 2,
         "acceptedAnswers": [
           "OBSERVE"
@@ -11881,7 +11881,7 @@
       {
         "id": "wortuniversum:868:wordnet_sense:3",
         "partOfSpeech": "adjective",
-        "definition": "verified officially",
+        "definition": "Approved or authorized by an organization or person in authority.",
         "difficulty": 2,
         "acceptedAnswers": [
           "OFFICIAL"
