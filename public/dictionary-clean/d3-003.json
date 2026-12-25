@@ -8414,7 +8414,7 @@
       {
         "id": "word_atlas:tropic:sense:1",
         "partOfSpeech": "noun",
-        "definition": "Either of two imaginary circles marking Earth's tropical boundaries.",
+        "definition": "Either of two imaginary circles of latitude located north and south of the equator.",
         "difficulty": 3,
         "acceptedAnswers": [
           "TROPIC"
