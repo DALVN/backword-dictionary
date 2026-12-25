@@ -884,7 +884,7 @@
       {
         "id": "wortuniversum:4494:definition_entry:2",
         "partOfSpeech": "adjective",
-        "definition": "Inviting, characteristic of friendliness.",
+        "definition": "Kind, pleasant, and welcoming toward others.",
         "difficulty": 1,
         "acceptedAnswers": [
           "FRIENDLY"
@@ -4448,7 +4448,7 @@
       {
         "id": "wortuniversum:4664:wordnet_sense:12",
         "partOfSpeech": "verb",
-        "definition": "become glassy or take on a glass-like appearance",
+        "definition": "To take on a smooth, shiny appearance.",
         "difficulty": 1,
         "acceptedAnswers": [
           "GLASS"
@@ -14490,7 +14490,7 @@
       {
         "id": "wortuniversum:407:wordnet_sense:1",
         "partOfSpeech": "adjective",
-        "definition": "characteristic of humanity",
+        "definition": "Relating to people rather than animals or machines.",
         "difficulty": 1,
         "acceptedAnswers": [
           "HUMAN"
@@ -15277,7 +15277,7 @@
       {
         "id": "wortuniversum:5231:definition_entry:5",
         "partOfSpeech": "adjective",
-        "definition": "Teaching or relating to the doctrine of idealism.",
+        "definition": "Relating to a standard of perfection or excellence.",
         "difficulty": 1,
         "acceptedAnswers": [
           "IDEAL"
@@ -15480,7 +15480,7 @@
       {
         "id": "wortuniversum:802:definition_entry:5",
         "partOfSpeech": "verb",
-        "definition": "To use one's imagination.",
+        "definition": "To form a mental picture of something that is not present.",
         "difficulty": 1,
         "acceptedAnswers": [
           "IMAGINE"
@@ -17490,7 +17490,7 @@
       {
         "id": "wortuniversum:5480:wordnet_sense:1",
         "partOfSpeech": "noun",
-        "definition": "a colloquial expression for invitation",
+        "definition": "A request asking someone to attend an event or visit.",
         "difficulty": 1,
         "acceptedAnswers": [
           "INVITE"
@@ -17535,7 +17535,7 @@
       {
         "id": "wortuniversum:5480:definition_entry:5",
         "partOfSpeech": "verb",
-        "definition": "a colloquial expression for invitation",
+        "definition": "A request asking someone to attend an event or visit.",
         "difficulty": 1,
         "acceptedAnswers": [
           "INVITE"
@@ -26678,7 +26678,7 @@
       {
         "id": "wortuniversum:116:wordnet_sense:2",
         "partOfSpeech": "adjective",
-        "definition": "of or belonging to or characteristic of a particular locality or neighborhood",
+        "definition": "Belonging to or associated with a particular area.",
         "difficulty": 1,
         "acceptedAnswers": [
           "LOCAL"
@@ -34937,7 +34937,7 @@
       {
         "id": "wortuniversum:128:definition_entry:3",
         "partOfSpeech": "noun",
-        "definition": "An art form, created by organizing pitch, rhythm, and sounds made using musical instruments and/or singing.",
+        "definition": "An art form that combines organized sounds, rhythm, and melody.",
         "difficulty": 1,
         "acceptedAnswers": [
           "MUSIC"
@@ -34946,7 +34946,7 @@
       {
         "id": "wortuniversum:128:wordnet_sense:3",
         "partOfSpeech": "noun",
-        "definition": "musical activity (singing or whistling etc.)",
+        "definition": "An art form that combines organized sounds, rhythm, and melody.",
         "difficulty": 1,
         "acceptedAnswers": [
           "MUSIC"
@@ -35688,7 +35688,7 @@
       {
         "id": "wortuniversum:857:definition_entry:3",
         "partOfSpeech": "adjective",
-        "definition": "Existing in nature.; As expected; reasonable, normal; naturally arising from the given circumstances.",
+        "definition": "Existing in the physical world rather than being made by people.",
         "difficulty": 1,
         "acceptedAnswers": [
           "NATURAL"
@@ -35902,7 +35902,7 @@
       {
         "id": "wortuniversum:1073:wordnet_sense:3",
         "partOfSpeech": "noun",
-        "definition": "the natural physical world including plants and animals and landscapes etc.",
+        "definition": "The physical world, including living things, landscapes, and natural processes.",
         "difficulty": 1,
         "acceptedAnswers": [
           "NATURE"
@@ -41162,7 +41162,7 @@
       {
         "id": "wortuniversum:9461:wordnet_sense:4",
         "partOfSpeech": "verb",
-        "definition": "bring order and organization to",
+        "definition": "To arrange people or things in a planned and orderly way.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ORGANIZE"
@@ -45743,7 +45743,7 @@
       {
         "id": "wortuniversum:489:wordnet_sense:1",
         "partOfSpeech": "adjective",
-        "definition": "concerning or affecting a particular person or his or her private life and personality",
+        "definition": "Relating to an individual or their private life.",
         "difficulty": 1,
         "acceptedAnswers": [
           "PERSONAL"
@@ -45761,7 +45761,7 @@
       {
         "id": "wortuniversum:489:wordnet_sense:2",
         "partOfSpeech": "adjective",
-        "definition": "of or arising from personality",
+        "definition": "Relating to an individual or their private life.",
         "difficulty": 1,
         "acceptedAnswers": [
           "PERSONAL"
@@ -52200,7 +52200,7 @@
       {
         "id": "wortuniversum:7310:definition_entry:3",
         "partOfSpeech": "verb",
-        "definition": "To make oneself ready; to get ready, make preparation.",
+        "definition": "To make something ready for use or for a future event.",
         "difficulty": 1,
         "acceptedAnswers": [
           "PREPARE"
@@ -52254,7 +52254,7 @@
       {
         "id": "wortuniversum:7310:wordnet_sense:8",
         "partOfSpeech": "verb",
-        "definition": "undergo training or instruction in preparation for a particular role, function, or profession",
+        "definition": "To make something ready for use or for a future event.",
         "difficulty": 1,
         "acceptedAnswers": [
           "PREPARE"
