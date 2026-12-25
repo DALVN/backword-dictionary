@@ -12415,7 +12415,7 @@
       {
         "id": "wortuniversum:9681:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "A copy made using a photocopier.",
+        "definition": "A paper or digital reproduction of a document made using a copying machine.",
         "difficulty": 2,
         "acceptedAnswers": [
           "PHOTOCOPY"
@@ -13525,7 +13525,7 @@
       {
         "id": "openjam:c7d9c6a1-f6b6-5a64-ad5c-3ef3248a200c:sense:91ea2357-9fd3-58f1-b9dc-79c8ba12bc46",
         "partOfSpeech": "adjective",
-        "definition": "relating to or involving piezoelectricity",
+        "definition": "Producing an electrical charge when pressure is applied to certain materials.",
         "difficulty": 2,
         "acceptedAnswers": [
           "PIEZOELECTRIC"
