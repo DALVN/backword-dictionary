@@ -8397,7 +8397,7 @@
       {
         "id": "wortuniversum:8192:definition_entry:3",
         "partOfSpeech": "adjective",
-        "definition": "Of or pertaining to the ideals of colonialism.",
+        "definition": "Relating to a country or territory controlled by another country.",
         "difficulty": 3,
         "acceptedAnswers": [
           "COLONIAL"
@@ -11419,7 +11419,7 @@
       {
         "id": "wortuniversum:8246:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "Free verbal interchange of thoughts or views; conversation; chat.",
+        "definition": "To talk with another person.",
         "difficulty": 3,
         "acceptedAnswers": [
           "CONVERSE"
@@ -11428,7 +11428,7 @@
       {
         "id": "openjam:cbb6d31d-5548-5601-98a8-0c8ee6a62b7c:sense:2ff10607-cc02-523f-b10e-c5055022dfa4",
         "partOfSpeech": "verb",
-        "definition": "carry on a conversation",
+        "definition": "To talk with another person.",
         "difficulty": 3,
         "acceptedAnswers": [
           "CONVERSE"
