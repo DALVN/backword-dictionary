@@ -6501,15 +6501,6 @@
         "acceptedAnswers": [
           "BRITTISH"
         ]
-      },
-      {
-        "id": "wortuniversum:2172:definition_entry:4",
-        "partOfSpeech": "noun",
-        "definition": "Synonym of Welsh: the Welsh people.",
-        "difficulty": 2,
-        "acceptedAnswers": [
-          "BRITTISH"
-        ]
       }
     ]
   },
@@ -10265,15 +10256,6 @@
         "id": "wortuniversum:2267:wordnet_sense:4",
         "partOfSpeech": "noun",
         "definition": "a sculpture of the head and shoulders of a person",
-        "difficulty": 2,
-        "acceptedAnswers": [
-          "BUST"
-        ]
-      },
-      {
-        "id": "wortuniversum:2267:definition_entry:5",
-        "partOfSpeech": "verb",
-        "definition": "An emphatic synonym of do or get.",
         "difficulty": 2,
         "acceptedAnswers": [
           "BUST"
@@ -22532,15 +22514,6 @@
         "id": "wortuniversum:8155:definition_entry:1",
         "partOfSpeech": "noun",
         "definition": "A person who specializes in the science of chemistry, especially at a professional level.",
-        "difficulty": 2,
-        "acceptedAnswers": [
-          "CHEMIST"
-        ]
-      },
-      {
-        "id": "wortuniversum:8155:definition_entry:2",
-        "partOfSpeech": "noun",
-        "definition": "Synonym of pharmacist.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CHEMIST"
