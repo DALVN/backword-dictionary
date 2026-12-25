@@ -553,7 +553,7 @@
       {
         "id": "wortuniversum:2959:wordnet_sense:4",
         "partOfSpeech": "noun",
-        "definition": "orthodoxy as a consequence of being conventional",
+        "definition": "A widely accepted way of behaving or doing something.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CONVENTION"
@@ -13324,7 +13324,7 @@
       {
         "id": "word_atlas:custom:sense:2",
         "partOfSpeech": "adjective",
-        "definition": "made to meet a particular customer's needs",
+        "definition": "A usual way of behaving that is followed by a group or society.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CUSTOM"
@@ -13333,7 +13333,7 @@
       {
         "id": "word_atlas:custom:sense:3",
         "partOfSpeech": "noun",
-        "definition": "the business customers give to a shop or company",
+        "definition": "A usual way of behaving that is followed by a group or society.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CUSTOM"
@@ -13378,7 +13378,7 @@
       {
         "id": "wortuniversum:3190:definition_entry:3",
         "partOfSpeech": "noun",
-        "definition": "Habitual buying of goods from one same vendor.; The habitual patrons (i.e. customers) of a business; business support.",
+        "definition": "A usual way of behaving that is followed by a group or society.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CUSTOM"
