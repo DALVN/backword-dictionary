@@ -8534,7 +8534,7 @@
       {
         "id": "wortuniversum:8275:definition_entry:5",
         "partOfSpeech": "noun",
-        "definition": "Obsolete form of critique (“an act of criticism”).",
+        "definition": "A person who evaluates works of art, literature, performances, or other subjects.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CRITIC"
@@ -12192,7 +12192,7 @@
       {
         "id": "wortuniversum:3179:definition_entry:4",
         "partOfSpeech": "adjective",
-        "definition": "Clipping of bi-curious.",
+        "definition": "Eager to learn or know about something.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CURIOUS"
@@ -17625,7 +17625,7 @@
       {
         "id": "wortuniversum:3313:wordnet_sense:7",
         "partOfSpeech": "verb",
-        "definition": "make a declaration (of dutiable goods) to a customs official",
+        "definition": "To state something clearly and formally.",
         "difficulty": 2,
         "acceptedAnswers": [
           "DECLARE"
@@ -17928,7 +17928,7 @@
       {
         "id": "openjam:6e23344a-cb70-59c0-bb4e-2de916666e01:sense:de09c93e-2713-5473-a4a6-75147c84d9fa",
         "partOfSpeech": "noun",
-        "definition": "decoration consisting of the layout and furnishings of a livable interior",
+        "definition": "The arrangement of furnishings and decorative objects in a room.",
         "difficulty": 2,
         "acceptedAnswers": [
           "DECOR"
