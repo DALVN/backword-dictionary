@@ -5080,7 +5080,7 @@
       {
         "id": "wortuniversum:7690:definition_entry:1",
         "partOfSpeech": "adjective",
-        "definition": "Symmetrical.",
+        "definition": "Having matching parts arranged in the same way on either side of a line or around a centre.",
         "difficulty": 2,
         "acceptedAnswers": [
           "SYMMETRIC"
@@ -9355,7 +9355,7 @@
       {
         "id": "wortuniversum:969:definition_entry:4",
         "partOfSpeech": "adjective",
-        "definition": "Technically minded; adept with science and technology.",
+        "definition": "Relating to specialized knowledge, methods, or skills in a particular subject.",
         "difficulty": 2,
         "acceptedAnswers": [
           "TECHNICAL"
@@ -11781,7 +11781,7 @@
       {
         "id": "openjam:3ac8f816-8b7b-5259-ae11-5c053676877d:sense:bbb84638-8b05-558c-8310-db6b8bc4d85f",
         "partOfSpeech": "adjective",
-        "definition": "displaying territoriality; defending a territory from intruders",
+        "definition": "Concerned with defending or controlling a particular area.",
         "difficulty": 2,
         "acceptedAnswers": [
           "TERRITORIAL"
@@ -11885,7 +11885,7 @@
       {
         "id": "wortuniversum:10932:definition_entry:4",
         "partOfSpeech": "noun",
-        "definition": "Terrorism.",
+        "definition": "Extreme fear.",
         "difficulty": 2,
         "acceptedAnswers": [
           "TERROR"
@@ -12901,7 +12901,7 @@
       {
         "id": "openjam:24596b24-acee-598c-adee-fd2d6d45958e:sense:43c76f28-03ae-5c90-97cc-ff120f7b2791",
         "partOfSpeech": "adjective",
-        "definition": "involving or resulting from thermoelectricity",
+        "definition": "Relating to the production of electricity from differences in temperature.",
         "difficulty": 2,
         "acceptedAnswers": [
           "THERMOELECTRIC"
@@ -16063,7 +16063,7 @@
       {
         "id": "openjam:e97a6714-502c-54f5-b01c-c53b578df672:sense:7bad8f22-d25e-59ba-b87d-f20a63156465",
         "partOfSpeech": "adjective",
-        "definition": "having tonality; i.e. tones and chords organized in relation to one tone such as a keynote or tonic",
+        "definition": "Relating to the quality, pitch, or arrangement of musical sounds.",
         "difficulty": 2,
         "acceptedAnswers": [
           "TONAL"
@@ -16817,7 +16817,7 @@
       {
         "id": "openjam:75cb666a-5c97-50bc-8d11-598ee287c149:sense:47f0ceb9-f982-5168-8da0-3794d2c65d75",
         "partOfSpeech": "adjective",
-        "definition": "of or relating to the principles of totalitarianism according to which the state regulates every realm of life",
+        "definition": "Relating to a system of government that seeks control over nearly every part of public and private life.",
         "difficulty": 2,
         "acceptedAnswers": [
           "TOTALITARIAN"
@@ -18862,7 +18862,7 @@
       {
         "id": "wortuniversum:7742:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "A transcendentalist.",
+        "definition": "Beyond ordinary experience or the limits of physical understanding.",
         "difficulty": 2,
         "acceptedAnswers": [
           "TRANSCENDENTAL"
@@ -19267,7 +19267,7 @@
       {
         "id": "openjam:7ffd8c9d-8ac4-5a23-a5f2-c6ca371838b8:sense:596cfa3b-3a19-5c98-9e65-2cf190ef8133",
         "partOfSpeech": "verb",
-        "definition": "elevate or idealize, in allusion to Christ's transfiguration",
+        "definition": "To change the appearance of someone or something, often in a striking way.",
         "difficulty": 2,
         "acceptedAnswers": [
           "TRANSFIGURE"
@@ -19301,7 +19301,7 @@
       {
         "id": "wortuniversum:7745:wordnet_sense:1",
         "partOfSpeech": "verb",
-        "definition": "subject to a mathematical transformation",
+        "definition": "To change the form, appearance, or nature of something.",
         "difficulty": 2,
         "acceptedAnswers": [
           "TRANSFORM"
@@ -19328,7 +19328,7 @@
       {
         "id": "wortuniversum:7745:definition_entry:3",
         "partOfSpeech": "verb",
-        "definition": "To subject to a transformation; to change into another form without altering the value.",
+        "definition": "To change the form, appearance, or nature of something.",
         "difficulty": 2,
         "acceptedAnswers": [
           "TRANSFORM"
@@ -19355,7 +19355,7 @@
       {
         "id": "wortuniversum:7745:definition_entry:5",
         "partOfSpeech": "verb",
-        "definition": "To subject (a cell) to transformation.",
+        "definition": "To change the form, appearance, or nature of something.",
         "difficulty": 2,
         "acceptedAnswers": [
           "TRANSFORM"
@@ -19976,7 +19976,7 @@
       {
         "id": "wortuniversum:11064:wordnet_sense:7",
         "partOfSpeech": "verb",
-        "definition": "be translatable, or be translatable in a certain way",
+        "definition": "To express the meaning of words in another language.",
         "difficulty": 2,
         "acceptedAnswers": [
           "TRANSLATE"
@@ -20562,7 +20562,7 @@
       {
         "id": "wortuniversum:11070:wordnet_sense:1",
         "partOfSpeech": "noun",
-        "definition": "something that serves as a means of transportation",
+        "definition": "A system or method for moving people or goods from one place to another.",
         "difficulty": 2,
         "acceptedAnswers": [
           "TRANSPORT"
