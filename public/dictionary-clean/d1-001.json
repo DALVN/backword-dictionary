@@ -2095,7 +2095,7 @@
       {
         "id": "wortuniversum:7910:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "Synonym of airfoil. An aerodynamic surface.",
+        "definition": "A powered aircraft with fixed wings, designed to travel through the air.",
         "difficulty": 1,
         "acceptedAnswers": [
           "AEROPLANE"
@@ -2869,7 +2869,7 @@
       {
         "id": "wortuniversum:1288:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "Synonym of airfoil. An aerodynamic surface.",
+        "definition": "A powered aircraft with fixed wings, designed to travel through the air.",
         "difficulty": 1,
         "acceptedAnswers": [
           "AIRPLANE"
@@ -9869,7 +9869,7 @@
       {
         "id": "wortuniversum:651:definition_entry:4",
         "partOfSpeech": "noun",
-        "definition": "Synonym of gravel trap.",
+        "definition": "A shore area of sand or pebbles beside a sea, lake, or river.",
         "difficulty": 1,
         "acceptedAnswers": [
           "BEACH"
@@ -31875,7 +31875,7 @@
       {
         "id": "wortuniversum:8244:definition_entry:4",
         "partOfSpeech": "noun",
-        "definition": "Something that is opposite of or strikingly different from something else.",
+        "definition": "A noticeable difference between two things.",
         "difficulty": 1,
         "acceptedAnswers": [
           "CONTRAST"
@@ -37497,7 +37497,7 @@
       {
         "id": "wortuniversum:3227:definition_entry:3",
         "partOfSpeech": "noun",
-        "definition": "Synonym of garreter (“a thief who used housetops to enter by garret windows”).",
+        "definition": "A person who performs movements to music, professionally or recreationally.",
         "difficulty": 1,
         "acceptedAnswers": [
           "DANCER"
@@ -45369,7 +45369,7 @@
       {
         "id": "wortuniversum:8419:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "Synonym of pharmacy, especially a small standalone general store which includes a pharmacy.",
+        "definition": "A retail shop that sells medicines and often everyday goods.",
         "difficulty": 1,
         "acceptedAnswers": [
           "DRUGSTORE"
