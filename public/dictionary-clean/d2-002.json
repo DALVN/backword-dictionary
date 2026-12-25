@@ -1863,7 +1863,7 @@
       {
         "id": "wortuniversum:1504:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "An arch-shaped arrangement of trapezoidal stones, designed to redistribute downward force outward.",
+        "definition": "A curved structure spanning an opening and supporting weight above it.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ARCH"
@@ -2441,7 +2441,7 @@
       {
         "id": "wortuniversum:1509:wordnet_sense:1",
         "partOfSpeech": "noun",
-        "definition": "an architectural product or work",
+        "definition": "The design and construction of buildings.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ARCHITECTURE"
@@ -3954,7 +3954,7 @@
       {
         "id": "wortuniversum:1557:wordnet_sense:2",
         "partOfSpeech": "adjective",
-        "definition": "artificially formal",
+        "definition": "Made by people rather than occurring naturally.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ARTIFICIAL"
@@ -20809,7 +20809,7 @@
       {
         "id": "wortuniversum:1985:wordnet_sense:6",
         "partOfSpeech": "verb",
-        "definition": "form a blanket-like cover (over)",
+        "definition": "A large piece of warm fabric used as a covering on a bed.",
         "difficulty": 2,
         "acceptedAnswers": [
           "BLANKET"
