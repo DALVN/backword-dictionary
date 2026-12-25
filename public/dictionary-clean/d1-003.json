@@ -1711,7 +1711,7 @@
       {
         "id": "wortuniversum:1086:wordnet_sense:3",
         "partOfSpeech": "adjective",
-        "definition": "moving quickly and lightly",
+        "definition": "Moving or acting with great speed.",
         "difficulty": 1,
         "acceptedAnswers": [
           "QUICK"
@@ -1738,7 +1738,7 @@
       {
         "id": "wortuniversum:1086:definition_entry:5",
         "partOfSpeech": "adjective",
-        "definition": "Easily aroused to anger; quick-tempered.",
+        "definition": "Moving or acting with great speed.",
         "difficulty": 1,
         "acceptedAnswers": [
           "QUICK"
@@ -4723,7 +4723,7 @@
       {
         "id": "wortuniversum:916:wordnet_sense:4",
         "partOfSpeech": "adjective",
-        "definition": "regularly scheduled for fixed times",
+        "definition": "Following a consistent pattern or occurring at fixed intervals.",
         "difficulty": 1,
         "acceptedAnswers": [
           "REGULAR"
@@ -4750,7 +4750,7 @@
       {
         "id": "wortuniversum:916:wordnet_sense:7",
         "partOfSpeech": "adjective",
-        "definition": "relating to a person who does something regularly",
+        "definition": "Following a consistent pattern or occurring at fixed intervals.",
         "difficulty": 1,
         "acceptedAnswers": [
           "REGULAR"
@@ -10872,7 +10872,7 @@
       {
         "id": "wortuniversum:10288:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "A sausage-shaped thing.",
+        "definition": "A seasoned mixture of ground meat enclosed in a casing.",
         "difficulty": 1,
         "acceptedAnswers": [
           "SAUSAGE"
@@ -16635,7 +16635,7 @@
       {
         "id": "wortuniversum:940:wordnet_sense:11",
         "partOfSpeech": "adjective",
-        "definition": "marked by rude or peremptory shortness",
+        "definition": "Having little length, height, or duration.",
         "difficulty": 1,
         "acceptedAnswers": [
           "SHORT"
@@ -22416,7 +22416,7 @@
       {
         "id": "wortuniversum:947:definition_entry:2",
         "partOfSpeech": "adjective",
-        "definition": "Having the property of soundness.",
+        "definition": "In good condition; reliable or free from defects.",
         "difficulty": 1,
         "acceptedAnswers": [
           "SOUND"
@@ -23063,7 +23063,7 @@
       {
         "id": "word_atlas:special:sense:3",
         "partOfSpeech": "noun",
-        "definition": "A specially priced product or a featured restaurant dish.",
+        "definition": "Different from or more important than what is usual.",
         "difficulty": 1,
         "acceptedAnswers": [
           "SPECIAL"
@@ -31855,7 +31855,7 @@
       {
         "id": "wortuniversum:10867:definition_entry:5",
         "partOfSpeech": "noun",
-        "definition": "The tail-end of any object.",
+        "definition": "The rear part of an animal's body, extending beyond the trunk.",
         "difficulty": 1,
         "acceptedAnswers": [
           "TAIL"
@@ -34043,7 +34043,7 @@
       {
         "id": "wortuniversum:576:wordnet_sense:5",
         "partOfSpeech": "verb",
-        "definition": "to send a message by SMS or similar text-based messaging service",
+        "definition": "To send a written message using a mobile phone or similar device.",
         "difficulty": 1,
         "acceptedAnswers": [
           "TEXT"
@@ -34638,7 +34638,7 @@
       {
         "id": "wortuniversum:10947:wordnet_sense:1",
         "partOfSpeech": "adjective",
-        "definition": "not thin; of a specific thickness or of relatively great extent from one surface to the opposite usually in the smallest of the three solid dimensions",
+        "definition": "Having a large distance between opposite surfaces.",
         "difficulty": 1,
         "acceptedAnswers": [
           "THICK"
@@ -36584,7 +36584,7 @@
       {
         "id": "wortuniversum:10986:wordnet_sense:4",
         "partOfSpeech": "adjective",
-        "definition": "pressed tightly together",
+        "definition": "Held or fitted firmly in place.",
         "difficulty": 1,
         "acceptedAnswers": [
           "TIGHT"
@@ -42476,7 +42476,7 @@
       {
         "id": "wortuniversum:7786:wordnet_sense:4",
         "partOfSpeech": "adjective",
-        "definition": "marked by or producing unhappiness",
+        "definition": "Feeling sad or dissatisfied.",
         "difficulty": 1,
         "acceptedAnswers": [
           "UNHAPPY"
