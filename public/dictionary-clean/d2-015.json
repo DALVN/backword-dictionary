@@ -5294,7 +5294,7 @@
       {
         "id": "wortuniversum:9818:wordnet_sense:1",
         "partOfSpeech": "noun",
-        "definition": "a function word that combines with a noun or pronoun or noun phrase to form a prepositional phrase that can have an adverbial or adjectival relation to some other word",
+        "definition": "A word that shows the relationship between a noun or pronoun and another part of a sentence.",
         "difficulty": 2,
         "acceptedAnswers": [
           "PREPOSITION"
@@ -10667,7 +10667,7 @@
       {
         "id": "wortuniversum:6085:definition_entry:5",
         "partOfSpeech": "noun",
-        "definition": "A professional occupation.; The practitioners of such an occupation collectively.",
+        "definition": "A type of work that requires specialized education or training.",
         "difficulty": 2,
         "acceptedAnswers": [
           "PROFESSION"
@@ -13891,7 +13891,7 @@
       {
         "id": "wortuniversum:9877:wordnet_sense:1",
         "partOfSpeech": "verb",
-        "definition": "make a proposal, declare a plan for something",
+        "definition": "To put forward an idea or plan for others to consider.",
         "difficulty": 2,
         "acceptedAnswers": [
           "PROPOSE"
@@ -20765,7 +20765,7 @@
       {
         "id": "wortuniversum:7381:definition_entry:1",
         "partOfSpeech": "adjective",
-        "definition": "Exhibiting radioactivity.",
+        "definition": "Emitting energy or particles from an unstable atomic nucleus.",
         "difficulty": 2,
         "acceptedAnswers": [
           "RADIOACTIVE"
@@ -20774,7 +20774,7 @@
       {
         "id": "wortuniversum:7381:wordnet_sense:1",
         "partOfSpeech": "adjective",
-        "definition": "exhibiting or caused by radioactivity",
+        "definition": "Emitting energy or particles from an unstable atomic nucleus.",
         "difficulty": 2,
         "acceptedAnswers": [
           "RADIOACTIVE"
