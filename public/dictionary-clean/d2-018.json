@@ -2060,7 +2060,7 @@
       {
         "id": "openjam:bf5d1eaa-ff6d-55c5-89f0-ba3ccbb6f791:sense:6f75f644-6cb1-5094-8e4f-07898f458cf5",
         "partOfSpeech": "verb",
-        "definition": "make a solicitation or entreaty for something; request urgently or persistently",
+        "definition": "To ask for or try to obtain something, often persistently.",
         "difficulty": 2,
         "acceptedAnswers": [
           "SOLICIT"
@@ -14241,7 +14241,7 @@
       {
         "id": "openjam:eddccf9f-62a2-5d54-85e3-2e29a97e7fb2:sense:44963d75-3e95-5872-94b4-f6b543157ad3",
         "partOfSpeech": "noun",
-        "definition": "the stirrup-shaped ossicle that transmits sound from the incus to the cochlea",
+        "definition": "A small bone in the middle ear that transmits sound vibrations toward the inner ear.",
         "difficulty": 2,
         "acceptedAnswers": [
           "STIRRUP"
@@ -23218,7 +23218,7 @@
       {
         "id": "wortuniversum:10778:definition_entry:3",
         "partOfSpeech": "noun",
-        "definition": "Any of various pierid butterflies of the subfamily Coliadinae, especially the sulfur-coloured species.",
+        "definition": "A bright yellow butterfly belonging to a group commonly found in open habitats.",
         "difficulty": 2,
         "acceptedAnswers": [
           "SULFUR"
