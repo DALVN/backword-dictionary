@@ -10058,7 +10058,7 @@
       {
         "id": "openjam:4c1cb2d2-a66c-5785-856e-eead72212db2:sense:7c050bc1-9eaf-57da-82b6-1dfef689d0d9",
         "partOfSpeech": "adjective",
-        "definition": "relating or belonging to or characteristic of a municipality",
+        "definition": "Relating to the government or affairs of a town or city.",
         "difficulty": 3,
         "acceptedAnswers": [
           "MUNICIPAL"
@@ -10067,7 +10067,7 @@
       {
         "id": "openjam:4c1cb2d2-a66c-5785-856e-eead72212db2:sense:ba054813-fadc-57a4-b16d-859294f1710f",
         "partOfSpeech": "adjective",
-        "definition": "of or relating to the government of a municipality; - J.L.kuntz",
+        "definition": "Relating to the government or affairs of a town or city.",
         "difficulty": 3,
         "acceptedAnswers": [
           "MUNICIPAL"
@@ -18502,7 +18502,7 @@
       {
         "id": "wortuniversum:9928:wordnet_sense:1",
         "partOfSpeech": "verb",
-        "definition": "use as a quantifier",
+        "definition": "To measure or express something as a number.",
         "difficulty": 3,
         "acceptedAnswers": [
           "QUANTIFY"
@@ -18529,7 +18529,7 @@
       {
         "id": "wortuniversum:9928:definition_entry:3",
         "partOfSpeech": "verb",
-        "definition": "To relate a statement (called a predicate) to a given set using a quantifier—either for all (denoted ∀) or there exists (denoted ∃).",
+        "definition": "To measure or express something as a number.",
         "difficulty": 3,
         "acceptedAnswers": [
           "QUANTIFY"
