@@ -11955,7 +11955,7 @@
       {
         "id": "openjam:9d3eca49-4972-5b4e-a123-e971f397f12a:sense:afe9d6ff-7925-5efc-b8db-9f930cb99ba7",
         "partOfSpeech": "noun",
-        "definition": "United States politician who as Secretary of State in 1867 arranged for the purchase of Alaska from Russia (known at the time as Seward's Folly) (1801-1872)",
+        "definition": "A nineteenth-century American politician who served as secretary of state and negotiated the purchase of Alaska.",
         "difficulty": 2,
         "acceptedAnswers": [
           "SEWARD"
@@ -12138,7 +12138,7 @@
       {
         "id": "wortuniversum:7540:wordnet_sense:1",
         "partOfSpeech": "adjective",
-        "definition": "Related to reproduction or sexual activity.",
+        "definition": "Relating to reproduction or physical intimacy.",
         "difficulty": 2,
         "acceptedAnswers": [
           "SEXUAL"
