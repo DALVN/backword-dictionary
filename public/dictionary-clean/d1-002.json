@@ -5986,7 +5986,7 @@
       {
         "id": "wortuniversum:4757:definition_entry:4",
         "partOfSpeech": "adjective",
-        "definition": "Gray-haired.",
+        "definition": "Having a colour between black and white.",
         "difficulty": 1,
         "acceptedAnswers": [
           "GRAY"
@@ -11455,7 +11455,7 @@
       {
         "id": "wortuniversum:83:wordnet_sense:2",
         "partOfSpeech": "adjective",
-        "definition": "(literal meaning) being at or having a relatively great or specific elevation or upward extension (sometimes used in combinations like ‘knee-high’)",
+        "definition": "At a considerable distance above the ground or another reference point.",
         "difficulty": 1,
         "acceptedAnswers": [
           "HIGH"
@@ -11581,7 +11581,7 @@
       {
         "id": "openjam:67dec7ca-63ee-502b-bb71-af3e37e6922b:sense:a7119c2a-8846-5f61-a3fe-54c6d73ba009",
         "partOfSpeech": "adjective",
-        "definition": "(literal meaning) being at or having a relatively great or specific elevation or upward extension (sometimes used in combinations like `knee-high')",
+        "definition": "At a considerable distance above the ground or another reference point.",
         "difficulty": 1,
         "acceptedAnswers": [
           "HIGH"
@@ -15602,7 +15602,7 @@
       {
         "id": "wortuniversum:803:definition_entry:2",
         "partOfSpeech": "adjective",
-        "definition": "Pompous; self-important.",
+        "definition": "Having great significance or influence.",
         "difficulty": 1,
         "acceptedAnswers": [
           "IMPORTANT"
@@ -16723,7 +16723,7 @@
       {
         "id": "wortuniversum:5408:wordnet_sense:8",
         "partOfSpeech": "verb",
-        "definition": "write an instrumental score for",
+        "definition": "To compose or arrange music for a group of performers.",
         "difficulty": 1,
         "acceptedAnswers": [
           "INSTRUMENT"
@@ -17632,7 +17632,7 @@
       {
         "id": "wortuniversum:808:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "A contiguous area of land, smaller than a continent, partially surrounded by water; a peninsula; a half-island.",
+        "definition": "An area of land completely surrounded by water.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ISLAND"
@@ -20259,7 +20259,7 @@
       {
         "id": "wortuniversum:8921:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "The unit of weight such that a one-kilogram mass is also a one-kilogram weight.",
+        "definition": "The standard metric unit used to measure mass, equal to 1,000 grams.",
         "difficulty": 1,
         "acceptedAnswers": [
           "KILOGRAM"
@@ -24918,7 +24918,7 @@
       {
         "id": "wortuniversum:824:definition_entry:4",
         "partOfSpeech": "noun",
-        "definition": "A source of illumination.; A lightbulb or similar light-emitting device, regardless of whether it is lit.",
+        "definition": "A source of illumination, or a device that produces it.",
         "difficulty": 1,
         "acceptedAnswers": [
           "LIGHT"
@@ -28033,7 +28033,7 @@
       {
         "id": "wortuniversum:438:definition_entry:5",
         "partOfSpeech": "adjective",
-        "definition": "Of less than normal height or upward extent or growth, or of greater than normal depth or recession; below the average or normal level from which elevation is measured.; Low-cut.",
+        "definition": "At a small distance above a surface or reference level.",
         "difficulty": 1,
         "acceptedAnswers": [
           "LOW"
@@ -28728,7 +28728,7 @@
       {
         "id": "openjam:f3b341c7-975c-5b9f-bc47-d65dfcb809f3:sense:c75f7b5c-35b4-564f-8d5f-172d67706f26",
         "partOfSpeech": "noun",
-        "definition": "an illusory feat; considered magical by naive observers",
+        "definition": "A seemingly impossible feat that appears to defy ordinary explanation.",
         "difficulty": 1,
         "acceptedAnswers": [
           "MAGIC"
@@ -29819,7 +29819,7 @@
       {
         "id": "wortuniversum:122:definition_entry:4",
         "partOfSpeech": "noun",
-        "definition": "Any of various nymphalid butterflies of the genera Araschnia (especially, Araschnia levana) and Cyrestis, having map-like markings on the wings.",
+        "definition": "A diagram showing the locations and relationships of places or features.",
         "difficulty": 1,
         "acceptedAnswers": [
           "MAP"
@@ -33877,7 +33877,7 @@
       {
         "id": "wortuniversum:9234:definition_entry:3",
         "partOfSpeech": "noun",
-        "definition": "A pregnant female; mother-to-be; a female who gestates a baby.",
+        "definition": "A female parent, especially in relation to her child.",
         "difficulty": 1,
         "acceptedAnswers": [
           "MOTHER"
@@ -35591,7 +35591,7 @@
       {
         "id": "wortuniversum:132:wordnet_sense:7",
         "partOfSpeech": "adjective",
-        "definition": "of or relating to nationality",
+        "definition": "Relating to an entire country or its people.",
         "difficulty": 1,
         "acceptedAnswers": [
           "NATIONAL"
@@ -35902,7 +35902,7 @@
       {
         "id": "wortuniversum:1073:wordnet_sense:3",
         "partOfSpeech": "noun",
-        "definition": "The physical world, including living things, landscapes, and natural processes.",
+        "definition": "The physical world, including living organisms, landscapes, and natural processes.",
         "difficulty": 1,
         "acceptedAnswers": [
           "NATURE"
@@ -37430,7 +37430,7 @@
       {
         "id": "wortuniversum:9349:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "The cardinal number occurring after eighty-nine and before ninety-one, represented in Roman numerals as XC and in Arabic numerals as 90.",
+        "definition": "The whole number that comes after eighty-nine and before ninety-one.",
         "difficulty": 1,
         "acceptedAnswers": [
           "NINETY"
@@ -46861,7 +46861,7 @@
       {
         "id": "wortuniversum:9697:wordnet_sense:3",
         "partOfSpeech": "noun",
-        "definition": "a person regarded as greedy and pig-like",
+        "definition": "A person regarded as greedy or unpleasant.",
         "difficulty": 1,
         "acceptedAnswers": [
           "PIG"
@@ -50824,7 +50824,7 @@
       {
         "id": "wortuniversum:9760:wordnet_sense:8",
         "partOfSpeech": "verb",
-        "definition": "hit a pop-fly",
+        "definition": "To hit a high fly ball in baseball.",
         "difficulty": 1,
         "acceptedAnswers": [
           "POP"
