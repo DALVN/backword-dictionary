@@ -9619,7 +9619,7 @@
       {
         "id": "wortuniversum:1666:definition_entry:5",
         "partOfSpeech": "adjective",
-        "definition": "An autoloader; a semi-automatic or self-loading pistol, as opposed to a revolver or other manually actuated handgun, which fires one shot per pull of the trigger; distinct from machine guns.",
+        "definition": "Operating by itself with little or no direct human control.",
         "difficulty": 2,
         "acceptedAnswers": [
           "AUTOMATIC"
@@ -15108,7 +15108,7 @@
       {
         "id": "wortuniversum:1820:definition_entry:3",
         "partOfSpeech": "noun",
-        "definition": "One of the transverse members of a ship's frame on which the decks are laid, and acting as part of the support for keeping the sides of the vessel in shape — supported at the sides by knees in wooden ships and by stringers in steel ones; cf. abeam, beam-ends.",
+        "definition": "A long horizontal structural member that supports a floor, roof, or other load.",
         "difficulty": 2,
         "acceptedAnswers": [
           "BEAM"
