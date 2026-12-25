@@ -5010,7 +5010,7 @@
       {
         "id": "openjam:fdecefe1-8309-57fb-beb6-787dd2b9b653:sense:769e99d1-ec2c-50ef-8a97-a39a0b740662",
         "partOfSpeech": "adjective",
-        "definition": "of or relating to the philosophical doctrine of scholasticism",
+        "definition": "Related to schools, education, or academic study.",
         "difficulty": 2,
         "acceptedAnswers": [
           "SCHOLASTIC"
@@ -9811,7 +9811,7 @@
       {
         "id": "openjam:58a96091-59da-55fa-b784-1b2adea45b33:sense:41ec1b09-9f84-5919-85bf-c6eb261f4a00",
         "partOfSpeech": "adjective",
-        "definition": "given to or marked by sentiment or sentimentality",
+        "definition": "Strongly affected by feelings, memories, or affection.",
         "difficulty": 2,
         "acceptedAnswers": [
           "SENTIMENTAL"
@@ -12138,7 +12138,7 @@
       {
         "id": "wortuniversum:7540:wordnet_sense:1",
         "partOfSpeech": "adjective",
-        "definition": "of or relating to or characterized by sexuality",
+        "definition": "Related to reproduction or sexual activity.",
         "difficulty": 2,
         "acceptedAnswers": [
           "SEXUAL"
@@ -22145,7 +22145,7 @@
       {
         "id": "wortuniversum:10529:wordnet_sense:2",
         "partOfSpeech": "adjective",
-        "definition": "smoothly agreeable and courteous with a degree of sophistication",
+        "definition": "Having an even surface without roughness or bumps.",
         "difficulty": 2,
         "acceptedAnswers": [
           "SMOOTH"
