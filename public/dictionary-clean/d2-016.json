@@ -2975,7 +2975,7 @@
       {
         "id": "wortuniversum:10014:definition_entry:3",
         "partOfSpeech": "verb",
-        "definition": "To deliver a recitation.",
+        "definition": "To say a piece of writing aloud from memory or from a text.",
         "difficulty": 2,
         "acceptedAnswers": [
           "RECITE"
@@ -8824,7 +8824,7 @@
       {
         "id": "openjam:9ab4e4fe-def7-52b7-bec7-60f28823c90a:sense:66579765-b327-5234-856b-92a0ef3b22a3",
         "partOfSpeech": "verb",
-        "definition": "engage in a rehearsal (of)",
+        "definition": "To practise a performance or presentation before giving it.",
         "difficulty": 2,
         "acceptedAnswers": [
           "REHEARSE"
@@ -12943,7 +12943,7 @@
       {
         "id": "wortuniversum:10102:definition_entry:2",
         "partOfSpeech": "verb",
-        "definition": "to undergo a reorganization",
+        "definition": "To arrange something in a new way, often to improve how it works.",
         "difficulty": 2,
         "acceptedAnswers": [
           "REORGANIZE"
