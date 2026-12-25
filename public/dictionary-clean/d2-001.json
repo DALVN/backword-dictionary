@@ -1325,7 +1325,7 @@
       {
         "id": "wortuniversum:1131:definition_entry:3",
         "partOfSpeech": "adjective",
-        "definition": "Free of restrictions, limitations, qualifications or conditions; unconditional.; Unrestricted by laws, a constitution, or parliamentary or judicial or other checks; (legally) unlimited in power, especially if despotic.; Characteristic of an absolutist ruler: domineering, peremptory.",
+        "definition": "Complete and not limited by conditions or exceptions.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ABSOLUTE"
@@ -1821,7 +1821,7 @@
       {
         "id": "wortuniversum:1135:definition_entry:4",
         "partOfSpeech": "adjective",
-        "definition": "Dealing with absurdism.",
+        "definition": "Contrary to reason or common sense.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ABSURD"
@@ -12940,7 +12940,7 @@
       {
         "id": "openjam:d8530a4f-2ed6-51c0-aefb-3d482fe40880:sense:c888a613-18f0-5132-b089-d3e66ddaf0e0",
         "partOfSpeech": "noun",
-        "definition": "leather made from alligator's hide",
+        "definition": "Leather made from the hide of a large semiaquatic reptile.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ALLIGATOR"
