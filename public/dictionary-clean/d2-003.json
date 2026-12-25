@@ -6645,7 +6645,7 @@
       {
         "id": "wortuniversum:2174:wordnet_sense:8",
         "partOfSpeech": "adjective",
-        "definition": "showing or characterized by broad-mindedness",
+        "definition": "Wide from side to side.",
         "difficulty": 2,
         "acceptedAnswers": [
           "BROAD"
@@ -8432,7 +8432,7 @@
       {
         "id": "wortuniversum:2224:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "The bulb-shaped underground portion of a plant such as a tulip, consisting of a shortened stem and many fleshy scale leaves, from which the rest of the plant may be regrown.",
+        "definition": "An underground plant structure that stores food and can produce new growth.",
         "difficulty": 2,
         "acceptedAnswers": [
           "BULB"
@@ -10969,7 +10969,7 @@
       {
         "id": "wortuniversum:2296:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "A long object used to make a physical connection.; An assembly of two or more cable-laid ropes.",
+        "definition": "A thick group of wires or fibres used to carry electricity or information.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CABLE"
@@ -19062,7 +19062,7 @@
       {
         "id": "openjam:50cb49cc-2a21-5047-9de1-bf1db02b457e:sense:3006ae86-cd5f-5100-860d-66f885d26828",
         "partOfSpeech": "noun",
-        "definition": "an apparatus that uses centrifugal force to separate particles from a suspension",
+        "definition": "A machine that separates substances by spinning them at high speed.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CENTRIFUGE"
