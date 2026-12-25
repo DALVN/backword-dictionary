@@ -282,7 +282,7 @@
       {
         "id": "wortuniversum:4117:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "The act of constructing, construction, fabrication.",
+        "definition": "The basic structure or framework from which something is made.",
         "difficulty": 2,
         "acceptedAnswers": [
           "FABRIC"
@@ -4878,7 +4878,7 @@
       {
         "id": "openjam:212292df-5a2d-5ea5-afea-3c7d4b1037e4:sense:c7e8f4d0-49d8-58da-9079-7c61bcbb5572",
         "partOfSpeech": "noun",
-        "definition": "a substance capable of bringing about fermentation",
+        "definition": "A substance that causes a chemical change in a food or drink, often producing gas or alcohol.",
         "difficulty": 2,
         "acceptedAnswers": [
           "FERMENT"
@@ -5028,7 +5028,7 @@
       {
         "id": "openjam:6901f4c9-76bb-525a-adf7-d6ee5613ffeb:sense:0049fc31-0bce-5992-88ab-e37ca8f98d40",
         "partOfSpeech": "verb",
-        "definition": "provide with fertilizers or add nutrients to",
+        "definition": "To add nutrients to soil or help a plant produce seeds.",
         "difficulty": 2,
         "acceptedAnswers": [
           "FERTILIZE"
@@ -15602,7 +15602,7 @@
       {
         "id": "openjam:3ba48ef3-f9ae-5277-aad6-45f5377648d6:sense:8cd92776-72d3-5351-9b99-8fa7420531ae",
         "partOfSpeech": "noun",
-        "definition": "a component of a mixture that has been separated by a fractional process",
+        "definition": "A part or amount of something considered in relation to the whole.",
         "difficulty": 2,
         "acceptedAnswers": [
           "FRACTION"
@@ -17058,7 +17058,7 @@
       {
         "id": "openjam:ef9788a4-4e72-5edf-9370-ebafdd95aa83:sense:5dfb70b1-acf5-52c9-bf4a-547041d0a3a4",
         "partOfSpeech": "adjective",
-        "definition": "frequently encountered",
+        "definition": "Happening often or at short intervals.",
         "difficulty": 2,
         "acceptedAnswers": [
           "FREQUENT"
@@ -17932,7 +17932,7 @@
       {
         "id": "wortuniversum:8612:definition_entry:2",
         "partOfSpeech": "adjective",
-        "definition": "Of something which is supplied or used (especially food): Obtained by or characterized by frugality.",
+        "definition": "Careful about spending money or using resources.",
         "difficulty": 2,
         "acceptedAnswers": [
           "FRUGAL"
