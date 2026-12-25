@@ -2227,7 +2227,7 @@
       {
         "id": "wortuniversum:10564:wordnet_sense:7",
         "partOfSpeech": "adjective",
-        "definition": "of good quality and condition; solidly built",
+        "definition": "Firm and stable in shape; not liquid or gas.",
         "difficulty": 2,
         "acceptedAnswers": [
           "SOLID"
@@ -17080,7 +17080,7 @@
       {
         "id": "wortuniversum:10729:wordnet_sense:3",
         "partOfSpeech": "adjective",
-        "definition": "characterized by strictness, severity, or restraint",
+        "definition": "Demanding that rules or standards be followed exactly.",
         "difficulty": 2,
         "acceptedAnswers": [
           "STRICT"
