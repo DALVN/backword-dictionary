@@ -5052,7 +5052,7 @@
       {
         "id": "wortuniversum:1520:definition_entry:3",
         "partOfSpeech": "noun",
-        "definition": "A process of reasoning; argumentation.",
+        "definition": "A process of reasoning used to support or challenge a claim.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ARGUMENT"
@@ -6692,7 +6692,7 @@
       {
         "id": "wortuniversum:303:definition_entry:5",
         "partOfSpeech": "noun",
-        "definition": "One's authority for something: an informant.",
+        "definition": "A person who creates a written work.",
         "difficulty": 1,
         "acceptedAnswers": [
           "AUTHOR"
@@ -11008,7 +11008,7 @@
       {
         "id": "wortuniversum:1875:wordnet_sense:3",
         "partOfSpeech": "noun",
-        "definition": "(behavioral attributes) the way a person behaves toward other people",
+        "definition": "The way a person or animal acts in response to a situation.",
         "difficulty": 1,
         "acceptedAnswers": [
           "BEHAVIOR"
@@ -14192,7 +14192,7 @@
       {
         "id": "wortuniversum:2029:wordnet_sense:2",
         "partOfSpeech": "noun",
-        "definition": "a dish (often boat-shaped) for serving gravy or sauce",
+        "definition": "A small open vessel used for travelling on water.",
         "difficulty": 1,
         "acceptedAnswers": [
           "BOAT"
@@ -17869,7 +17869,7 @@
       {
         "id": "wortuniversum:2198:definition_entry:4",
         "partOfSpeech": "noun",
-        "definition": "A brush-like electrical discharge of sparks.",
+        "definition": "A sudden electrical discharge that produces a shower of sparks.",
         "difficulty": 1,
         "acceptedAnswers": [
           "BRUSH"
@@ -21145,7 +21145,7 @@
       {
         "id": "wortuniversum:2388:wordnet_sense:3",
         "partOfSpeech": "verb",
-        "definition": "form a carpet-like cover (over)",
+        "definition": "To cover an area completely with a thick layer.",
         "difficulty": 1,
         "acceptedAnswers": [
           "CARPET"
@@ -21172,7 +21172,7 @@
       {
         "id": "wortuniversum:2388:definition_entry:8",
         "partOfSpeech": "noun",
-        "definition": "form a carpet-like cover (over)",
+        "definition": "To cover an area completely with a thick layer.",
         "difficulty": 1,
         "acceptedAnswers": [
           "CARPET"
@@ -23356,7 +23356,7 @@
       {
         "id": "wortuniversum:674:wordnet_sense:2",
         "partOfSpeech": "noun",
-        "definition": "a low-lying region in central France",
+        "definition": "The point or area that is equally distant from the edges of something.",
         "difficulty": 1,
         "acceptedAnswers": [
           "CENTRE"
@@ -23374,7 +23374,7 @@
       {
         "id": "wortuniversum:674:wordnet_sense:3",
         "partOfSpeech": "noun",
-        "definition": "an area that is approximately central within some larger region",
+        "definition": "The point or area that is equally distant from the edges of something.",
         "difficulty": 1,
         "acceptedAnswers": [
           "CENTRE"
@@ -23419,7 +23419,7 @@
       {
         "id": "wortuniversum:674:wordnet_sense:6",
         "partOfSpeech": "noun",
-        "definition": "the sweet central portion of a piece of candy that is enclosed in chocolate or some other covering",
+        "definition": "The point or area that is equally distant from the edges of something.",
         "difficulty": 1,
         "acceptedAnswers": [
           "CENTRE"
@@ -26794,7 +26794,7 @@
       {
         "id": "wortuniversum:681:wordnet_sense:26",
         "partOfSpeech": "verb",
-        "definition": "be cleanable",
+        "definition": "To be capable of being made free from dirt or unwanted material.",
         "difficulty": 1,
         "acceptedAnswers": [
           "CLEAN"
@@ -30745,7 +30745,7 @@
       {
         "id": "wortuniversum:2789:wordnet_sense:3",
         "partOfSpeech": "noun",
-        "definition": "a professional performer who tells jokes and performs comical acts",
+        "definition": "A performer who entertains by telling jokes.",
         "difficulty": 1,
         "acceptedAnswers": [
           "COMIC"
@@ -30754,7 +30754,7 @@
       {
         "id": "wortuniversum:2789:definition_entry:6",
         "partOfSpeech": "adjective",
-        "definition": "a professional performer who tells jokes and performs comical acts",
+        "definition": "A performer who entertains by telling jokes.",
         "difficulty": 1,
         "acceptedAnswers": [
           "COMIC"
@@ -31160,7 +31160,7 @@
       {
         "id": "wortuniversum:339:wordnet_sense:1",
         "partOfSpeech": "noun",
-        "definition": "qualities that are comparable",
+        "definition": "To examine two or more things to identify similarities or differences.",
         "difficulty": 1,
         "acceptedAnswers": [
           "COMPARE"
@@ -31187,7 +31187,7 @@
       {
         "id": "wortuniversum:339:wordnet_sense:3",
         "partOfSpeech": "verb",
-        "definition": "be comparable",
+        "definition": "To examine two or more things to identify similarities or differences.",
         "difficulty": 1,
         "acceptedAnswers": [
           "COMPARE"
@@ -31232,7 +31232,7 @@
       {
         "id": "wortuniversum:339:definition_entry:6",
         "partOfSpeech": "verb",
-        "definition": "qualities that are comparable",
+        "definition": "To examine two or more things to identify similarities or differences.",
         "difficulty": 1,
         "acceptedAnswers": [
           "COMPARE"
@@ -47208,7 +47208,7 @@
       {
         "id": "word_atlas:electric:sense:1",
         "partOfSpeech": "adjective",
-        "definition": "Using, producing, or relating to electricity.",
+        "definition": "Powered by, producing, or carrying an electrical current.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ELECTRIC"
@@ -47226,7 +47226,7 @@
       {
         "id": "wortuniversum:3831:definition_entry:1",
         "partOfSpeech": "adjective",
-        "definition": "Of, relating to, produced by, operated with, or utilising electricity; electrical.",
+        "definition": "Powered by, producing, or carrying an electrical current.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ELECTRIC"
@@ -47235,7 +47235,7 @@
       {
         "id": "wortuniversum:3831:wordnet_sense:1",
         "partOfSpeech": "adjective",
-        "definition": "using or providing or producing or transmitting or operated by electricity",
+        "definition": "Powered by, producing, or carrying an electrical current.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ELECTRIC"
@@ -47271,7 +47271,7 @@
       {
         "id": "wortuniversum:3831:wordnet_sense:3",
         "partOfSpeech": "adjective",
-        "definition": "affected by emotion as if by electricity; thrilling",
+        "definition": "Powered by, producing, or carrying an electrical current.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ELECTRIC"
@@ -47280,7 +47280,7 @@
       {
         "id": "wortuniversum:3831:wordnet_sense:4",
         "partOfSpeech": "noun",
-        "definition": "a car that is powered by electricity",
+        "definition": "Powered by, producing, or carrying an electrical current.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ELECTRIC"
@@ -47289,7 +47289,7 @@
       {
         "id": "wortuniversum:3831:definition_entry:7",
         "partOfSpeech": "adjective",
-        "definition": "a car that is powered by electricity",
+        "definition": "Powered by, producing, or carrying an electrical current.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ELECTRIC"
@@ -48519,7 +48519,7 @@
       {
         "id": "wortuniversum:3927:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "Something that envelops; a wrapping.",
+        "definition": "A paper container used for enclosing a letter or document.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ENVELOPE"
