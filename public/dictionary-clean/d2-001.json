@@ -1212,7 +1212,7 @@
       {
         "id": "wortuniversum:1130:definition_entry:3",
         "partOfSpeech": "adjective",
-        "definition": "Inattentive to what is passing; absent-minded; preoccupied.",
+        "definition": "Not present in a particular place or situation.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ABSENT"
@@ -4175,7 +4175,7 @@
       {
         "id": "wortuniversum:1168:wordnet_sense:1",
         "partOfSpeech": "verb",
-        "definition": "bring an accusation against; level a charge against",
+        "definition": "To claim that someone has done something wrong.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ACCUSE"
@@ -4202,7 +4202,7 @@
       {
         "id": "wortuniversum:1168:definition_entry:3",
         "partOfSpeech": "verb",
-        "definition": "To make an accusation against someone.",
+        "definition": "To claim that someone has done something wrong.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ACCUSE"
@@ -5442,7 +5442,7 @@
       {
         "id": "wortuniversum:1014:wordnet_sense:4",
         "partOfSpeech": "adjective",
-        "definition": "taking part in an activity",
+        "definition": "Engaged in action or movement rather than being still.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ACTIVE"
@@ -5460,7 +5460,7 @@
       {
         "id": "wortuniversum:1014:wordnet_sense:5",
         "partOfSpeech": "adjective",
-        "definition": "characterized by energetic activity",
+        "definition": "Engaged in action or movement rather than being still.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ACTIVE"
@@ -5478,7 +5478,7 @@
       {
         "id": "wortuniversum:1014:wordnet_sense:7",
         "partOfSpeech": "adjective",
-        "definition": "full of activity or engaged in continuous activity",
+        "definition": "Engaged in action or movement rather than being still.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ACTIVE"
@@ -5550,7 +5550,7 @@
       {
         "id": "wortuniversum:1014:wordnet_sense:15",
         "partOfSpeech": "noun",
-        "definition": "chemical agent capable of activity",
+        "definition": "Engaged in action or movement rather than being still.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ACTIVE"
