@@ -900,7 +900,7 @@
       {
         "id": "wortuniversum:8337:definition_entry:3",
         "partOfSpeech": "verb",
-        "definition": "To find the derivation of (a word or phrase).",
+        "definition": "To obtain something from a particular source.",
         "difficulty": 2,
         "acceptedAnswers": [
           "DERIVE"
@@ -12083,7 +12083,7 @@
       {
         "id": "openjam:8232d141-e1e8-56d5-83a7-c4c4cfc50fea:sense:1358b2d9-a68e-5004-b333-098710af8894",
         "partOfSpeech": "verb",
-        "definition": "grant a dispensation; grant an exemption",
+        "definition": "To distribute or provide something to people.",
         "difficulty": 2,
         "acceptedAnswers": [
           "DISPENSE"
@@ -13793,7 +13793,7 @@
       {
         "id": "openjam:58e28357-124f-5997-adf5-ccd42643b228:sense:cb9f949f-a70f-5f8b-9bc2-b5c59f141921",
         "partOfSpeech": "verb",
-        "definition": "remove impurities from, increase the concentration of, and separate through the process of distillation",
+        "definition": "To purify or separate a liquid by heating it and collecting its vapour.",
         "difficulty": 2,
         "acceptedAnswers": [
           "DISTILL"
@@ -13802,7 +13802,7 @@
       {
         "id": "openjam:58e28357-124f-5997-adf5-ccd42643b228:sense:aed6c618-f955-51ad-ad06-44388565d888",
         "partOfSpeech": "verb",
-        "definition": "undergo the process of distillation",
+        "definition": "To purify or separate a liquid by heating it and collecting its vapour.",
         "difficulty": 2,
         "acceptedAnswers": [
           "DISTILL"
