@@ -4811,7 +4811,7 @@
       {
         "id": "wortuniversum:8674:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "A data chart (graphical representation of data) intended to illustrate the relationship between a set (or sets) of numbers (quantities, measurements or indicative numbers) and a reference set, whose elements are indexed to those of the former set(s) and may or may not be numbers.",
+        "definition": "A visual display that shows how quantities or values are related.",
         "difficulty": 2,
         "acceptedAnswers": [
           "GRAPH"
@@ -5203,7 +5203,7 @@
       {
         "id": "openjam:23a9284c-ce9c-5927-bcc7-e67d089ec3f6:sense:c1154760-6e0b-59d7-bf6c-6eede9042e2c",
         "partOfSpeech": "noun",
-        "definition": "movement downward resulting from gravitational attraction",
+        "definition": "The force by which objects with mass attract one another.",
         "difficulty": 2,
         "acceptedAnswers": [
           "GRAVITATION"
@@ -17291,7 +17291,7 @@
       {
         "id": "wortuniversum:5126:wordnet_sense:3",
         "partOfSpeech": "noun",
-        "definition": "the quality of being honorable and having a good name",
+        "definition": "A quality of being respected because of honesty or good character.",
         "difficulty": 2,
         "acceptedAnswers": [
           "HONOR"
