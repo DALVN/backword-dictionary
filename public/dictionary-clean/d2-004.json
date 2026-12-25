@@ -7902,7 +7902,7 @@
       {
         "id": "wortuniversum:2779:wordnet_sense:4",
         "partOfSpeech": "verb",
-        "definition": "have or possess in combination",
+        "definition": "To bring two or more things together.",
         "difficulty": 2,
         "acceptedAnswers": [
           "COMBINE"
@@ -8361,7 +8361,7 @@
       {
         "id": "wortuniversum:2786:wordnet_sense:4",
         "partOfSpeech": "noun",
-        "definition": "a freedom from financial difficulty that promotes a comfortable state",
+        "definition": "A state of physical ease and freedom from pain or distress.",
         "difficulty": 2,
         "acceptedAnswers": [
           "COMFORT"
@@ -8983,7 +8983,7 @@
       {
         "id": "wortuniversum:686:wordnet_sense:2",
         "partOfSpeech": "adjective",
-        "definition": "of or relating to commercialism",
+        "definition": "Related to the buying and selling of goods or services.",
         "difficulty": 2,
         "acceptedAnswers": [
           "COMMERCIAL"
@@ -9010,7 +9010,7 @@
       {
         "id": "wortuniversum:686:wordnet_sense:5",
         "partOfSpeech": "noun",
-        "definition": "a commercially sponsored ad on radio or television",
+        "definition": "Related to the buying and selling of goods or services.",
         "difficulty": 2,
         "acceptedAnswers": [
           "COMMERCIAL"
@@ -9019,7 +9019,7 @@
       {
         "id": "wortuniversum:686:definition_entry:6",
         "partOfSpeech": "noun",
-        "definition": "of or relating to commercialism",
+        "definition": "Related to the buying and selling of goods or services.",
         "difficulty": 2,
         "acceptedAnswers": [
           "COMMERCIAL"
@@ -13317,7 +13317,7 @@
       {
         "id": "openjam:12e9572e-b1bb-540d-a201-a93f8f5d7ea5:sense:baae3532-4cdc-5e65-a3c8-6bd4fa8e7098",
         "partOfSpeech": "verb",
-        "definition": "make a mathematical calculation or computation",
+        "definition": "To determine a result by using mathematical operations.",
         "difficulty": 2,
         "acceptedAnswers": [
           "COMPUTE"
@@ -14808,7 +14808,7 @@
       {
         "id": "openjam:89e5ac97-496a-5507-9554-69b608c5c6b3:sense:28f836c1-159f-5257-8353-89b3b9b509ea",
         "partOfSpeech": "verb",
-        "definition": "undergo condensation; change from a gaseous to a liquid state and fall in drops",
+        "definition": "To change from a gas into a liquid, or to make something more compact.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CONDENSE"
@@ -15415,7 +15415,7 @@
       {
         "id": "openjam:3985fc06-8c8e-5f99-bc66-22e81eec5a9b:sense:650934e5-2915-5f5a-8252-fb153f2d2098",
         "partOfSpeech": "noun",
-        "definition": "any cone-shaped artifact",
+        "definition": "An object with a circular base that narrows to a point.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CONE"
@@ -16148,7 +16148,7 @@
       {
         "id": "wortuniversum:2873:definition_entry:2",
         "partOfSpeech": "verb",
-        "definition": "To administer the sacrament of confirmation on (someone).",
+        "definition": "To establish that something is true, correct, or certain.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CONFIRM"
@@ -16202,7 +16202,7 @@
       {
         "id": "wortuniversum:2873:wordnet_sense:5",
         "partOfSpeech": "verb",
-        "definition": "administer the rite of confirmation to",
+        "definition": "To establish that something is true, correct, or certain.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CONFIRM"
@@ -16695,7 +16695,7 @@
       {
         "id": "wortuniversum:2878:definition_entry:5",
         "partOfSpeech": "verb",
-        "definition": "To engage in confrontation.",
+        "definition": "To face a difficult situation or challenge directly.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CONFRONT"
@@ -19360,7 +19360,7 @@
       {
         "id": "wortuniversum:692:wordnet_sense:2",
         "partOfSpeech": "verb",
-        "definition": "give careful consideration to",
+        "definition": "To think carefully about something before making a decision.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CONSIDER"
@@ -19369,7 +19369,7 @@
       {
         "id": "wortuniversum:692:wordnet_sense:3",
         "partOfSpeech": "verb",
-        "definition": "take into consideration for exemplifying purposes",
+        "definition": "To think carefully about something before making a decision.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CONSIDER"
@@ -19387,7 +19387,7 @@
       {
         "id": "wortuniversum:692:wordnet_sense:4",
         "partOfSpeech": "verb",
-        "definition": "show consideration for; take into account",
+        "definition": "To think carefully about something before making a decision.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CONSIDER"
@@ -19432,7 +19432,7 @@
       {
         "id": "wortuniversum:692:wordnet_sense:9",
         "partOfSpeech": "verb",
-        "definition": "regard or treat with consideration, respect, and esteem",
+        "definition": "To think carefully about something before making a decision.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CONSIDER"
@@ -20927,7 +20927,7 @@
       {
         "id": "wortuniversum:2923:definition_entry:3",
         "partOfSpeech": "noun",
-        "definition": "The result of consultation; determination; decision.",
+        "definition": "To seek information or advice from someone.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CONSULT"
@@ -20945,7 +20945,7 @@
       {
         "id": "wortuniversum:2923:definition_entry:4",
         "partOfSpeech": "noun",
-        "definition": "A council; a meeting for consultation.",
+        "definition": "To seek information or advice from someone.",
         "difficulty": 2,
         "acceptedAnswers": [
           "CONSULT"
