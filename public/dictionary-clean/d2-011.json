@@ -5576,7 +5576,7 @@
       {
         "id": "wortuniversum:5466:wordnet_sense:1",
         "partOfSpeech": "verb",
-        "definition": "make an investment",
+        "definition": "use money to acquire something expected to produce a profit or other benefit",
         "difficulty": 2,
         "acceptedAnswers": [
           "INVEST"
@@ -8086,7 +8086,7 @@
       {
         "id": "wortuniversum:8903:definition_entry:1",
         "partOfSpeech": "verb",
-        "definition": "To feel itchy; to feel a need to be scratched.",
+        "definition": "To feel an irritating sensation on the skin that makes you want to scratch.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ITCH"
