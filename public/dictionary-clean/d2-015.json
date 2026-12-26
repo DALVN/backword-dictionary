@@ -2956,7 +2956,7 @@
       {
         "id": "wortuniversum:500:wordnet_sense:8",
         "partOfSpeech": "noun",
-        "definition": "a state powerful enough to influence events throughout the world",
+        "definition": "a state with enough influence to affect events throughout the world",
         "difficulty": 2,
         "acceptedAnswers": [
           "POWER"
@@ -2974,7 +2974,7 @@
       {
         "id": "wortuniversum:500:wordnet_sense:10",
         "partOfSpeech": "noun",
-        "definition": "a very wealthy or powerful businessperson",
+        "definition": "a very wealthy businessperson with substantial influence",
         "difficulty": 2,
         "acceptedAnswers": [
           "POWER"
