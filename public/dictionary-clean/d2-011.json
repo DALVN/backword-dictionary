@@ -12585,31 +12585,6 @@
     ]
   },
   {
-    "word": "laser",
-    "normalizedAnswer": "LASER",
-    "spellingVariants": [],
-    "senses": [
-      {
-        "id": "wortuniversum:5843:definition_entry:1",
-        "partOfSpeech": "noun",
-        "definition": "A device that produces a monochromatic, coherent beam of light.",
-        "difficulty": 2,
-        "acceptedAnswers": [
-          "LASER"
-        ]
-      },
-      {
-        "id": "wortuniversum:5843:wordnet_sense:1",
-        "partOfSpeech": "noun",
-        "definition": "an acronym for light amplification by stimulated emission of radiation; an optical device that produces an intense monochromatic beam of coherent light",
-        "difficulty": 2,
-        "acceptedAnswers": [
-          "LASER"
-        ]
-      }
-    ]
-  },
-  {
     "word": "lass",
     "normalizedAnswer": "LASS",
     "spellingVariants": [],
