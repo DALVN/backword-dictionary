@@ -3284,7 +3284,7 @@
       {
         "id": "wortuniversum:1537:definition_entry:1",
         "partOfSpeech": "verb",
-        "definition": "To set up; to organize; to put into an orderly sequence or arrangement.",
+        "definition": "To set up, organize, or put into a particular order.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ARRANGE"
@@ -7030,7 +7030,7 @@
       {
         "id": "wortuniversum:7997:definition_entry:3",
         "partOfSpeech": "verb",
-        "definition": "To include an attachment with a communication (especially an email or other electronic communication).",
+        "definition": "To include a separate file with a message, especially an email.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ATTACH"
@@ -8222,7 +8222,7 @@
       {
         "id": "wortuniversum:1641:wordnet_sense:2",
         "partOfSpeech": "verb",
-        "definition": "be attractive to",
+        "definition": "draw the interest or attention of",
         "difficulty": 2,
         "acceptedAnswers": [
           "ATTRACT"
