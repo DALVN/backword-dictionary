@@ -13876,7 +13876,7 @@
       {
         "id": "wortuniversum:4416:wordnet_sense:1",
         "partOfSpeech": "verb",
-        "definition": "stop blaming or grant forgiveness",
+        "definition": "stop blaming someone for an offense or mistake",
         "difficulty": 2,
         "acceptedAnswers": [
           "FORGIVE"
@@ -13912,7 +13912,7 @@
       {
         "id": "wortuniversum:4416:definition_entry:4",
         "partOfSpeech": "verb",
-        "definition": "To accord forgiveness.",
+        "definition": "To stop feeling anger toward someone for an offense or mistake.",
         "difficulty": 2,
         "acceptedAnswers": [
           "FORGIVE"
@@ -14501,7 +14501,7 @@
       {
         "id": "wortuniversum:4428:definition_entry:4",
         "partOfSpeech": "noun",
-        "definition": "A formulation; a prescription; a mixture or solution made in a prescribed manner; the identity and quantities of ingredients of such a mixture.",
+        "definition": "A prescribed mixture or solution, including the identity and quantities of its ingredients.",
         "difficulty": 2,
         "acceptedAnswers": [
           "FORMULA"
