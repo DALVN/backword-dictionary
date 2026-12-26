@@ -6326,7 +6326,7 @@
       {
         "id": "wortuniversum:10151:wordnet_sense:1",
         "partOfSpeech": "verb",
-        "definition": "go into retirement; stop performing one's work or withdraw from one's position",
+        "definition": "leave one's job or position, especially after reaching a certain age",
         "difficulty": 1,
         "acceptedAnswers": [
           "RETIRE"
@@ -42729,7 +42729,7 @@
       {
         "id": "wortuniversum:11223:definition_entry:3",
         "partOfSpeech": "adjective",
-        "definition": "Not likely; improbable; unlikely.",
+        "definition": "Not similar to; different from.",
         "difficulty": 1,
         "acceptedAnswers": [
           "UNLIKE"
