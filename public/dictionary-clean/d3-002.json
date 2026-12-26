@@ -10636,7 +10636,7 @@
       {
         "id": "wortuniversum:9381:wordnet_sense:1",
         "partOfSpeech": "verb",
-        "definition": "provide with nourishment",
+        "definition": "provide food or other substances needed for growth and health",
         "difficulty": 3,
         "acceptedAnswers": [
           "NOURISH"
@@ -10654,7 +10654,7 @@
       {
         "id": "wortuniversum:9381:wordnet_sense:2",
         "partOfSpeech": "verb",
-        "definition": "give nourishment to",
+        "definition": "provide food or other substances needed for growth and health",
         "difficulty": 3,
         "acceptedAnswers": [
           "NOURISH"
