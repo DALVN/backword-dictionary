@@ -14,8 +14,12 @@ Date: 2026-12-26
 
 ## Verification
 - Re-ran the word-family candidate scan across all 27 shards after the edits.
-- The only remaining match was the plural acronym `SNPs` in the definition of `snp`, which is a legitimate plural form, not a circular clue.
+- Removed the `snp` entry (an initialism for “single nucleotide polymorphism”) and the `laser` entry (explicitly defined as an acronym).
 - All edits were committed directly to the repository's default branch.
 
 ## Limitation
 This is a focused definition-quality pass, not a guarantee that every possible semantic clue or ambiguous definition in the dictionary has been eliminated. Synonym-based clues can require contextual judgment beyond lexical matching.
+
+## Acronym cleanup
+- Removed `snp` and `laser` from the playable dictionary.
+- Scanned all 27 shards for definitions explicitly identifying entries as acronyms, initialisms, or abbreviations. No other entries were flagged by that scan.
