@@ -6700,7 +6700,7 @@
       {
         "id": "wortuniversum:9615:wordnet_sense:3",
         "partOfSpeech": "verb",
-        "definition": "scrape with the paws",
+        "definition": "scratch or scrape with a forefoot",
         "difficulty": 2,
         "acceptedAnswers": [
           "PAW"
@@ -14727,7 +14727,7 @@
       {
         "id": "wortuniversum:9711:wordnet_sense:14",
         "partOfSpeech": "verb",
-        "definition": "remove the pits from",
+        "definition": "remove the hard seeds or stones from fruit",
         "difficulty": 2,
         "acceptedAnswers": [
           "PIT"
