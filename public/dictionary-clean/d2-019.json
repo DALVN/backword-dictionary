@@ -7978,7 +7978,7 @@
       {
         "id": "wortuniversum:10878:definition_entry:5",
         "partOfSpeech": "noun",
-        "definition": "The amount held by a container; a tankful.",
+        "definition": "The amount that a container can hold.",
         "difficulty": 2,
         "acceptedAnswers": [
           "TANK"
@@ -8154,7 +8154,7 @@
       {
         "id": "wortuniversum:10880:wordnet_sense:15",
         "partOfSpeech": "verb",
-        "definition": "make light, repeated taps on a surface",
+        "definition": "strike a surface lightly and repeatedly",
         "difficulty": 2,
         "acceptedAnswers": [
           "TAP"
