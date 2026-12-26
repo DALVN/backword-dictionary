@@ -4279,7 +4279,7 @@
       {
         "id": "wortuniversum:4659:definition_entry:2",
         "partOfSpeech": "adjective",
-        "definition": "Having a bright or cheerful appearance; expressing or exciting joy; producing gladness.",
+        "definition": "Having a bright or cheerful appearance; expressing or causing joy.",
         "difficulty": 1,
         "acceptedAnswers": [
           "GLAD"
@@ -13259,7 +13259,7 @@
       {
         "id": "wortuniversum:5138:wordnet_sense:2",
         "partOfSpeech": "noun",
-        "definition": "a specific instance of feeling hopeful",
+        "definition": "a feeling that something desired may happen",
         "difficulty": 1,
         "acceptedAnswers": [
           "HOPE"
@@ -13295,7 +13295,7 @@
       {
         "id": "wortuniversum:5138:wordnet_sense:4",
         "partOfSpeech": "noun",
-        "definition": "grounds for feeling hopeful about the future",
+        "definition": "reasons to expect that something desired may happen",
         "difficulty": 1,
         "acceptedAnswers": [
           "HOPE"
@@ -13340,7 +13340,7 @@
       {
         "id": "wortuniversum:5138:definition_entry:7",
         "partOfSpeech": "verb",
-        "definition": "a specific instance of feeling hopeful",
+        "definition": "a feeling that something desired may happen",
         "difficulty": 1,
         "acceptedAnswers": [
           "HOPE"
@@ -13367,7 +13367,7 @@
       {
         "id": "wortuniversum:5138:definition_entry:9",
         "partOfSpeech": "verb",
-        "definition": "grounds for feeling hopeful about the future",
+        "definition": "reasons to expect that something desired may happen",
         "difficulty": 1,
         "acceptedAnswers": [
           "HOPE"
@@ -27609,7 +27609,7 @@
       {
         "id": "wortuniversum:832:wordnet_sense:8",
         "partOfSpeech": "verb",
-        "definition": "divide into lots, as of land, for example",
+        "definition": "divide land into separate parcels",
         "difficulty": 1,
         "acceptedAnswers": [
           "LOT"
@@ -28087,7 +28087,7 @@
       {
         "id": "wortuniversum:438:wordnet_sense:12",
         "partOfSpeech": "noun",
-        "definition": "an air mass of lower pressure; often brings precipitation",
+        "definition": "an area of atmospheric pressure below that of the surrounding region; often brings precipitation",
         "difficulty": 1,
         "acceptedAnswers": [
           "LOW"
@@ -28096,7 +28096,7 @@
       {
         "id": "wortuniversum:438:wordnet_sense:14",
         "partOfSpeech": "noun",
-        "definition": "the lowest forward gear ratio in the gear box of a motor vehicle; used to start a car moving",
+        "definition": "the smallest forward gear ratio in a motor vehicle's gearbox; used to start the vehicle moving",
         "difficulty": 1,
         "acceptedAnswers": [
           "LOW"
@@ -29476,7 +29476,7 @@
       {
         "id": "wortuniversum:441:wordnet_sense:6",
         "partOfSpeech": "noun",
-        "definition": "an adult male person who has a manly character (virile and courageous competent)",
+        "definition": "an adult male person who is virile, courageous, and competent",
         "difficulty": 1,
         "acceptedAnswers": [
           "MAN"
@@ -40247,7 +40247,7 @@
       {
         "id": "wortuniversum:147:wordnet_sense:20",
         "partOfSpeech": "adjective",
-        "definition": "openly straightforward and direct without reserve or secretiveness",
+        "definition": "straightforward and direct, without reserve or concealment",
         "difficulty": 1,
         "acceptedAnswers": [
           "OPEN"
@@ -48781,7 +48781,7 @@
       {
         "id": "wortuniversum:157:wordnet_sense:29",
         "partOfSpeech": "verb",
-        "definition": "pretend to be somebody in the framework of a game or playful activity",
+        "definition": "pretend to be somebody as part of a game or lighthearted activity",
         "difficulty": 1,
         "acceptedAnswers": [
           "PLAY"
