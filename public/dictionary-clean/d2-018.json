@@ -13187,7 +13187,7 @@
       {
         "id": "word_atlas:stick:sense:2",
         "partOfSpeech": "verb",
-        "definition": "To attach something, or become attached, using a sticky substance.",
+        "definition": "To attach something, or become attached, using an adhesive substance.",
         "difficulty": 2,
         "acceptedAnswers": [
           "STICK"
@@ -17664,7 +17664,7 @@
       {
         "id": "wortuniversum:10734:wordnet_sense:16",
         "partOfSpeech": "verb",
-        "definition": "remove the stringy parts of",
+        "definition": "remove the tough fibrous parts",
         "difficulty": 2,
         "acceptedAnswers": [
           "STRING"
