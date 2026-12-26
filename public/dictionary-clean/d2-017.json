@@ -11912,7 +11912,7 @@
       {
         "id": "wortuniversum:10385:wordnet_sense:1",
         "partOfSpeech": "verb",
-        "definition": "fasten by sewing; do needlework",
+        "definition": "fasten pieces of fabric together with a needle and thread; do needlework",
         "difficulty": 2,
         "acceptedAnswers": [
           "SEW"
@@ -11939,7 +11939,7 @@
       {
         "id": "wortuniversum:10385:definition_entry:3",
         "partOfSpeech": "verb",
-        "definition": "Followed by into: to enclose by sewing.",
+        "definition": "(Followed by “into”) to enclose by stitching.",
         "difficulty": 2,
         "acceptedAnswers": [
           "SEW"
@@ -13048,7 +13048,7 @@
       {
         "id": "wortuniversum:10397:definition_entry:5",
         "partOfSpeech": "noun",
-        "definition": "That which is shameful and private, especially private parts.",
+        "definition": "Something considered embarrassing or indecent, especially the private parts of the body.",
         "difficulty": 2,
         "acceptedAnswers": [
           "SHAME"
