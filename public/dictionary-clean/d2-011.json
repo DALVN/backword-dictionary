@@ -19165,7 +19165,7 @@
       {
         "id": "openjam:de487426-e789-5031-9cb9-51ff3a7e8dad:sense:9aae9e9f-e7f7-5182-ab0a-3c9c45b1a50e",
         "partOfSpeech": "noun",
-        "definition": "a print produced by lithography",
+        "definition": "a print made by drawing on a flat surface and using it to transfer ink to paper",
         "difficulty": 2,
         "acceptedAnswers": [
           "LITHOGRAPH"
@@ -19174,7 +19174,7 @@
       {
         "id": "openjam:de487426-e789-5031-9cb9-51ff3a7e8dad:sense:2ba418c5-6e83-5391-abe5-2c1bd84e73e5",
         "partOfSpeech": "noun",
-        "definition": "duplicator that prints by lithography; a flat surface (of stone or metal) is treated to absorb or repel ink in the desired pattern",
+        "definition": "a printing device that transfers ink from a prepared flat stone or metal surface to paper",
         "difficulty": 2,
         "acceptedAnswers": [
           "LITHOGRAPH"
