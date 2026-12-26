@@ -18193,7 +18193,7 @@
       {
         "id": "word_atlas:encircle:sense:1",
         "partOfSpeech": "verb",
-        "definition": "To surround someone or something on all sides.",
+        "definition": "To form a continuous boundary around someone or something.",
         "difficulty": 3,
         "acceptedAnswers": [
           "ENCIRCLE"
@@ -18202,7 +18202,7 @@
       {
         "id": "openjam:e44b92fc-79cf-541f-9772-5d499c0066f8:sense:a127c814-df9b-5dfd-9bf0-6c765ab6e75b",
         "partOfSpeech": "verb",
-        "definition": "To surround someone or something on all sides.",
+        "definition": "To form a continuous boundary around someone or something.",
         "difficulty": 3,
         "acceptedAnswers": [
           "ENCIRCLE"
