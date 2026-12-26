@@ -3300,7 +3300,7 @@
       {
         "id": "wortuniversum:5272:wordnet_sense:4",
         "partOfSpeech": "adjective",
-        "definition": "immediately before or after as in a chain of cause and effect",
+        "definition": "occurring directly before or after something else in a chain of cause and effect",
         "difficulty": 2,
         "acceptedAnswers": [
           "IMMEDIATE"
@@ -13136,7 +13136,7 @@
       {
         "id": "wortuniversum:5344:definition_entry:3",
         "partOfSpeech": "adjective",
-        "definition": "Infinitely many.",
+        "definition": "Too many to be counted or measured; without limit.",
         "difficulty": 2,
         "acceptedAnswers": [
           "INFINITE"
@@ -13172,7 +13172,7 @@
       {
         "id": "wortuniversum:5344:definition_entry:5",
         "partOfSpeech": "adjective",
-        "definition": "Having infinitely many elements.",
+        "definition": "Having no finite limit to the number of elements.",
         "difficulty": 2,
         "acceptedAnswers": [
           "INFINITE"
