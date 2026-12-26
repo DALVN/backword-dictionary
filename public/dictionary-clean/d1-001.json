@@ -2551,7 +2551,7 @@
       {
         "id": "wortuniversum:1269:wordnet_sense:1",
         "partOfSpeech": "verb",
-        "definition": "be in accord; be in agreement",
+        "definition": "share the same opinion or reach the same decision",
         "difficulty": 1,
         "acceptedAnswers": [
           "AGREE"
@@ -2614,7 +2614,7 @@
       {
         "id": "wortuniversum:1269:wordnet_sense:5",
         "partOfSpeech": "verb",
-        "definition": "show grammatical agreement",
+        "definition": "match another word in person, number, or gender as required by grammar",
         "difficulty": 1,
         "acceptedAnswers": [
           "AGREE"
@@ -28058,7 +28058,7 @@
       {
         "id": "wortuniversum:682:wordnet_sense:12",
         "partOfSpeech": "adjective",
-        "definition": "fitting closely but comfortably",
+        "definition": "fitting with little extra space but comfortably",
         "difficulty": 1,
         "acceptedAnswers": [
           "CLOSE"
@@ -28441,7 +28441,7 @@
       {
         "id": "wortuniversum:2715:wordnet_sense:7",
         "partOfSpeech": "verb",
-        "definition": "make overcast or cloudy",
+        "definition": "cover with a mass of water droplets or obscure",
         "difficulty": 1,
         "acceptedAnswers": [
           "CLOUD"
@@ -35288,7 +35288,7 @@
       {
         "id": "wortuniversum:3091:wordnet_sense:4",
         "partOfSpeech": "verb",
-        "definition": "make creamy by beating",
+        "definition": "make smooth and thick by beating",
         "difficulty": 1,
         "acceptedAnswers": [
           "CREAM"
@@ -35315,7 +35315,7 @@
       {
         "id": "wortuniversum:3091:definition_entry:9",
         "partOfSpeech": "noun",
-        "definition": "make creamy by beating",
+        "definition": "make smooth and thick by beating",
         "difficulty": 1,
         "acceptedAnswers": [
           "CREAM"
@@ -37585,7 +37585,7 @@
       {
         "id": "wortuniversum:3232:wordnet_sense:4",
         "partOfSpeech": "noun",
-        "definition": "a dangerous place",
+        "definition": "a place where harm or injury is likely",
         "difficulty": 1,
         "acceptedAnswers": [
           "DANGER"
@@ -41833,7 +41833,7 @@
       {
         "id": "wortuniversum:3538:wordnet_sense:3",
         "partOfSpeech": "verb",
-        "definition": "make a discovery, make a new finding",
+        "definition": "find something previously unknown or unnoticed",
         "difficulty": 1,
         "acceptedAnswers": [
           "DISCOVER"
@@ -41878,7 +41878,7 @@
       {
         "id": "wortuniversum:3538:wordnet_sense:6",
         "partOfSpeech": "verb",
-        "definition": "see for the first time; make a discovery",
+        "definition": "be the first to find or notice something",
         "difficulty": 1,
         "acceptedAnswers": [
           "DISCOVER"
@@ -48122,7 +48122,7 @@
       {
         "id": "wortuniversum:3911:wordnet_sense:1",
         "partOfSpeech": "verb",
-        "definition": "derive or receive pleasure from; get enjoyment from; take pleasure in",
+        "definition": "derive pleasure or satisfaction from",
         "difficulty": 1,
         "acceptedAnswers": [
           "ENJOY"
