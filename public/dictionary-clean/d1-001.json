@@ -1326,7 +1326,7 @@
       {
         "id": "wortuniversum:1:definition_entry:2",
         "partOfSpeech": "noun",
-        "definition": "An act or instance of adding.",
+        "definition": "An operation in which two or more numbers or quantities are combined to find their total.",
         "difficulty": 1,
         "acceptedAnswers": [
           "ADD"
@@ -29431,7 +29431,7 @@
       {
         "id": "wortuniversum:336:wordnet_sense:2",
         "partOfSpeech": "adjective",
-        "definition": "extended meanings; especially of psychological coldness; without human warmth or emotion",
+        "definition": "lacking warmth, friendliness, or emotional response",
         "difficulty": 1,
         "acceptedAnswers": [
           "COLD"
@@ -29440,7 +29440,7 @@
       {
         "id": "wortuniversum:336:definition_entry:3",
         "partOfSpeech": "adjective",
-        "definition": "Feeling the sensation of coldness, especially to the point of discomfort.",
+        "definition": "Feeling an uncomfortable lack of warmth.",
         "difficulty": 1,
         "acceptedAnswers": [
           "COLD"
@@ -32644,7 +32644,7 @@
       {
         "id": "wortuniversum:2977:wordnet_sense:3",
         "partOfSpeech": "adjective",
-        "definition": "inducing the impression of coolness; used especially of greens and blues and violets when referring to color",
+        "definition": "giving the impression of a low temperature; used especially of greens, blues, and violets",
         "difficulty": 1,
         "acceptedAnswers": [
           "COOL"
@@ -32707,7 +32707,7 @@
       {
         "id": "wortuniversum:2977:wordnet_sense:9",
         "partOfSpeech": "noun",
-        "definition": "great coolness and composure under strain",
+        "definition": "calmness and composure under pressure",
         "difficulty": 1,
         "acceptedAnswers": [
           "COOL"
@@ -36111,7 +36111,7 @@
       {
         "id": "wortuniversum:3152:wordnet_sense:12",
         "partOfSpeech": "verb",
-        "definition": "bring into a particular state by crying",
+        "definition": "cause to reach a particular state by shedding tears",
         "difficulty": 1,
         "acceptedAnswers": [
           "CRY"
@@ -40099,7 +40099,7 @@
       {
         "id": "wortuniversum:3446:wordnet_sense:12",
         "partOfSpeech": "verb",
-        "definition": "cause to grow and differentiate in ways conforming to its natural development",
+        "definition": "cause to grow and change in ways suited to its natural process",
         "difficulty": 1,
         "acceptedAnswers": [
           "DEVELOP"
@@ -47829,7 +47829,7 @@
       {
         "id": "wortuniversum:365:wordnet_sense:2",
         "partOfSpeech": "noun",
-        "definition": "the point in time at which something ends",
+        "definition": "the point in time when something stops",
         "difficulty": 1,
         "acceptedAnswers": [
           "END"
@@ -56581,7 +56581,7 @@
       {
         "id": "wortuniversum:4308:wordnet_sense:6",
         "partOfSpeech": "noun",
-        "definition": "the manner in which something fits",
+        "definition": "the way in which something is the right size or shape for a particular purpose",
         "difficulty": 1,
         "acceptedAnswers": [
           "FIT"
@@ -56946,7 +56946,7 @@
       {
         "id": "wortuniversum:4312:wordnet_sense:13",
         "partOfSpeech": "verb",
-        "definition": "make fixed, stable or stationary",
+        "definition": "make stable or stationary",
         "difficulty": 1,
         "acceptedAnswers": [
           "FIX"
