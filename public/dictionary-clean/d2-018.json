@@ -993,22 +993,6 @@
     ]
   },
   {
-    "word": "snp",
-    "normalizedAnswer": "SNP",
-    "spellingVariants": [],
-    "senses": [
-      {
-        "id": "openjam:d61f2696-7fdc-5726-ae97-ddd2ae54e93f:sense:366e9b03-c1ab-53ed-b9c2-0b3e27767206",
-        "partOfSpeech": "noun",
-        "definition": "(genetics) genetic variation in a DNA sequence that occurs when a single nucleotide in a genome is altered; SNPs are usually considered to be point mutations that have been evolutionarily successful enough to recur in a significant proportion of the population of a species",
-        "difficulty": 2,
-        "acceptedAnswers": [
-          "SNP"
-        ]
-      }
-    ]
-  },
-  {
     "word": "snub",
     "normalizedAnswer": "SNUB",
     "spellingVariants": [],
