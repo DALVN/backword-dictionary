@@ -8087,7 +8087,7 @@
       {
         "id": "wortuniversum:1232:definition_entry:5",
         "partOfSpeech": "noun",
-        "definition": "The continuation of the game after a foul against the attacking team, because the attacking team are in an advantageous position.",
+        "definition": "The continuation of play after a foul against the attacking team because that team is in a favorable position.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ADVANTAGE"
@@ -14331,7 +14331,7 @@
       {
         "id": "wortuniversum:7930:definition_entry:5",
         "partOfSpeech": "verb",
-        "definition": "To experience amazement; to be astounded.",
+        "definition": "To feel great surprise or wonder.",
         "difficulty": 2,
         "acceptedAnswers": [
           "AMAZE"
@@ -17131,7 +17131,7 @@
       {
         "id": "wortuniversum:1422:wordnet_sense:1",
         "partOfSpeech": "verb",
-        "definition": "make known; make an announcement",
+        "definition": "make information known publicly or officially",
         "difficulty": 2,
         "acceptedAnswers": [
           "ANNOUNCE"
