@@ -5945,7 +5945,7 @@
       {
         "id": "wortuniversum:10856:definition_entry:1",
         "partOfSpeech": "noun",
-        "definition": "A term (word or phrase) which is synonymous with others.",
+        "definition": "A word or phrase that has the same or nearly the same meaning as another.",
         "difficulty": 2,
         "acceptedAnswers": [
           "SYNONYM"
@@ -5954,7 +5954,7 @@
       {
         "id": "wortuniversum:10856:wordnet_sense:1",
         "partOfSpeech": "noun",
-        "definition": "two words that can be interchanged in a context are said to be synonymous relative to that context",
+        "definition": "two words that can be substituted for each other in a particular context",
         "difficulty": 2,
         "acceptedAnswers": [
           "SYNONYM"
@@ -13167,7 +13167,7 @@
       {
         "id": "wortuniversum:10955:definition_entry:1",
         "partOfSpeech": "verb",
-        "definition": "To be thirsty.",
+        "definition": "To feel a strong need or desire to drink.",
         "difficulty": 2,
         "acceptedAnswers": [
           "THIRST"
@@ -21398,7 +21398,7 @@
       {
         "id": "wortuniversum:11079:wordnet_sense:4",
         "partOfSpeech": "verb",
-        "definition": "subject to a process or treatment, with the aim of readying for some purpose, improving, or remedying a condition",
+        "definition": "subject to a process intended to prepare, improve, or remedy a condition",
         "difficulty": 2,
         "acceptedAnswers": [
           "TREAT"
@@ -21416,7 +21416,7 @@
       {
         "id": "wortuniversum:11079:wordnet_sense:5",
         "partOfSpeech": "verb",
-        "definition": "provide treatment for",
+        "definition": "care for someone who is ill or injured",
         "difficulty": 2,
         "acceptedAnswers": [
           "TREAT"
