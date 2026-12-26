@@ -8063,7 +8063,7 @@
       {
         "id": "wortuniversum:4829:wordnet_sense:8",
         "partOfSpeech": "verb",
-        "definition": "grind with the gums; chew without teeth and with great difficulty",
+        "definition": "chew without teeth, using the soft tissue around the teeth",
         "difficulty": 2,
         "acceptedAnswers": [
           "GUM"
@@ -8072,7 +8072,7 @@
       {
         "id": "wortuniversum:4829:definition_entry:9",
         "partOfSpeech": "noun",
-        "definition": "grind with the gums; chew without teeth and with great difficulty",
+        "definition": "chew without teeth, using the soft tissue around the teeth",
         "difficulty": 2,
         "acceptedAnswers": [
           "GUM"
@@ -13289,7 +13289,7 @@
       {
         "id": "wortuniversum:4997:definition_entry:5",
         "partOfSpeech": "noun",
-        "definition": "A high-heeled shoe.",
+        "definition": "A shoe with a raised section beneath the back of the foot.",
         "difficulty": 2,
         "acceptedAnswers": [
           "HEEL"
