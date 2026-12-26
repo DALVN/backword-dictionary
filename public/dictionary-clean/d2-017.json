@@ -9938,7 +9938,7 @@
       {
         "id": "wortuniversum:935:wordnet_sense:5",
         "partOfSpeech": "noun",
-        "definition": "a separately printed article that originally appeared in a larger publication",
+        "definition": "an article printed on its own that originally appeared in a larger publication",
         "difficulty": 2,
         "acceptedAnswers": [
           "SEPARATE"
@@ -9956,7 +9956,7 @@
       {
         "id": "wortuniversum:935:wordnet_sense:6",
         "partOfSpeech": "noun",
-        "definition": "a garment that can be purchased separately and worn in combinations with other garments",
+        "definition": "a garment sold individually and designed to be worn with other garments",
         "difficulty": 2,
         "acceptedAnswers": [
           "SEPARATE"
@@ -11634,7 +11634,7 @@
       {
         "id": "wortuniversum:10380:wordnet_sense:14",
         "partOfSpeech": "verb",
-        "definition": "end a legal dispute by arriving at a settlement",
+        "definition": "end a legal dispute by reaching an agreement",
         "difficulty": 2,
         "acceptedAnswers": [
           "SETTLE"
@@ -11643,7 +11643,7 @@
       {
         "id": "wortuniversum:10380:wordnet_sense:15",
         "partOfSpeech": "verb",
-        "definition": "dispose of; make a financial settlement",
+        "definition": "resolve an account by paying what is owed",
         "difficulty": 2,
         "acceptedAnswers": [
           "SETTLE"
@@ -11851,7 +11851,7 @@
       {
         "id": "wortuniversum:10384:wordnet_sense:3",
         "partOfSpeech": "adjective",
-        "definition": "severely simple",
+        "definition": "extremely plain or uncomplicated",
         "difficulty": 2,
         "acceptedAnswers": [
           "SEVERE"
