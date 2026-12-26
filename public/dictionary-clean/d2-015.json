@@ -14445,7 +14445,7 @@
       {
         "id": "wortuniversum:9882:definition_entry:1",
         "partOfSpeech": "verb",
-        "definition": "To be successful; to succeed; to be fortunate or prosperous; to thrive; to make gain.",
+        "definition": "To be successful, especially by earning money or achieving financial stability.",
         "difficulty": 2,
         "acceptedAnswers": [
           "PROSPER"
@@ -17337,7 +17337,7 @@
       {
         "id": "wortuniversum:9911:wordnet_sense:1",
         "partOfSpeech": "verb",
-        "definition": "impose a penalty on; inflict punishment on",
+        "definition": "impose a penalty on someone for breaking a rule or doing something wrong",
         "difficulty": 2,
         "acceptedAnswers": [
           "PUNISH"
