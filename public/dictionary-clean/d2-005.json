@@ -9784,7 +9784,7 @@
       {
         "id": "wortuniversum:3141:wordnet_sense:4",
         "partOfSpeech": "adjective",
-        "definition": "belonging to an early stage of technical development; characterized by simplicity and (often) crudeness",
+        "definition": "belonging to an early stage of technical development; simple and often roughly made",
         "difficulty": 2,
         "acceptedAnswers": [
           "CRUDE"
@@ -19430,7 +19430,7 @@
       {
         "id": "wortuniversum:3335:wordnet_sense:3",
         "partOfSpeech": "noun",
-        "definition": "an attitude of defensiveness",
+        "definition": "an attitude of protecting oneself against criticism or attack",
         "difficulty": 2,
         "acceptedAnswers": [
           "DEFENSIVE"
@@ -19457,7 +19457,7 @@
       {
         "id": "wortuniversum:3335:definition_entry:8",
         "partOfSpeech": "adjective",
-        "definition": "an attitude of defensiveness",
+        "definition": "an attitude of protecting oneself against criticism or attack",
         "difficulty": 2,
         "acceptedAnswers": [
           "DEFENSIVE"
@@ -21229,7 +21229,7 @@
       {
         "id": "wortuniversum:3356:wordnet_sense:2",
         "partOfSpeech": "verb",
-        "definition": "bring to a destination, make a delivery",
+        "definition": "bring something to the person or place where it is wanted",
         "difficulty": 2,
         "acceptedAnswers": [
           "DELIVER"
@@ -22873,7 +22873,7 @@
       {
         "id": "wortuniversum:3380:wordnet_sense:1",
         "partOfSpeech": "adjective",
-        "definition": "permitting little if any light to pass through because of denseness of matter",
+        "definition": "permitting little or no light to pass through because the material is tightly packed",
         "difficulty": 2,
         "acceptedAnswers": [
           "DENSE"
