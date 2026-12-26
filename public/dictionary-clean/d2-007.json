@@ -7256,7 +7256,7 @@
       {
         "id": "wortuniversum:8473:definition_entry:1",
         "partOfSpeech": "verb",
-        "definition": "To express support or approval, especially officially or publicly; to give an endorsement.",
+        "definition": "To express support or approval, especially officially or publicly.",
         "difficulty": 2,
         "acceptedAnswers": [
           "ENDORSE"
@@ -8668,7 +8668,7 @@
       {
         "id": "wortuniversum:3920:wordnet_sense:1",
         "partOfSpeech": "verb",
-        "definition": "provide entertainment for",
+        "definition": "amuse or interest an audience",
         "difficulty": 2,
         "acceptedAnswers": [
           "ENTERTAIN"
@@ -10299,7 +10299,7 @@
       {
         "id": "word_atlas:equip:sense:1",
         "partOfSpeech": "verb",
-        "definition": "To provide someone or something with necessary tools or equipment",
+        "definition": "To provide someone or something with the tools or supplies needed for a task",
         "difficulty": 2,
         "acceptedAnswers": [
           "EQUIP"
