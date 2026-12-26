@@ -12864,7 +12864,7 @@
       {
         "id": "wortuniversum:3568:wordnet_sense:2",
         "partOfSpeech": "noun",
-        "definition": "a disrespectful mental attitude",
+        "definition": "an attitude showing a lack of respect",
         "difficulty": 2,
         "acceptedAnswers": [
           "DISRESPECT"
@@ -12873,7 +12873,7 @@
       {
         "id": "wortuniversum:3568:wordnet_sense:3",
         "partOfSpeech": "noun",
-        "definition": "a manner that is generally disrespectful and contemptuous",
+        "definition": "a manner that shows a lack of respect and contempt",
         "difficulty": 2,
         "acceptedAnswers": [
           "DISRESPECT"
@@ -18330,7 +18330,7 @@
       {
         "id": "wortuniversum:3644:wordnet_sense:5",
         "partOfSpeech": "verb",
-        "definition": "scatter or intersperse like dots or studs",
+        "definition": "scatter or intersperse small round marks or studs",
         "difficulty": 2,
         "acceptedAnswers": [
           "DOT"
