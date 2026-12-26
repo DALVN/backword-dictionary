@@ -7232,7 +7232,7 @@
       {
         "id": "wortuniversum:10179:wordnet_sense:11",
         "partOfSpeech": "adjective",
-        "definition": "marked by richness and fullness of flavor",
+        "definition": "having a strong, full flavor",
         "difficulty": 1,
         "acceptedAnswers": [
           "RICH"
@@ -29020,7 +29020,7 @@
       {
         "id": "wortuniversum:7641:wordnet_sense:2",
         "partOfSpeech": "noun",
-        "definition": "an attainment that is successful",
+        "definition": "an achievement or favorable result",
         "difficulty": 1,
         "acceptedAnswers": [
           "SUCCESS"
@@ -40593,7 +40593,7 @@
       {
         "id": "wortuniversum:7757:wordnet_sense:6",
         "partOfSpeech": "noun",
-        "definition": "a trustful relationship",
+        "definition": "a relationship in which one person relies on another's honesty and dependability",
         "difficulty": 1,
         "acceptedAnswers": [
           "TRUST"
@@ -48342,7 +48342,7 @@
       {
         "id": "wortuniversum:11415:wordnet_sense:7",
         "partOfSpeech": "noun",
-        "definition": "wetness caused by water",
+        "definition": "dampness caused by water",
         "difficulty": 1,
         "acceptedAnswers": [
           "WET"
