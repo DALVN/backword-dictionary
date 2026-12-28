@@ -18369,15 +18369,6 @@
         ]
       },
       {
-        "id": "wortuniversum:111:definition_entry:3",
-        "partOfSpeech": "noun",
-        "definition": "Abbreviation of hyperlink.",
-        "difficulty": 2,
-        "acceptedAnswers": [
-          "LINK"
-        ]
-      },
-      {
         "id": "wortuniversum:111:wordnet_sense:3",
         "partOfSpeech": "noun",
         "definition": "the state of being connected",
