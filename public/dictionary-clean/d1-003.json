@@ -16561,15 +16561,6 @@
         ]
       },
       {
-        "id": "wortuniversum:940:definition_entry:4",
-        "partOfSpeech": "adjective",
-        "definition": "Of a word or phrase, constituting an abbreviation (for another) or shortened form (of another).",
-        "difficulty": 1,
-        "acceptedAnswers": [
-          "SHORT"
-        ]
-      },
-      {
         "id": "wortuniversum:940:wordnet_sense:4",
         "partOfSpeech": "adjective",
         "definition": "of insufficient quantity to meet a need",
