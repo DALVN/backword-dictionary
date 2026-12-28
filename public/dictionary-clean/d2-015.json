@@ -21231,15 +21231,6 @@
         ]
       },
       {
-        "id": "wortuniversum:9958:wordnet_sense:2",
-        "partOfSpeech": "noun",
-        "definition": "short for railway",
-        "difficulty": 2,
-        "acceptedAnswers": [
-          "RAIL"
-        ]
-      },
-      {
         "id": "wortuniversum:9958:definition_entry:3",
         "partOfSpeech": "noun",
         "definition": "A railroad; a railway, as a means of transportation.",
