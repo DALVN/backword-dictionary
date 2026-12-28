@@ -45470,7 +45470,7 @@
       {
         "id": "wortuniversum:879:definition_entry:3",
         "partOfSpeech": "noun",
-        "definition": "The punctuation mark “.” (indicating the ending of a sentence or marking an abbreviation).",
+        "definition": "A punctuation mark placed at the end of a sentence.",
         "difficulty": 1,
         "acceptedAnswers": [
           "PERIOD"
@@ -45533,7 +45533,7 @@
       {
         "id": "wortuniversum:879:wordnet_sense:7",
         "partOfSpeech": "noun",
-        "definition": "a punctuation mark (‘.’) placed at the end of a declarative sentence to indicate a full stop or after abbreviations",
+        "definition": "a punctuation mark placed at the end of a declarative sentence",
         "difficulty": 1,
         "acceptedAnswers": [
           "PERIOD"
