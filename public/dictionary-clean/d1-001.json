@@ -9190,24 +9190,6 @@
         ]
       },
       {
-        "id": "wortuniversum:1021:definition_entry:5",
-        "partOfSpeech": "adjective",
-        "definition": "a popular programming language that is relatively easy to learn; an acronym for beginner's all-purpose symbolic instruction code; no longer in general use",
-        "difficulty": 1,
-        "acceptedAnswers": [
-          "BASIC"
-        ]
-      },
-      {
-        "id": "wortuniversum:1021:wordnet_sense:5",
-        "partOfSpeech": "noun",
-        "definition": "a popular programming language that is relatively easy to learn; an acronym for beginner's all-purpose symbolic instruction code; no longer in general use",
-        "difficulty": 1,
-        "acceptedAnswers": [
-          "BASIC"
-        ]
-      },
-      {
         "id": "wortuniversum:1021:wordnet_sense:6",
         "partOfSpeech": "noun",
         "definition": "(usually in the plural) a necessary commodity for which demand is constant",
